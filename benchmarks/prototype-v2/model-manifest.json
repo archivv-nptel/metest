@@ -1,0 +1,17 @@
+{
+  "mythos_original": {
+    "repo": "keyvan-ai/Mythos-WSP-Qwen3.5-0.8B",
+    "revision": "80959c590c4ace2a85732f2cf5890b986d841c35",
+    "sha256": "c5a1fcfc7aa505b6f5726bf0765b2d423dd232900b3ca12d2e0e28673b27d3fc",
+    "size": 1516744608
+  },
+  "mythos_q4": {
+    "size": 529303360,
+    "sha256": "18e6357e5ca5a2a23348d125d206d922c8e9b5fd9d221cb185c0a1e0f0c9b097"
+  },
+  "llama_cpp": {
+    "tag": "b13712",
+    "asset": "llama-b13712-bin-ubuntu-x64.tar.gz",
+    "sha256": "d3c9ba3865eb52b2eea80f84a3185cf6a2cb4b5a80c8909d43f5eda2368bfeec"
+  }
+}

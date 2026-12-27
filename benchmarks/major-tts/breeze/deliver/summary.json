@@ -1,0 +1,57 @@
+[
+  {
+    "model": "omni",
+    "complete": 31,
+    "planned": 31,
+    "scored": 31,
+    "audio_s": 537.43,
+    "tts_s": 3797.673,
+    "speed_x": 0.142,
+    "english_full_WER_pct": 3.877,
+    "english_full_scored": 13
+  },
+  {
+    "model": "ming",
+    "complete": 22,
+    "planned": 22,
+    "scored": 22,
+    "audio_s": 418.8,
+    "tts_s": 618.136,
+    "speed_x": 0.678,
+    "english_full_WER_pct": 7.157,
+    "english_full_scored": 13
+  },
+  {
+    "model": "qwen06",
+    "complete": 25,
+    "planned": 25,
+    "scored": 25,
+    "audio_s": 468.88,
+    "tts_s": 760.892,
+    "speed_x": 0.616,
+    "english_full_WER_pct": 24.056,
+    "english_full_scored": 13
+  },
+  {
+    "model": "qwen17",
+    "complete": 25,
+    "planned": 25,
+    "scored": 25,
+    "audio_s": 444.16,
+    "tts_s": 847.778,
+    "speed_x": 0.524,
+    "english_full_WER_pct": 3.579,
+    "english_full_scored": 13
+  },
+  {
+    "model": "breeze",
+    "complete": 17,
+    "planned": 17,
+    "scored": 17,
+    "audio_s": 479.5,
+    "tts_s": 1325.955,
+    "speed_x": 0.362,
+    "english_full_WER_pct": 3.38,
+    "english_full_scored": 13
+  }
+]

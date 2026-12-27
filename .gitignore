@@ -1,0 +1,15 @@
+# Model checkpoints and runtime artifacts are intentionally not versioned.
+*.safetensors
+*.gguf
+*.onnx
+*.pt
+*.pth
+*.bin
+.venv/
+__pycache__/
+.env
+.env.*
+*.pem
+*.key
+.cache/
+models/

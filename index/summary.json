@@ -1,0 +1,13 @@
+{
+  "source_archives": 48,
+  "deposited_paths": 2366,
+  "unique_deposited_hashes": 1916,
+  "audio_paths": 1343,
+  "unique_audio_hashes": 1155,
+  "unique_audio_seconds": 22839.983851,
+  "report_tables": 25,
+  "case_rows_including_overlaps": 1580,
+  "case_markdown_pages": 31,
+  "excluded_entries": 1,
+  "normalized_text_paths": 71
+}

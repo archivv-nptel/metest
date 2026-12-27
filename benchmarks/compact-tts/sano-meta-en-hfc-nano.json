@@ -1,0 +1,33 @@
+{
+ "key": "hfc-nano",
+ "runtime": "snt_nano",
+ "lineage": "hfc-nano: 62,909-parameter int8 local-feature front end + 47,234-parameter float16 harmonic-plus-noise decoder",
+ "language": "en_US",
+ "weights": "int8 front end, float16 decoder",
+ "front": "front_q8.bin",
+ "front_bytes": 99216,
+ "front_sha256": "d38dba8a54e9b8d28c7eaeeded594dab41862beb1e0355d1c50c3f915539e247",
+ "sample_rate": 24000,
+ "hop": 256,
+ "n_fft": 1024,
+ "mel_channels": 100,
+ "vocab_size": 166,
+ "frontend": {
+  "type": "piper-espeak",
+  "phoneme_config": "piper-phoneme-config.json",
+  "espeak_voice": "en-us",
+  "requires": "piper-tts>=1.8 (pip install \"sanotts[piper]\")"
+ },
+ "params": 110143,
+ "param_breakdown": {
+  "duration": 17450,
+  "acoustic": 45459,
+  "dsp_decoder": 47234
+ },
+ "offsets_header": "nano_q8_meta.h",
+ "offsets_header_sha256": "c5e6e753acafd59c1524deed77938ad44edad7e51766a0c176af81908cccf07b",
+ "local_features": true,
+ "dsp_decoder": "dsp_decoder.npz",
+ "dsp_decoder_bytes": 104164,
+ "dsp_decoder_sha256": "0a381ef4e994129b1b6fa0ed931975baef8233099254bcda95d2a6921a47331d"
+}

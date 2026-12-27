@@ -1,0 +1,22 @@
+[
+  {
+    "chunk": "7-2a",
+    "parent": 7,
+    "reference": "That reading was physically impossible under the stated conditions.",
+    "audio": "en-7-2a.wav",
+    "source_seconds": 3.565,
+    "start_samples": 110320,
+    "end_samples": 167360,
+    "sha256": "60769ac6ecf662f846710985b1a77dcc2706435ff289305a89f35fcf0e1a7fe0"
+  },
+  {
+    "chunk": "7-2b",
+    "parent": 7,
+    "reference": "The obvious conclusion was to check whether the instrument had failed.",
+    "audio": "en-7-2b.wav",
+    "source_seconds": 3.759875,
+    "start_samples": 167360,
+    "end_samples": 227518,
+    "sha256": "702c01cb372a8b29a4d730264a8a63494a1e71f8fcbd86baef79e623b460f22b"
+  }
+]

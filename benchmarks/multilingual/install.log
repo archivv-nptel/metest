@@ -1,0 +1,13 @@
+Using Python 3.12.16 environment at: asr-benchmark/.venv
+Resolved 23 packages in 5.68s
+Downloading faster-whisper (1.1MiB)
+Downloading ctranslate2 (29.3MiB)
+Downloading av (28.3MiB)
+ Downloaded faster-whisper
+ Downloaded av
+ Downloaded ctranslate2
+Prepared 3 packages in 3.75s
+Installed 3 packages in 25ms
+ + av==19.1.0
+ + ctranslate2==4.9.5
+ + faster-whisper==1.2.1

@@ -1,0 +1,22 @@
+[
+  {
+    "chunk": "1-2a",
+    "parent": 1,
+    "reference": "The observatory had been abandoned for nearly forty years.",
+    "audio": "en-1-2a.wav",
+    "source_seconds": 3.255,
+    "start_samples": 81440,
+    "end_samples": 133520,
+    "sha256": "cbf786fa413a75f726f684ec6303bd79a5533a1904cfc4afe33fc0e3e78a08ce"
+  },
+  {
+    "chunk": "1-2b",
+    "parent": 1,
+    "reference": "The receiver was disconnected, and the nearest road had collapsed in the winter flood.",
+    "audio": "en-1-2b.wav",
+    "source_seconds": 4.793375,
+    "start_samples": 133520,
+    "end_samples": 210214,
+    "sha256": "55eee624ed721280df49a842333dcf852f68d69dec1bc33e50baed0aee650b81"
+  }
+]

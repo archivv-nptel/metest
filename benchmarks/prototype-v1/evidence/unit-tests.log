@@ -1,0 +1,9 @@
+test_clause (test_units.Units.test_clause) ... ok
+test_decimal (test_units.Units.test_decimal) ... ok
+test_long (test_units.Units.test_long) ... ok
+test_tags (test_units.Units.test_tags) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.043s
+
+OK

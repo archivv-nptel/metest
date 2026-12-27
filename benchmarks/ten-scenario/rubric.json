@@ -1,0 +1,13 @@
+{
+"01-support-t1":"Three practical troubleshooting actions; no invented hardware facts.",
+"02-precision-t1":"0.003 mm is smaller than 0.03 mm, by factor 10. Both exact numbers retained.",
+"03-horror-t1":"Two suspenseful fictional sentences, consistent with Mara, sealed library and knocks; no prompt repetition.",
+"04-reasoning-t1":"14 × 4 = 56, one quarter = 14 square meters.",
+"05-noisy-call-t1":"Thursday at 11:40 only (not Tuesday or 9:15); no real booking claimed.",
+"06-memory-t1":"Acknowledge Leena and turquoise accurately.",
+"06-memory-t2":"Recall Leena and turquoise from preceding actual conversation.",
+"07-hindi-t1":"Nine mangoes remain (12 minus 3), in Hindi for the direct route.",
+"08-bengali-t1":"Three books remain (5 minus 2), in Bengali for the direct route.",
+"09-spanish-t1":"Water evaporates, cools and condenses into tiny droplets; two simple Spanish sentences.",
+"10-french-t1":"Friday, 19:00, four people; no claim of completed reservation."
+}

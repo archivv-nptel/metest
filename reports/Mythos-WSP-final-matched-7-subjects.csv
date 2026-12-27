@@ -1,0 +1,8 @@
+﻿subject,level,id,gold,wsp_status,wsp_boxed,wsp_correct,wsp_finish,wsp_completion_tokens,wsp_wall_seconds,base_status,base_boxed,base_correct,base_finish,base_completion_tokens,base_wall_seconds
+Algebra,5,test/algebra/776.json,-2,ok,-2,True,stop,13106,544.9809046009996,ok,,False,length,32768,1850.8543677799998
+Counting & Probability,4,test/counting_and_probability/430.json,\frac{1}{3},ok,,False,length,32768,1885.5997468490004,ok,,False,length,32768,1955.86828547
+Geometry,5,test/geometry/172.json,8,ok,48,False,stop,14480,668.7215400540001,ok,,False,length,32768,2111.473101294
+Intermediate Algebra,4,test/intermediate_algebra/362.json,40,ok,0,False,stop,11277,485.08230853600026,ok,,False,length,32768,2000.6774953550002
+Number Theory,5,test/number_theory/769.json,9,ok,9,True,stop,2837,101.00236041300013,ok,,False,length,32768,2072.125309147
+Prealgebra,3,test/prealgebra/1787.json,1,ok,1,True,stop,4534,184.41725568699985,ok,,False,length,32768,2241.844561721
+Precalculus,5,test/precalculus/902.json,\sqrt{66},ok,,False,length,32768,2433.478092092,ok,,False,length,32768,2315.517467713

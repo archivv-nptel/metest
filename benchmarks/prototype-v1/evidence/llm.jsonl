@@ -1,0 +1,1 @@
+{"llm": "LFM3-1.7B-Q4_K_M", "threads": 4, "history_turns": 4, "TTFT_ms": 5505.399722999755, "generated_tokens": 13, "tokens_s_after_first": 3.391284380827814, "total_ms": 9043.8820950003, "reply": "You asked me to remember zero point zero zero three millimeters.", "peak_RSS_GiB": 1.9081573486328125}

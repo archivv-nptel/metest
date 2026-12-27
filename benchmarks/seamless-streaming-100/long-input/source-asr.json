@@ -1,0 +1,58 @@
+[
+  {
+    "chunk": 1,
+    "audio": "en-01.wav",
+    "reference": "At twenty minutes past midnight, the research station received a signal that was not supposed to exist. The observatory had been abandoned for nearly forty years. The receiver was disconnected, and the nearest road had collapsed in the winter flood.",
+    "raw_asr": "At 20 minutes past midnight, the research station received a signal that was not supposed to exist. The observatory had been abandoned for nearly 40 years. The receiver was disconnected, and the nearest road had collapsed in the winter flood.",
+    "seconds": 1.2467281490000914
+  },
+  {
+    "chunk": 2,
+    "audio": "en-02.wav",
+    "reference": "Yet the signal returned every seventeen seconds, precisely on schedule. Doctor Elena Voss asked her assistant to compare the waveform with the previous night's recordings. They found a narrow spectral peak near eleven kilohertz. It was too stable to be accidental.",
+    "raw_asr": "Yet the signal returned every 17 seconds, precisely on schedule. Dr. Elena Voss asked her assistant to compare the waveform with the previous night's recordings. They found a narrow spectral peak near 11 kilohertz. It was too stable to be accidental.",
+    "seconds": 1.1254566369998429
+  },
+  {
+    "chunk": 3,
+    "audio": "en-03.wav",
+    "reference": "Elena explained that a Fourier transform separates a time-domain signal into frequency components, much as a prism separates white light into a spectrum. A repeating impulse creates a distinctive sequence of harmonics. A change in phase can alter the pattern.",
+    "raw_asr": "Elena explained that a Fourier transform separates a time domain signal into frequency components, much as a prism separates white light into a spectrum. A repeating impulse creates a distinctive sequence of harmonics. A change in phase can alter the pattern.",
+    "seconds": 1.1064092859999164
+  },
+  {
+    "chunk": 4,
+    "audio": "en-04.wav",
+    "reference": "The amplitude increased whenever someone spoke inside the control room. They switched off the microphones and repeated the experiment. Nothing changed. They isolated the battery and removed the antenna cable, yet the spectral peak was still visible on the screen.",
+    "raw_asr": "The amplitude increased whenever someone spoke inside the control room. They switched off the microphones and repeated the experiment. Nothing changed. They isolated the battery and removed the antenna cable, yet, the spectral peak was still visible on the screen.",
+    "seconds": 1.0868706030000794
+  },
+  {
+    "chunk": 5,
+    "audio": "en-05.wav",
+    "reference": "A careful scientist investigates measurement artifacts, faulty shielding, and electromagnetic coupling before proposing an extraordinary explanation. The tolerance of the reference instrument was zero point zero zero three millimeters, not zero point zero three millimeters. The ninety-ninth measurement was recorded.",
+    "raw_asr": "A careful scientist investigates measurement artifacts, faulty shielding, and electromagnetic coupling before proposing an extraordinary explanation. The tolerance of the reference instrument was 0.003, mm, not 0.03, mm. The 90-ninth measurement was recorded.",
+    "seconds": 1.251225002000183
+  },
+  {
+    "chunk": 6,
+    "audio": "en-06.wav",
+    "reference": "Suddenly the monitor displayed a timestamp dated forty years earlier. A message appeared beneath it, written in plain English: please do not repeat the experiment. Elena asked her assistant if he had typed the message. He shook his head.",
+    "raw_asr": "Suddenly, the monitor displayed a timestamp dated 40 years earlier. A message appeared beneath it, written in plain English Please do not repeat the experiment. Elena asked her assistant if he had typed the message. He shook his head.",
+    "seconds": 1.002489260000175
+  },
+  {
+    "chunk": 7,
+    "audio": "en-07.wav",
+    "reference": "The clock reached twelve forty-three, then jumped backward by one minute. The thermometer reported a temperature below absolute zero. That reading was physically impossible under the stated conditions. The obvious conclusion was to check whether the instrument had failed.",
+    "raw_asr": "The clock reached 12 43, then jumped backward by one minute. The thermometer reported a temperature below absolute zero. That reading was physically impossible under the stated conditions. The obvious conclusion was to check whether the instrument had failed.",
+    "seconds": 0.902504608000072
+  },
+  {
+    "chunk": 8,
+    "audio": "en-08.wav",
+    "reference": "Now please answer my question. What scientific tool did Elena use to examine the signal, what was the exact tolerance, and why should she check the thermometer before claiming a supernatural event? Give a short, factual answer, and preserve the decimal value.",
+    "raw_asr": "Now, please answer my question. What scientific tool did Elena use to examine the signal? What was the exact tolerance? And why should she check the thermometer before claiming a supernatural event? Give a short, factual answer and preserve the decimal value.",
+    "seconds": 1.3496588939999583
+  }
+]

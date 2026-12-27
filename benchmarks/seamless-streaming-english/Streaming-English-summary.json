@@ -1,0 +1,9 @@
+{
+  "native_duration": 118.78,
+  "inference_seconds": 550.7872622819959,
+  "median_first_audio_compute_s": 1.7504300669997974,
+  "median_first_audio_source_s": 2.24,
+  "early_audio_count": 8,
+  "exact120_sha256": "8efb4c6cf699fb3802d6959b97b4145694486367ffadf1953fd713194fb4f94b",
+  "peak_rss_mib": 7277.421875
+}

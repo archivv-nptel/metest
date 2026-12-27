@@ -1,0 +1,9 @@
+{
+  "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "arch": "x86_64",
+  "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+  "affinity_logical_cpus": 9,
+  "mem_total": "MemTotal:       10206448 kB",
+  "gpu": "No accelerator used; CPU backend selected in logs",
+  "note": "Cloud computer was reattached mid-run; observed throughput changed, no claim of tightly controlled hardware timing."
+}

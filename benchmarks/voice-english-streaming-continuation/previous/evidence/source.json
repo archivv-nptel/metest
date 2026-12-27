@@ -1,0 +1,91 @@
+{
+  "chunks": [
+    {
+      "chunk": 1,
+      "reference": "At twenty minutes past midnight, the research station received a signal that was not supposed to exist. The observatory had been abandoned for nearly forty years. The receiver was disconnected, and the nearest road had collapsed in the winter flood.",
+      "raw_seconds": 12.64,
+      "tts_seconds": 1.7773624559999917,
+      "audio": "en-01.wav",
+      "source_seconds": 13.138375,
+      "start_seconds": 0.0,
+      "sha256": "6133e2ec3a36a463bdd9c7517c0eed12e2ea11bd4bd85af7078b26f67e6ce2a8"
+    },
+    {
+      "chunk": 2,
+      "reference": "Yet the signal returned every seventeen seconds, precisely on schedule. Doctor Elena Voss asked her assistant to compare the waveform with the previous night's recordings. They found a narrow spectral peak near eleven kilohertz. It was too stable to be accidental.",
+      "raw_seconds": 14.72,
+      "tts_seconds": 1.9291674490000332,
+      "audio": "en-02.wav",
+      "source_seconds": 15.3013125,
+      "start_seconds": 13.338375,
+      "sha256": "7a43b16595e298cfb790dd1a8e11b602c345891851b22d381d925fb1c19a21c2"
+    },
+    {
+      "chunk": 3,
+      "reference": "Elena explained that a Fourier transform separates a time-domain signal into frequency components, much as a prism separates white light into a spectrum. A repeating impulse creates a distinctive sequence of harmonics. A change in phase can alter the pattern.",
+      "raw_seconds": 13.92,
+      "tts_seconds": 1.952808032999883,
+      "audio": "en-03.wav",
+      "source_seconds": 14.469625,
+      "start_seconds": 28.8396875,
+      "sha256": "c501d1a83a062e6a19b1f28f6ee4ee38e6422db8d2cd7441b3fffb636ade884b"
+    },
+    {
+      "chunk": 4,
+      "reference": "The amplitude increased whenever someone spoke inside the control room. They switched off the microphones and repeated the experiment. Nothing changed. They isolated the battery and removed the antenna cable, yet the spectral peak was still visible on the screen.",
+      "raw_seconds": 13.76,
+      "tts_seconds": 1.631875440000158,
+      "audio": "en-04.wav",
+      "source_seconds": 14.303125,
+      "start_seconds": 43.5093125,
+      "sha256": "b70f73e7a16c2b205f0384def325c690cb9d85241cc4239bd0615b5f2e5cc314"
+    },
+    {
+      "chunk": 5,
+      "reference": "A careful scientist investigates measurement artifacts, faulty shielding, and electromagnetic coupling before proposing an extraordinary explanation. The tolerance of the reference instrument was zero point zero zero three millimeters, not zero point zero three millimeters. The ninety-ninth measurement was recorded.",
+      "raw_seconds": 16.56,
+      "tts_seconds": 1.9573284919999878,
+      "audio": "en-05.wav",
+      "source_seconds": 17.213625,
+      "start_seconds": 58.0124375,
+      "sha256": "688637a039747813a3df7f4a80516210f99f728ce49bb9129a7cba6305760bb1"
+    },
+    {
+      "chunk": 6,
+      "reference": "Suddenly the monitor displayed a timestamp dated forty years earlier. A message appeared beneath it, written in plain English: please do not repeat the experiment. Elena asked her assistant if he had typed the message. He shook his head.",
+      "raw_seconds": 13.44,
+      "tts_seconds": 1.67873001199996,
+      "audio": "en-06.wav",
+      "source_seconds": 13.970125,
+      "start_seconds": 75.4260625,
+      "sha256": "734a760b2ea2c8705c49b36255dab1a5a1c8eb30e07e1a52855c765eb88f2136"
+    },
+    {
+      "chunk": 7,
+      "reference": "The clock reached twelve forty-three, then jumped backward by one minute. The thermometer reported a temperature below absolute zero. That reading was physically impossible under the stated conditions. The obvious conclusion was to check whether the instrument had failed.",
+      "raw_seconds": 13.68,
+      "tts_seconds": 1.8458381099999315,
+      "audio": "en-07.wav",
+      "source_seconds": 14.219875,
+      "start_seconds": 89.5961875,
+      "sha256": "e732179fb153bbd89faa489027da52d1267c6e7dde8a11cc68807417ef35260e"
+    },
+    {
+      "chunk": 8,
+      "reference": "Now please answer my question. What scientific tool did Elena use to examine the signal, what was the exact tolerance, and why should she check the thermometer before claiming a supernatural event? Give a short, factual answer, and preserve the decimal value.",
+      "raw_seconds": 14.4,
+      "tts_seconds": 1.7990588050001861,
+      "audio": "en-08.wav",
+      "source_seconds": 14.9683125,
+      "start_seconds": 104.0160625,
+      "sha256": "9164ed90b455fe9bb0cd171f085e233337bd9f18f1104cb6c8cbe0c69ff06772"
+    }
+  ],
+  "input_seconds": 120.0,
+  "raw_speech_seconds": 113.12,
+  "tempo_factor": 0.961904761904762,
+  "interchunk_silence_seconds": 0.2,
+  "final_silence_seconds": 1.015625,
+  "tts_total_seconds": 15.807033520999994,
+  "source_audio_sha256": "d221845b4f69210dd8ebb269224140237a24f63d21d5cfbfc66abf94404acfa3"
+}

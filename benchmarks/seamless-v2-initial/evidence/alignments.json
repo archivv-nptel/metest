@@ -1,0 +1,1152 @@
+[
+  {
+    "chunk": 3,
+    "reference": "Elena explained that a Fourier transform separates a time-domain signal into frequency components, much as a prism separates white light into a spectrum. A repeating impulse creates a distinctive sequence of harmonics. A change in phase can alter the pattern.",
+    "alignment": {
+      "text": "Elena explained that a Fourier transform separates a time-domain signal into frequency components, much as a prism separates white light into a spectrum. A repeating impulse creates a distinctive sequence of harmonics. A change in phase can alter the pattern.",
+      "chunks": [
+        {
+          "text": "Elena",
+          "timestamp": [
+            0.11,
+            0.49
+          ]
+        },
+        {
+          "text": "explained",
+          "timestamp": [
+            0.49,
+            0.96
+          ]
+        },
+        {
+          "text": "that",
+          "timestamp": [
+            0.96,
+            1.06
+          ]
+        },
+        {
+          "text": "a",
+          "timestamp": [
+            1.06,
+            1.12
+          ]
+        },
+        {
+          "text": "Fourier",
+          "timestamp": [
+            1.12,
+            1.59
+          ]
+        },
+        {
+          "text": "transform",
+          "timestamp": [
+            1.59,
+            2.18
+          ]
+        },
+        {
+          "text": "separates",
+          "timestamp": [
+            2.18,
+            2.61
+          ]
+        },
+        {
+          "text": "a",
+          "timestamp": [
+            2.61,
+            2.67
+          ]
+        },
+        {
+          "text": "time-domain",
+          "timestamp": [
+            2.67,
+            3.33
+          ]
+        },
+        {
+          "text": "signal",
+          "timestamp": [
+            3.33,
+            3.74
+          ]
+        },
+        {
+          "text": "into",
+          "timestamp": [
+            3.75,
+            3.93
+          ]
+        },
+        {
+          "text": "frequency",
+          "timestamp": [
+            3.93,
+            4.43
+          ]
+        },
+        {
+          "text": "components,",
+          "timestamp": [
+            4.43,
+            5.02
+          ]
+        },
+        {
+          "text": "much",
+          "timestamp": [
+            5.35,
+            5.55
+          ]
+        },
+        {
+          "text": "as",
+          "timestamp": [
+            5.55,
+            5.64
+          ]
+        },
+        {
+          "text": "a",
+          "timestamp": [
+            5.64,
+            5.7
+          ]
+        },
+        {
+          "text": "prism",
+          "timestamp": [
+            5.7,
+            6.05
+          ]
+        },
+        {
+          "text": "separates",
+          "timestamp": [
+            6.05,
+            6.52
+          ]
+        },
+        {
+          "text": "white",
+          "timestamp": [
+            6.53,
+            6.78
+          ]
+        },
+        {
+          "text": "light",
+          "timestamp": [
+            6.78,
+            7.03
+          ]
+        },
+        {
+          "text": "into",
+          "timestamp": [
+            7.03,
+            7.22
+          ]
+        },
+        {
+          "text": "a",
+          "timestamp": [
+            7.22,
+            7.28
+          ]
+        },
+        {
+          "text": "spectrum.",
+          "timestamp": [
+            7.28,
+            7.77
+          ]
+        },
+        {
+          "text": "A",
+          "timestamp": [
+            8.51,
+            8.59
+          ]
+        },
+        {
+          "text": "repeating",
+          "timestamp": [
+            8.59,
+            9.07
+          ]
+        },
+        {
+          "text": "impulse",
+          "timestamp": [
+            9.07,
+            9.5
+          ]
+        },
+        {
+          "text": "creates",
+          "timestamp": [
+            9.5,
+            9.85
+          ]
+        },
+        {
+          "text": "a",
+          "timestamp": [
+            9.85,
+            9.91
+          ]
+        },
+        {
+          "text": "distinctive",
+          "timestamp": [
+            9.91,
+            10.45
+          ]
+        },
+        {
+          "text": "sequence",
+          "timestamp": [
+            10.45,
+            10.91
+          ]
+        },
+        {
+          "text": "of",
+          "timestamp": [
+            10.91,
+            11.03
+          ]
+        },
+        {
+          "text": "harmonics.",
+          "timestamp": [
+            11.03,
+            11.64
+          ]
+        },
+        {
+          "text": "A",
+          "timestamp": [
+            12.09,
+            12.15
+          ]
+        },
+        {
+          "text": "change",
+          "timestamp": [
+            12.15,
+            12.48
+          ]
+        },
+        {
+          "text": "in",
+          "timestamp": [
+            12.48,
+            12.58
+          ]
+        },
+        {
+          "text": "phase",
+          "timestamp": [
+            12.58,
+            12.93
+          ]
+        },
+        {
+          "text": "can",
+          "timestamp": [
+            12.93,
+            13.09
+          ]
+        },
+        {
+          "text": "alter",
+          "timestamp": [
+            13.09,
+            13.34
+          ]
+        },
+        {
+          "text": "the",
+          "timestamp": [
+            13.34,
+            13.42
+          ]
+        },
+        {
+          "text": "pattern.",
+          "timestamp": [
+            13.42,
+            13.8
+          ]
+        }
+      ],
+      "unaligned_words": [],
+      "alignment_error": null
+    }
+  },
+  {
+    "chunk": 4,
+    "reference": "The amplitude increased whenever someone spoke inside the control room. They switched off the microphones and repeated the experiment. Nothing changed. They isolated the battery and removed the antenna cable, yet the spectral peak was still visible on the screen.",
+    "alignment": {
+      "text": "The amplitude increased whenever someone spoke inside the control room. They switched off the microphones and repeated the experiment. Nothing changed. They isolated the battery and removed the antenna cable, yet the spectral peak was still visible on the screen.",
+      "chunks": [
+        {
+          "text": "The",
+          "timestamp": [
+            0.13,
+            0.3
+          ]
+        },
+        {
+          "text": "amplitude",
+          "timestamp": [
+            0.32,
+            0.83
+          ]
+        },
+        {
+          "text": "increased",
+          "timestamp": [
+            0.83,
+            1.39
+          ]
+        },
+        {
+          "text": "whenever",
+          "timestamp": [
+            1.4,
+            1.67
+          ]
+        },
+        {
+          "text": "someone",
+          "timestamp": [
+            1.67,
+            2.0
+          ]
+        },
+        {
+          "text": "spoke",
+          "timestamp": [
+            2.0,
+            2.34
+          ]
+        },
+        {
+          "text": "inside",
+          "timestamp": [
+            2.34,
+            2.72
+          ]
+        },
+        {
+          "text": "the",
+          "timestamp": [
+            2.72,
+            2.79
+          ]
+        },
+        {
+          "text": "control",
+          "timestamp": [
+            2.79,
+            3.19
+          ]
+        },
+        {
+          "text": "room.",
+          "timestamp": [
+            3.19,
+            3.44
+          ]
+        },
+        {
+          "text": "They",
+          "timestamp": [
+            3.89,
+            4.0
+          ]
+        },
+        {
+          "text": "switched",
+          "timestamp": [
+            4.0,
+            4.35
+          ]
+        },
+        {
+          "text": "off",
+          "timestamp": [
+            4.35,
+            4.5
+          ]
+        },
+        {
+          "text": "the",
+          "timestamp": [
+            4.5,
+            4.58
+          ]
+        },
+        {
+          "text": "microphones",
+          "timestamp": [
+            4.58,
+            5.23
+          ]
+        },
+        {
+          "text": "and",
+          "timestamp": [
+            5.23,
+            5.36
+          ]
+        },
+        {
+          "text": "repeated",
+          "timestamp": [
+            5.36,
+            5.73
+          ]
+        },
+        {
+          "text": "the",
+          "timestamp": [
+            5.73,
+            5.82
+          ]
+        },
+        {
+          "text": "experiment.",
+          "timestamp": [
+            5.82,
+            6.33
+          ]
+        },
+        {
+          "text": "Nothing",
+          "timestamp": [
+            6.79,
+            7.11
+          ]
+        },
+        {
+          "text": "changed.",
+          "timestamp": [
+            7.11,
+            7.57
+          ]
+        },
+        {
+          "text": "They",
+          "timestamp": [
+            8.34,
+            8.53
+          ]
+        },
+        {
+          "text": "isolated",
+          "timestamp": [
+            8.56,
+            9.07
+          ]
+        },
+        {
+          "text": "the",
+          "timestamp": [
+            9.07,
+            9.14
+          ]
+        },
+        {
+          "text": "battery",
+          "timestamp": [
+            9.14,
+            9.63
+          ]
+        },
+        {
+          "text": "and",
+          "timestamp": [
+            9.63,
+            9.75
+          ]
+        },
+        {
+          "text": "removed",
+          "timestamp": [
+            9.75,
+            10.14
+          ]
+        },
+        {
+          "text": "the",
+          "timestamp": [
+            10.14,
+            10.27
+          ]
+        },
+        {
+          "text": "antenna",
+          "timestamp": [
+            10.27,
+            10.63
+          ]
+        },
+        {
+          "text": "cable,",
+          "timestamp": [
+            10.63,
+            11.04
+          ]
+        },
+        {
+          "text": "yet",
+          "timestamp": [
+            11.36,
+            11.53
+          ]
+        },
+        {
+          "text": "the",
+          "timestamp": [
+            11.53,
+            11.6
+          ]
+        },
+        {
+          "text": "spectral",
+          "timestamp": [
+            11.6,
+            11.99
+          ]
+        },
+        {
+          "text": "peak",
+          "timestamp": [
+            11.99,
+            12.3
+          ]
+        },
+        {
+          "text": "was",
+          "timestamp": [
+            12.3,
+            12.42
+          ]
+        },
+        {
+          "text": "still",
+          "timestamp": [
+            12.42,
+            12.68
+          ]
+        },
+        {
+          "text": "visible",
+          "timestamp": [
+            12.68,
+            13.06
+          ]
+        },
+        {
+          "text": "on",
+          "timestamp": [
+            13.06,
+            13.15
+          ]
+        },
+        {
+          "text": "the",
+          "timestamp": [
+            13.15,
+            13.22
+          ]
+        },
+        {
+          "text": "screen.",
+          "timestamp": [
+            13.22,
+            13.61
+          ]
+        }
+      ],
+      "unaligned_words": [],
+      "alignment_error": null
+    }
+  },
+  {
+    "chunk": 6,
+    "reference": "Suddenly the monitor displayed a timestamp dated forty years earlier. A message appeared beneath it, written in plain English: please do not repeat the experiment. Elena asked her assistant if he had typed the message. He shook his head.",
+    "alignment": {
+      "text": "Suddenly the monitor displayed a timestamp dated forty years earlier. A message appeared beneath it, written in plain English: please do not repeat the experiment. Elena asked her assistant if he had typed the message. He shook his head.",
+      "chunks": [
+        {
+          "text": "Suddenly",
+          "timestamp": [
+            0.08,
+            0.5
+          ]
+        },
+        {
+          "text": "the",
+          "timestamp": [
+            0.5,
+            0.59
+          ]
+        },
+        {
+          "text": "monitor",
+          "timestamp": [
+            0.59,
+            1.03
+          ]
+        },
+        {
+          "text": "displayed",
+          "timestamp": [
+            1.03,
+            1.45
+          ]
+        },
+        {
+          "text": "a",
+          "timestamp": [
+            1.45,
+            1.51
+          ]
+        },
+        {
+          "text": "timestamp",
+          "timestamp": [
+            1.51,
+            2.22
+          ]
+        },
+        {
+          "text": "dated",
+          "timestamp": [
+            2.23,
+            2.49
+          ]
+        },
+        {
+          "text": "forty",
+          "timestamp": [
+            2.49,
+            2.82
+          ]
+        },
+        {
+          "text": "years",
+          "timestamp": [
+            2.83,
+            3.12
+          ]
+        },
+        {
+          "text": "earlier.",
+          "timestamp": [
+            3.12,
+            3.52
+          ]
+        },
+        {
+          "text": "A",
+          "timestamp": [
+            4.27,
+            4.35
+          ]
+        },
+        {
+          "text": "message",
+          "timestamp": [
+            4.35,
+            4.72
+          ]
+        },
+        {
+          "text": "appeared",
+          "timestamp": [
+            4.72,
+            5.06
+          ]
+        },
+        {
+          "text": "beneath",
+          "timestamp": [
+            5.06,
+            5.36
+          ]
+        },
+        {
+          "text": "it,",
+          "timestamp": [
+            5.36,
+            5.5
+          ]
+        },
+        {
+          "text": "written",
+          "timestamp": [
+            5.78,
+            6.02
+          ]
+        },
+        {
+          "text": "in",
+          "timestamp": [
+            6.02,
+            6.15
+          ]
+        },
+        {
+          "text": "plain",
+          "timestamp": [
+            6.15,
+            6.44
+          ]
+        },
+        {
+          "text": "English:",
+          "timestamp": [
+            6.44,
+            6.86
+          ]
+        },
+        {
+          "text": "please",
+          "timestamp": [
+            7.17,
+            7.44
+          ]
+        },
+        {
+          "text": "do",
+          "timestamp": [
+            7.44,
+            7.55
+          ]
+        },
+        {
+          "text": "not",
+          "timestamp": [
+            7.55,
+            7.74
+          ]
+        },
+        {
+          "text": "repeat",
+          "timestamp": [
+            7.74,
+            8.07
+          ]
+        },
+        {
+          "text": "the",
+          "timestamp": [
+            8.07,
+            8.18
+          ]
+        },
+        {
+          "text": "experiment.",
+          "timestamp": [
+            8.18,
+            8.7
+          ]
+        },
+        {
+          "text": "Elena",
+          "timestamp": [
+            9.18,
+            9.49
+          ]
+        },
+        {
+          "text": "asked",
+          "timestamp": [
+            9.52,
+            9.79
+          ]
+        },
+        {
+          "text": "her",
+          "timestamp": [
+            9.79,
+            9.9
+          ]
+        },
+        {
+          "text": "assistant",
+          "timestamp": [
+            9.9,
+            10.39
+          ]
+        },
+        {
+          "text": "if",
+          "timestamp": [
+            10.39,
+            10.5
+          ]
+        },
+        {
+          "text": "he",
+          "timestamp": [
+            10.5,
+            10.6
+          ]
+        },
+        {
+          "text": "had",
+          "timestamp": [
+            10.6,
+            10.79
+          ]
+        },
+        {
+          "text": "typed",
+          "timestamp": [
+            10.79,
+            11.04
+          ]
+        },
+        {
+          "text": "the",
+          "timestamp": [
+            11.05,
+            11.11
+          ]
+        },
+        {
+          "text": "message.",
+          "timestamp": [
+            11.11,
+            11.61
+          ]
+        },
+        {
+          "text": "He",
+          "timestamp": [
+            12.32,
+            12.45
+          ]
+        },
+        {
+          "text": "shook",
+          "timestamp": [
+            12.45,
+            12.72
+          ]
+        },
+        {
+          "text": "his",
+          "timestamp": [
+            12.72,
+            12.85
+          ]
+        },
+        {
+          "text": "head.",
+          "timestamp": [
+            12.86,
+            13.12
+          ]
+        }
+      ],
+      "unaligned_words": [],
+      "alignment_error": null
+    }
+  },
+  {
+    "chunk": 7,
+    "reference": "The clock reached twelve forty-three, then jumped backward by one minute. The thermometer reported a temperature below absolute zero. That reading was physically impossible under the stated conditions. The obvious conclusion was to check whether the instrument had failed.",
+    "alignment": {
+      "text": "The clock reached twelve forty-three, then jumped backward by one minute. The thermometer reported a temperature below absolute zero. That reading was physically impossible under the stated conditions. The obvious conclusion was to check whether the instrument had failed.",
+      "chunks": [
+        {
+          "text": "The",
+          "timestamp": [
+            0.14,
+            0.23
+          ]
+        },
+        {
+          "text": "clock",
+          "timestamp": [
+            0.23,
+            0.59
+          ]
+        },
+        {
+          "text": "reached",
+          "timestamp": [
+            0.59,
+            0.85
+          ]
+        },
+        {
+          "text": "twelve",
+          "timestamp": [
+            0.87,
+            1.1
+          ]
+        },
+        {
+          "text": "forty-three,",
+          "timestamp": [
+            1.1,
+            1.73
+          ]
+        },
+        {
+          "text": "then",
+          "timestamp": [
+            2.06,
+            2.24
+          ]
+        },
+        {
+          "text": "jumped",
+          "timestamp": [
+            2.24,
+            2.51
+          ]
+        },
+        {
+          "text": "backward",
+          "timestamp": [
+            2.51,
+            2.89
+          ]
+        },
+        {
+          "text": "by",
+          "timestamp": [
+            2.89,
+            3.02
+          ]
+        },
+        {
+          "text": "one",
+          "timestamp": [
+            3.02,
+            3.26
+          ]
+        },
+        {
+          "text": "minute.",
+          "timestamp": [
+            3.26,
+            3.51
+          ]
+        },
+        {
+          "text": "The",
+          "timestamp": [
+            3.89,
+            3.96
+          ]
+        },
+        {
+          "text": "thermometer",
+          "timestamp": [
+            3.96,
+            4.44
+          ]
+        },
+        {
+          "text": "reported",
+          "timestamp": [
+            4.44,
+            4.86
+          ]
+        },
+        {
+          "text": "a",
+          "timestamp": [
+            4.86,
+            4.92
+          ]
+        },
+        {
+          "text": "temperature",
+          "timestamp": [
+            4.92,
+            5.37
+          ]
+        },
+        {
+          "text": "below",
+          "timestamp": [
+            5.37,
+            5.65
+          ]
+        },
+        {
+          "text": "absolute",
+          "timestamp": [
+            5.68,
+            6.16
+          ]
+        },
+        {
+          "text": "zero.",
+          "timestamp": [
+            6.16,
+            6.53
+          ]
+        },
+        {
+          "text": "That",
+          "timestamp": [
+            7.26,
+            7.51
+          ]
+        },
+        {
+          "text": "reading",
+          "timestamp": [
+            7.52,
+            7.8
+          ]
+        },
+        {
+          "text": "was",
+          "timestamp": [
+            7.8,
+            7.98
+          ]
+        },
+        {
+          "text": "physically",
+          "timestamp": [
+            7.98,
+            8.44
+          ]
+        },
+        {
+          "text": "impossible",
+          "timestamp": [
+            8.44,
+            9.04
+          ]
+        },
+        {
+          "text": "under",
+          "timestamp": [
+            9.04,
+            9.2
+          ]
+        },
+        {
+          "text": "the",
+          "timestamp": [
+            9.2,
+            9.29
+          ]
+        },
+        {
+          "text": "stated",
+          "timestamp": [
+            9.29,
+            9.65
+          ]
+        },
+        {
+          "text": "conditions.",
+          "timestamp": [
+            9.65,
+            10.25
+          ]
+        },
+        {
+          "text": "The",
+          "timestamp": [
+            10.67,
+            10.77
+          ]
+        },
+        {
+          "text": "obvious",
+          "timestamp": [
+            10.77,
+            11.18
+          ]
+        },
+        {
+          "text": "conclusion",
+          "timestamp": [
+            11.18,
+            11.72
+          ]
+        },
+        {
+          "text": "was",
+          "timestamp": [
+            11.72,
+            11.85
+          ]
+        },
+        {
+          "text": "to",
+          "timestamp": [
+            11.85,
+            11.95
+          ]
+        },
+        {
+          "text": "check",
+          "timestamp": [
+            11.95,
+            12.26
+          ]
+        },
+        {
+          "text": "whether",
+          "timestamp": [
+            12.27,
+            12.48
+          ]
+        },
+        {
+          "text": "the",
+          "timestamp": [
+            12.48,
+            12.64
+          ]
+        },
+        {
+          "text": "instrument",
+          "timestamp": [
+            12.64,
+            13.02
+          ]
+        },
+        {
+          "text": "had",
+          "timestamp": [
+            13.02,
+            13.18
+          ]
+        },
+        {
+          "text": "failed.",
+          "timestamp": [
+            13.18,
+            13.58
+          ]
+        }
+      ],
+      "unaligned_words": [],
+      "alignment_error": null
+    }
+  }
+]

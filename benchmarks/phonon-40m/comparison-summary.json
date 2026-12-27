@@ -1,0 +1,76 @@
+{
+  "TTS": {
+    "31M": {
+      "clips": 8,
+      "audio_seconds": 396.18,
+      "TTS_seconds": 142.6374477549998,
+      "rtfx": 2.7775314704206973,
+      "peak_RSS_MiB": 364.640625
+    },
+    "40M": {
+      "clips": 8,
+      "audio_seconds": 394.82,
+      "TTS_seconds": 185.58652015400025,
+      "rtfx": 2.127417442130911,
+      "peak_RSS_MiB": 350.58984375
+    }
+  },
+  "pipeline": {
+    "31M + Nano": {
+      "ASR_seconds": 157.67771409600002,
+      "errors": 49,
+      "reference_words": 1213,
+      "WER_pct": 4.03957131079967
+    },
+    "31M + 2B": {
+      "ASR_seconds": 651.2902133030004,
+      "errors": 45,
+      "reference_words": 1213,
+      "WER_pct": 3.709810387469085
+    },
+    "40M + Nano": {
+      "ASR_seconds": 224.658204286,
+      "errors": 46,
+      "reference_words": 1213,
+      "WER_pct": 3.7922506183017313
+    },
+    "40M + 2B": {
+      "ASR_seconds": 531.3594519659994,
+      "errors": 43,
+      "reference_words": 1213,
+      "WER_pct": 3.544929925803792
+    }
+  },
+  "model_files": {
+    "model.q8.gguf": {
+      "size": 74553568,
+      "sha256": "f6acc8f43cb296be31341b4428a6f01b6402659cd0039b624c4aea224936cf95",
+      "verification": "publisher SHA-256",
+      "git_blob_oid": "4a49556ebbc498104c18ed83c7909750bafaccb9"
+    },
+    "config.json": {
+      "size": 4634,
+      "sha256": "3e89e90b9e7ae5a74c6b4e694960c37fd2ec85906d84adfcc1440c64307aa4f1",
+      "verification": "publisher git blob OID",
+      "git_blob_oid": "f6852aa041b306de1f34bbe6dc38f17073cc332e"
+    },
+    "tokenizer.json": {
+      "size": 277967,
+      "sha256": "691a00068fa7b989f2f3e5ae5daa2d1a5bb319f2d5360deafcfb19a8bb6e7936",
+      "verification": "publisher git blob OID",
+      "git_blob_oid": "70d39980cb2154bd364dbed8424b1343923a03e2"
+    },
+    "default-voice.safetensors": {
+      "size": 256136,
+      "sha256": "0de1098d1051686a138d068e83ff09deb5053328bc74ec9541a1fdb90bfc24da",
+      "verification": "publisher SHA-256",
+      "git_blob_oid": "650f93f025a9177b7320b4434fa12a986f9f152b"
+    },
+    "tokenizer.model": {
+      "size": 65045,
+      "sha256": "82e4572006d64d483317074c22c368e87779640b6f3a9dcd07b7caae32b030ce",
+      "verification": "publisher SHA-256",
+      "git_blob_oid": "542d27839550dddcc87185afbe856f0a7af7909e"
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{"model": "sano-heart", "stage": "voice-load", "voice": "heart", "seconds": 0.5808199529999456}
+{"model": "sano-heart", "stage": "voice-load", "voice": "hfc-nano", "seconds": 0.02168345900008717}
+{"model": "sano-heart", "stage": "tts", "lang": "en", "status": "error", "id": "01-horror-story", "error": "FrontendError('phoneme sequence has 677 tokens including BOS/EOS; maximum is 207')"}
+Traceback (most recent call last):
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 77, in <module>
+    st=time.perf_counter();a,sr,v=synth(turn['text'],('f' if model in ('sano-heart','sano-nano') and len(parts)==1 else turn['voice']),lang);a=np.asarray(a,np.float32).reshape(-1);assert len(a)>0 and np.isfinite(a).all(), 'empty or nonfinite audio';assert sr==24000
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 42, in synth
+    obj,name=get(voice,lang);r=obj.synthesize(text);return r.audio,r.sample_rate,name
+                               ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/engine.py", line 374, in synthesize
+    return self.synthesize_ids(self._nano_ids(text), duration_length_scale=duration_length_scale)
+                               ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/engine.py", line 289, in _nano_ids
+    ids, dropped = nano_g2p_module.phonemize(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/nano_g2p.py", line 1555, in phonemize
+    raise FrontendError(
+sanotts.nano_frontend.FrontendError: phoneme sequence has 677 tokens including BOS/EOS; maximum is 207
+{"model": "sano-heart", "stage": "tts", "lang": "en", "status": "error", "id": "02-horror-character", "error": "FrontendError('phoneme sequence has 342 tokens including BOS/EOS; maximum is 207')"}
+Traceback (most recent call last):
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 77, in <module>
+    st=time.perf_counter();a,sr,v=synth(turn['text'],('f' if model in ('sano-heart','sano-nano') and len(parts)==1 else turn['voice']),lang);a=np.asarray(a,np.float32).reshape(-1);assert len(a)>0 and np.isfinite(a).all(), 'empty or nonfinite audio';assert sr==24000
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 42, in synth
+    obj,name=get(voice,lang);r=obj.synthesize(text);return r.audio,r.sample_rate,name
+                               ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/engine.py", line 374, in synthesize
+    return self.synthesize_ids(self._nano_ids(text), duration_length_scale=duration_length_scale)
+                               ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/engine.py", line 289, in _nano_ids
+    ids, dropped = nano_g2p_module.phonemize(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/nano_g2p.py", line 1555, in phonemize
+    raise FrontendError(
+sanotts.nano_frontend.FrontendError: phoneme sequence has 342 tokens including BOS/EOS; maximum is 207
+{"model": "sano-heart", "stage": "tts", "lang": "en", "status": "error", "id": "03-technical-explanation", "error": "FrontendError('phoneme sequence has 872 tokens including BOS/EOS; maximum is 207')"}
+Traceback (most recent call last):
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 77, in <module>
+    st=time.perf_counter();a,sr,v=synth(turn['text'],('f' if model in ('sano-heart','sano-nano') and len(parts)==1 else turn['voice']),lang);a=np.asarray(a,np.float32).reshape(-1);assert len(a)>0 and np.isfinite(a).all(), 'empty or nonfinite audio';assert sr==24000
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 42, in synth
+    obj,name=get(voice,lang);r=obj.synthesize(text);return r.audio,r.sample_rate,name
+                               ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/engine.py", line 374, in synthesize
+    return self.synthesize_ids(self._nano_ids(text), duration_length_scale=duration_length_scale)
+                               ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/engine.py", line 289, in _nano_ids
+    ids, dropped = nano_g2p_module.phonemize(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/nano_g2p.py", line 1555, in phonemize
+    raise FrontendError(
+sanotts.nano_frontend.FrontendError: phoneme sequence has 872 tokens including BOS/EOS; maximum is 207
+{"model": "sano-heart", "stage": "tts", "lang": "en", "status": "error", "id": "04-science-explanation", "error": "FrontendError('phoneme sequence has 807 tokens including BOS/EOS; maximum is 207')"}
+Traceback (most recent call last):
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 77, in <module>
+    st=time.perf_counter();a,sr,v=synth(turn['text'],('f' if model in ('sano-heart','sano-nano') and len(parts)==1 else turn['voice']),lang);a=np.asarray(a,np.float32).reshape(-1);assert len(a)>0 and np.isfinite(a).all(), 'empty or nonfinite audio';assert sr==24000
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 42, in synth
+    obj,name=get(voice,lang);r=obj.synthesize(text);return r.audio,r.sample_rate,name
+                               ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/engine.py", line 374, in synthesize
+    return self.synthesize_ids(self._nano_ids(text), duration_length_scale=duration_length_scale)
+                               ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/engine.py", line 289, in _nano_ids
+    ids, dropped = nano_g2p_module.phonemize(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/nano_g2p.py", line 1555, in phonemize
+    raise FrontendError(
+sanotts.nano_frontend.FrontendError: phoneme sequence has 807 tokens including BOS/EOS; maximum is 207
+{"model": "sano-heart", "stage": "tts", "lang": "en", "status": "error", "id": "05-numbers-structured", "error": "FrontendError('phoneme sequence has 737 tokens including BOS/EOS; maximum is 207')"}
+Traceback (most recent call last):
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 77, in <module>
+    st=time.perf_counter();a,sr,v=synth(turn['text'],('f' if model in ('sano-heart','sano-nano') and len(parts)==1 else turn['voice']),lang);a=np.asarray(a,np.float32).reshape(-1);assert len(a)>0 and np.isfinite(a).all(), 'empty or nonfinite audio';assert sr==24000
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 42, in synth
+    obj,name=get(voice,lang);r=obj.synthesize(text);return r.audio,r.sample_rate,name
+                               ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/engine.py", line 374, in synthesize
+    return self.synthesize_ids(self._nano_ids(text), duration_length_scale=duration_length_scale)
+                               ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/engine.py", line 289, in _nano_ids
+    ids, dropped = nano_g2p_module.phonemize(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/nano_g2p.py", line 1555, in phonemize
+    raise FrontendError(
+sanotts.nano_frontend.FrontendError: phoneme sequence has 737 tokens including BOS/EOS; maximum is 207
+{"model": "sano-heart", "stage": "tts", "lang": "en", "status": "error", "id": "06-names-and-homophones", "error": "FrontendError('phoneme sequence has 622 tokens including BOS/EOS; maximum is 207')"}
+Traceback (most recent call last):
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 77, in <module>
+    st=time.perf_counter();a,sr,v=synth(turn['text'],('f' if model in ('sano-heart','sano-nano') and len(parts)==1 else turn['voice']),lang);a=np.asarray(a,np.float32).reshape(-1);assert len(a)>0 and np.isfinite(a).all(), 'empty or nonfinite audio';assert sr==24000
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 42, in synth
+    obj,name=get(voice,lang);r=obj.synthesize(text);return r.audio,r.sample_rate,name
+                               ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/engine.py", line 374, in synthesize
+    return self.synthesize_ids(self._nano_ids(text), duration_length_scale=duration_length_scale)
+                               ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/engine.py", line 289, in _nano_ids
+    ids, dropped = nano_g2p_module.phonemize(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/nano_g2p.py", line 1555, in phonemize
+    raise FrontendError(
+sanotts.nano_frontend.FrontendError: phoneme sequence has 622 tokens including BOS/EOS; maximum is 207
+{"model": "sano-heart", "stage": "tts", "status": "ok", "lang": "en", "id": "07-dialogue", "duration": 37.572, "elapsed": 0.5453909799998655, "file": "sano-heart-07-dialogue.wav", "sha256": "a471600f341a5bc9ae5429ae58de7d1b74c5fb53a50b8e89f2656b4c92fcf37c", "peak_rss_mib": 211.73046875, "peak": 0.4196619987487793}
+{"model": "sano-heart", "stage": "tts", "lang": "en", "status": "error", "id": "10-long-horror-explainer", "error": "FrontendError('phoneme sequence has 2283 tokens including BOS/EOS; maximum is 207')"}
+Traceback (most recent call last):
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 77, in <module>
+    st=time.perf_counter();a,sr,v=synth(turn['text'],('f' if model in ('sano-heart','sano-nano') and len(parts)==1 else turn['voice']),lang);a=np.asarray(a,np.float32).reshape(-1);assert len(a)>0 and np.isfinite(a).all(), 'empty or nonfinite audio';assert sr==24000
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 42, in synth
+    obj,name=get(voice,lang);r=obj.synthesize(text);return r.audio,r.sample_rate,name
+                               ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/engine.py", line 374, in synthesize
+    return self.synthesize_ids(self._nano_ids(text), duration_length_scale=duration_length_scale)
+                               ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/engine.py", line 289, in _nano_ids
+    ids, dropped = nano_g2p_module.phonemize(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/nano_g2p.py", line 1555, in phonemize
+    raise FrontendError(
+sanotts.nano_frontend.FrontendError: phoneme sequence has 2283 tokens including BOS/EOS; maximum is 207
+{"model": "sano-heart", "stage": "voice-load", "voice": "heart", "seconds": 0.8189037979998375}
+{"model": "sano-heart", "stage": "voice-load", "voice": "hfc-nano", "seconds": 0.021737792000067202}
+{"model": "sano-heart", "stage": "tts", "status": "ok", "lang": "en", "id": "01-horror-story", "duration": 46.654666666666664, "elapsed": 0.48597932300003777, "file": "sano-heart-01-horror-story.wav", "sha256": "0bf70fa17316406634c058ca318442647adb3cc9b91e6b73133345e889a11006", "peak_rss_mib": 206.2265625, "peak": 0.4137996435165405}
+{"model": "sano-heart", "stage": "tts", "status": "ok", "lang": "en", "id": "02-horror-character", "duration": 22.836, "elapsed": 0.19039426300014384, "file": "sano-heart-02-horror-character.wav", "sha256": "7a529d8315a987d2aa57920a1bb3970c59e72687975184dc21034ecf1ff0f629", "peak_rss_mib": 206.2265625, "peak": 0.4272199273109436}
+{"model": "sano-heart", "stage": "tts", "status": "ok", "lang": "en", "id": "03-technical-explanation", "duration": 56.138666666666666, "elapsed": 0.46178999499989004, "file": "sano-heart-03-technical-explanation.wav", "sha256": "87ee2b3cf7cd378c32e1aa957f095436b692014662b21a3bf6a55552d8b24672", "peak_rss_mib": 206.2265625, "peak": 0.42603516578674316}
+{"model": "sano-heart", "stage": "tts", "status": "ok", "lang": "en", "id": "04-science-explanation", "duration": 52.593333333333334, "elapsed": 0.3920482460000585, "file": "sano-heart-04-science-explanation.wav", "sha256": "cbb42f025cf0deb9b18b3a953721b6793ad2cf5b0b8a1cb140a69305791113c9", "peak_rss_mib": 206.2265625, "peak": 0.46775415539741516}
+{"model": "sano-heart", "stage": "tts", "lang": "en", "status": "error", "id": "05-numbers-structured", "error": "FrontendError('phoneme sequence has 245 tokens including BOS/EOS; maximum is 207')"}
+Traceback (most recent call last):
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 91, in <module>
+    st=time.perf_counter();a,sr,v=synth(turn['text'],('f' if model in ('sano-heart','sano-nano') and len(parts)==1 else turn['voice']),lang);a=np.asarray(a,np.float32).reshape(-1);assert len(a)>0 and np.isfinite(a).all(), 'empty or nonfinite audio';assert sr==24000
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 55, in synth
+    a,sr=piece(c);audio.extend(a)
+         ^^^^^^^^
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 47, in piece
+    r=obj.synthesize(t);return [r.audio],r.sample_rate
+      ^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/engine.py", line 374, in synthesize
+    return self.synthesize_ids(self._nano_ids(text), duration_length_scale=duration_length_scale)
+                               ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/engine.py", line 289, in _nano_ids
+    ids, dropped = nano_g2p_module.phonemize(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/nano_g2p.py", line 1555, in phonemize
+    raise FrontendError(
+sanotts.nano_frontend.FrontendError: phoneme sequence has 245 tokens including BOS/EOS; maximum is 207
+{"model": "sano-heart", "stage": "tts", "status": "ok", "lang": "en", "id": "06-names-and-homophones", "duration": 39.95333333333333, "elapsed": 0.3082367560000421, "file": "sano-heart-06-names-and-homophones.wav", "sha256": "89f7d26f180474731885703554633f9fdb4197f63540d0bd6e1bd30fb5ce52cc", "peak_rss_mib": 206.2265625, "peak": 0.41657665371894836}
+{"model": "sano-heart", "stage": "tts", "status": "ok", "lang": "en", "id": "10-long-horror-explainer", "duration": 149.26533333333333, "elapsed": 1.192943934999903, "file": "sano-heart-10-long-horror-explainer.wav", "sha256": "0d1214c1ab294d6b61a6f7f6ca568cc3d37fa97e38677cc121063caa3ebe8c06", "peak_rss_mib": 206.2265625, "peak": 0.5112096667289734}
+{"model": "sano-heart", "stage": "voice-load", "voice": "heart", "seconds": 0.6091515929999787}
+{"model": "sano-heart", "stage": "voice-load", "voice": "hfc-nano", "seconds": 0.018421455999941827}
+{"model": "sano-heart", "stage": "tts", "status": "ok", "lang": "en", "id": "05-numbers-structured", "duration": 47.202666666666666, "elapsed": 0.46387765800000125, "file": "sano-heart-05-numbers-structured.wav", "sha256": "c3f68d740cff0fc7e9f95c2f0f9ee7ddc6731845305dd5ddd59a3d3cd54378f4", "peak_rss_mib": 206.29296875, "peak": 0.39034247398376465}
+{"model": "sano-heart", "stage": "voice-load", "voice": "heart", "seconds": 0.4525065889999951}
+{"model": "sano-heart", "stage": "voice-load", "voice": "hfc-nano", "seconds": 0.02304899499995372}
+START sano-heart quick-en
+{"model": "sano-heart", "stage": "tts", "status": "ok", "lang": "en", "id": "quick-en", "duration": 3.9146666666666667, "elapsed": 0.13952101600011702, "file": "sano-heart-quick-en.wav", "sha256": "4d15aa9948d5f82f60e5231a8d705002a245e410acc43620357b26f59fe1056a", "peak_rss_mib": 206.42578125, "peak": 0.2632051110267639}

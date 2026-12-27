@@ -1,0 +1,72 @@
+[
+  {
+    "name": "omni",
+    "file": "major-tts-evidence/omni/10-long-horror-explainer.wav",
+    "native_audio_s": 139.64,
+    "tts_s": 1314.46,
+    "wer": 3.8235
+  },
+  {
+    "name": "ming",
+    "file": "major-tts-evidence/ming/10-long-horror-explainer.wav",
+    "native_audio_s": 112.3,
+    "tts_s": 161.383,
+    "wer": 10.0
+  },
+  {
+    "name": "qwen06",
+    "file": "major-tts-evidence/qwen06/10-long-horror-explainer.wav",
+    "native_audio_s": 138.88,
+    "tts_s": 221.661,
+    "wer": 62.0588
+  },
+  {
+    "name": "qwen17",
+    "file": "major-tts-evidence/qwen17/10-long-horror-explainer.wav",
+    "native_audio_s": 108.08,
+    "tts_s": 208.152,
+    "wer": 2.9412
+  },
+  {
+    "name": "breeze",
+    "file": "major-tts-evidence/breeze/10-long-horror-explainer.wav",
+    "native_audio_s": 139.94,
+    "tts_s": 381.52309694499945,
+    "wer": 1.7647
+  },
+  {
+    "name": "tiny-voca",
+    "file": "major-tts-evidence/previous/tiny-voca-long-story.mp3",
+    "native_audio_s": 116.08533,
+    "tts_s": 1.81081,
+    "wer": 3.235
+  },
+  {
+    "name": "sano-heart",
+    "file": "major-tts-evidence/previous/sano-heart-long-story.mp3",
+    "native_audio_s": 149.26533,
+    "tts_s": 1.19294,
+    "wer": 2.941
+  },
+  {
+    "name": "sano-nano",
+    "file": "major-tts-evidence/previous/sano-nano-long-story.mp3",
+    "native_audio_s": 147.772,
+    "tts_s": 0.76282,
+    "wer": 2.941
+  },
+  {
+    "name": "phonon40",
+    "file": "asr-benchmark/phonon40/10-long-horror-explainer.wav",
+    "native_audio_s": 119.76,
+    "tts_s": 46.69796,
+    "wer": 2.941
+  },
+  {
+    "name": "phonon31",
+    "file": "asr-benchmark/complex-english/10-long-horror-explainer.wav",
+    "native_audio_s": 120.4,
+    "tts_s": 46.037581659000125,
+    "wer": 2.941176470588235
+  }
+]

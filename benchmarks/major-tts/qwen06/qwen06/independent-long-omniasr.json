@@ -1,0 +1,62 @@
+[
+  {
+    "start_s": 0.0,
+    "end_s": 15.0,
+    "hyp": "at 20 minutes past midnight the research station received a signal that wasn't supposed to exist the observatory had been abandoned for nearly 40 years its receiver was disconnected its generator was empty and the nearest road had collapsed in the winter flood yet the signal returned every 17",
+    "asr_s": 1.1066421900000023
+  },
+  {
+    "start_s": 15.0,
+    "end_s": 30.0,
+    "hyp": "seconds precisely on schedule doctor elena vas asked her assistant to compare the way form against the previous knight's recordings at first the pattern resembled ordinary radio interference then they noticed a narrow spectral peak near 11even killehertz it was too stable to be accidental elena explained",
+    "asr_s": 1.1840751370000362
+  },
+  {
+    "start_s": 30.0,
+    "end_s": 45.0,
+    "hyp": "that a frier transform separates a time domain signal into frequency components much as a prism separates white light into a spectrum a repeating impulse creates a distinctive sequence of harmonics if the phase changes the peaks can shift even when the underlying source remains constant butt",
+    "asr_s": 1.258720902999812
+  },
+  {
+    "start_s": 45.0,
+    "end_s": 60.0,
+    "hyp": "tsignal had another feature its amplitude increased whenever someone spoke inside the control room they switched off the microphones and repeated the experiment nothing changed they isolated the battery removed the antenni cable and watched the spectromanalyzer the peak was still there a careful",
+    "asr_s": 1.3484087079996243
+  },
+  {
+    "start_s": 60.0,
+    "end_s": 75.0,
+    "hyp": "would investigate measurement artifacts faulty shielding and electro magnetic coupling before proposing an extraordinary explanation alena checked the calibration reference her assistant checked the equipment inventory net  neither",
+    "asr_s": 1.212506607999785
+  },
+  {
+    "start_s": 75.0,
+    "end_s": 90.0,
+    "hyp": "nnananananananann",
+    "asr_s": 1.2293882449998819
+  },
+  {
+    "start_s": 90.0,
+    "end_s": 105.0,
+    "hyp": "",
+    "asr_s": 1.117633158999979
+  },
+  {
+    "start_s": 105.0,
+    "end_s": 120.0,
+    "hyp": "please do not repeat the experiment alena stared at her assistant had he typed that message he shook his head the clock reached 243 then jumped backward by one minute all the instruments remained",
+    "asr_s": 1.1776036999999633
+  },
+  {
+    "start_s": 120.0,
+    "end_s": 135.0,
+    "hyp": "operational except the thermometer which reported a temperature below absolute zero that reading was physically impossible under the stated conditions the obvious conclusion was that the instrument had failed but when elena opened the laboratory door the corridor on the other side was not the corridor she remembered",
+    "asr_s": 1.1341727989997707
+  },
+  {
+    "start_s": 135.0,
+    "end_s": 138.88,
+    "hyp": "it was the station as it had looked 40 years ago on the night it was abandoned",
+    "asr_s": 0.25518670800011023
+  }
+]

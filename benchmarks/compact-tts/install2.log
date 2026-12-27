@@ -1,0 +1,15 @@
+Using CPython 3.12.16 interpreter at: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python
+Resolved 3 packages in 4.33s
+   Updating https://github.com/n4ze3m/dizione (HEAD)
+    Updated https://github.com/n4ze3m/dizione (8cd889e4de7be6bd1dd2e6891344a0729fa14dd4)
+   Building dizione @ git+https://github.com/n4ze3m/dizione@8cd889e4de7be6bd1dd2e6891344a0729fa14dd4
+Downloading sanotts (4.3MiB)
+Downloading piper-tts (33.2MiB)
+ Downloaded sanotts
+ Downloaded piper-tts
+      Built dizione @ git+https://github.com/n4ze3m/dizione@8cd889e4de7be6bd1dd2e6891344a0729fa14dd4
+Prepared 3 packages in 6.43s
+Installed 3 packages in 7ms
+ + dizione==0.1.0 (from git+https://github.com/n4ze3m/dizione@8cd889e4de7be6bd1dd2e6891344a0729fa14dd4)
+ + piper-tts==1.9.2
+ + sanotts==0.7.1

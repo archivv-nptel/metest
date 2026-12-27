@@ -1,0 +1,5 @@
+id,mode,gold,base_correct,wsp_correct,base_box,wsp_box,base_tokens,wsp_tokens,base_seconds,wsp_seconds,base_finish,wsp_finish
+publisher-demo,thinking,129,False,True,,129,32768,5762,1785.9636357620002,197.32431033000012,length,stop
+publisher-demo,nonthinking,129,True,False,129,100,2541,726,77.63672710100036,19.73140985700047,stop,stop
+test/algebra/776.json,thinking,-2,False,True,,-2,32768,13106,1850.8543677799998,544.9809046009996,length,stop
+test/algebra/776.json,nonthinking,-2,False,True,1,-2,1043,5454,29.721738962000018,179.45584991899887,stop,stop

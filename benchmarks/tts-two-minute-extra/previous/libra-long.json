@@ -1,0 +1,13 @@
+{
+  "name": "libra",
+  "backend": "native Torch eager CPU, BF16 talker, exact stored FP16 codec promoted FP32 with kernel layout conversion",
+  "source_revision": "b5db690a9158d5e83e5f61b359682842f382c0d5",
+  "audio_s": 154.16329166666668,
+  "tts_s": 443.55185388100017,
+  "load_s": 1.397290697000244,
+  "parts": 34,
+  "ref": "At twenty minutes past midnight, the research station received a signal that wasn't supposed to exist. The observatory had been abandoned for nearly forty years. Its receiver was disconnected, its generator was empty, and the nearest road had collapsed in the winter flood. Yet the signal returned every seventeen seconds, precisely on schedule. Doctor Elena Voss asked her assistant to compare the waveform against the previous night's recordings. At first, the pattern resembled ordinary radio interference. Then they noticed a narrow spectral peak near eleven kilohertz. It was too stable to be accidental. Elena explained that a Fourier transform separates a time domain signal into frequency components, much as a prism separates white light into a spectrum. A repeating impulse creates a distinctive sequence of harmonics. If the phase changes, the peaks can shift even when the underlying source remains constant. But this signal had another feature: its amplitude increased whenever someone spoke inside the control room. They switched off the microphones and repeated the experiment. Nothing changed. They isolated the battery, removed the antenna cable, and watched the spectrum analyzer. The peak was still there. A careful scientist would investigate measurement artifacts, faulty shielding, and electromagnetic coupling before proposing an extraordinary explanation. Elena checked the calibration reference. Her assistant checked the equipment inventory. Neither found anything unusual. Suddenly the monitor displayed a timestamp dated forty years earlier. A message appeared beneath it, written in plain English. Please do not repeat the experiment. Elena stared at her assistant. Had he typed that message? He shook his head. The clock reached twelve forty-three, then jumped backward by one minute. All the instruments remained operational, except the thermometer, which reported a temperature below absolute zero. That reading was physically impossible under the stated conditions. The obvious conclusion was that the instrument had failed. But when Elena opened the laboratory door, the corridor on the other side was not the corridor she remembered. It was the station as it had looked forty years ago, on the night it was abandoned.",
+  "sha256": "bfc4de3b246f64e7b87392ee83aa0fb6968543432fe3adedf48f96894a6ea82b",
+  "peak_rss_mib": 3093.51953125,
+  "file": "<WORKSPACE>/major-tts-evidence/previous/libra-long-story.wav"
+}

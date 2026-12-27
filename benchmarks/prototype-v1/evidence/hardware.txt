@@ -1,0 +1,14 @@
+2026-12-25T13:30:46+05:30
+model name	: AMD EPYC 9V74 80-Core Processor
+9
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext cpuid_fault vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid pausefilter pfthreshold v_vmsave_vmload avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm arch_capabilities
+               total        used        free      shared  buff/cache   available
+Mem:     10451402752   643059712  9909452800       24576   124358656  9808343040
+Swap:              0           0           0
+Filesystem       1B-blocks        Used  Available Use% Mounted on
+/dev/vdb       20957446144 10703228928 9163698176  54% <WORKSPACE>
+tmpfs           5225701376       32768 5225668608   1% /tmp
+<WORKSPACE>/asr-benchmark/nano-model
+<WORKSPACE>/asr-benchmark/phonon40/model
+4b59b6cec716eb988ac7e2e519293d42c5ddd6c615f58914849508f6d2bedc14  asr-benchmark/nano-model/model.safetensors
+f6acc8f43cb296be31341b4428a6f01b6402659cd0039b624c4aea224936cf95  asr-benchmark/phonon40/model/model.q8.gguf

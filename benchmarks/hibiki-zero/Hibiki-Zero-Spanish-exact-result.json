@@ -1,0 +1,29 @@
+{
+  "id": "es-120s",
+  "status": "ok",
+  "model": "hibiki-zero-3b-pytorch-bf16",
+  "input_seconds": 120,
+  "source_lang": "es",
+  "target": "en",
+  "source_sha256": "27a72488a21a6d0a1e1093904afd30a0b8946ad7a02f1c659506b01aebfc1d4d",
+  "source_reference": "agite ambos polvos secos juntos y después de hacerlo con las manos higienizadas y húmedas exprímalos para formar una bola por ejemplo todos los años los alumnos de la escuela bennet en carolina del norte diseñan una página web acerca de su viaje a la capital del estado y cada año la página se actualiza pero se conservan en línea las versiones previas que en la forma de álbum de recuerdos agite ambos polvos secos juntos y después de hacerlo con las manos higienizadas y húmedas exprímalos para formar una bola por ejemplo todos los años los alumnos de la escuela bennet en carolina del norte diseñan una página web acerca de su viaje a la capital del estado y cada año la página se actualiza pero se conservan en línea las versiones previas que en la forma de álbum de recuerdos agite ambos polvos secos juntos y después de hacerlo con las manos higienizadas y húmedas exprímalos para formar una bola por ejemplo todos los años los alumnos de la escuela bennet en carolina del norte diseñan una página web acerca de su viaje a la capital del estado y cada año la página se actualiza pero se conservan en línea las versiones previas que en la forma de álbum de recuerdos agite ambos polvos secos juntos y después de hacerlo con las manos higienizadas y húmedas exprímalos para formar una bola",
+  "output_file": "es-120s-to-en.wav",
+  "output_sha256": "889ded05cbd38a64b3a75dc11c4769a5ab68974a5182e04d994fea7870469389",
+  "output_seconds": 115.28,
+  "translation_text": "I help both poles together, and after doing it with hygienic and moist hands, squeeze them to form a ball. For example, every year, students at Bennett School in North Carolina design an online website about their trip to the state capital. And every year, the page is updated, but the previous versions are kept online in the form of a memory album. Shake both dry poles together, and after doing so, with your hands hygienic and moist, squeeze them out to form a ball. For example, every year, students at Bennett School in North Carolina design a website about their trip to the state capital. And every year, the page is updated, but the lower versions are kept online, and later, when an entire population, communities, stories, are kept online. For example, every year, the Bennett School page is updated, but the lower versions are kept online. In the form of a memory album, shake both dry poles together, and afterwards, tomorrow, with your hands hygienic and moist, squeeze them to form a ball. For example, every year, the students of Bennett School in North Carolina, the page, is updated. And later, I comment, leavequits fives high on the ground. My casebait was my project for the critical media magazine was called.com. But neither photo, page, WhatsApp, notebook, or word notebook, kit is kept online.ber. Continue. I highlight the useful things about this platform. For example. I shake my closep planes together, and after doing it with my hands hygienic and moist hands, I squeeze them to form a ball.",
+  "encode_seconds": 6.019083375002083,
+  "generation_seconds": 529.1726654640006,
+  "decode_seconds": 6.021123981001438,
+  "total_seconds": 541.2532237199994,
+  "first_generated_token": {
+    "compute_seconds": 2.65607128800184,
+    "source_consumed_s": 0.08
+  },
+  "first_nonpad_text_token": {
+    "compute_seconds": 12.553776050001034,
+    "source_consumed_s": 2.16
+  },
+  "natural_eos": true,
+  "peak_rss_mib": 7227.5390625,
+  "mode": "offline, batch source encoding; first token compute not live first audio"
+}

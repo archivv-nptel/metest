@@ -1,0 +1,63 @@
+n4ze3m/tiny-voca 5fe06641d0afecb3c04bc9faca2cf64d9b2b1600 False 33
+.gitattributes 2245
+LICENSE 11358
+README.md 11595
+config.json 2129
+cost.png 67156
+gguf/tiny-voca-f16.gguf 14917248
+gguf/tiny-voca-js.gguf 7988384
+gguf/tiny-voca-orig.gguf 23568000
+gguf/tiny-voca-q4_0.gguf 8699520
+gguf/tiny-voca-q8_0.gguf 10862208
+onnx/model.onnx 21386372
+phonemizer/LICENSE.cmudict 1754
+phonemizer/LICENSE.homograph-data 11358
+phonemizer/align.json 29729
+phonemizer/g2p.json 834
+phonemizer/g2p.npz 1840104
+phonemizer/homographs.json 51956
+phonemizer/lexicon.json 245
+phonemizer/lexicon.tsv 3454357
+phonemizer/sources.json 213
+samples/F2-1.wav 276012
+samples/F2-2.wav 261164
+samples/F2-3.wav 115756
+samples/F2-4.wav 279596
+samples/M2-1.wav 271916
+samples/M2-2.wav 231468
+samples/M2-3.wav 100396
+samples/M2-4.wav 252460
+tiny-voca.pt 18209221
+ampixa/sanoTTS 1b18567c3c86869bf3ce0eccb7db51bc18d06d35 False 50
+Ekam/Libra-TTS a29b9e64155bffd08966f180502ca412cb358c92 False 32
+.gitattributes 2130
+LICENSE 11357
+README.md 10807
+assets/banner-dark.png 437572
+assets/banner.png 395284
+codec.safetensors 373485748
+config.json 5117
+frontend/en_acronyms.txt 1999
+frontend/en_lexicon.tsv 10847
+frontend/zh_rare_tokens.json 118848
+model.safetensors 614335540
+onnx/decoder.onnx 456334536
+onnx/predictor.onnx 175268473
+onnx/talker.onnx 1110407765
+samples/ar_aliya.mp3 76844
+samples/de_omar.mp3 69164
+samples/en_bob.mp3 149804
+samples/en_nina.mp3 188204
+samples/en_sofia.mp3 150956
+samples/es_jon.mp3 107564
+samples/fr_nina.mp3 83372
+samples/hi_omar.mp3 103724
+samples/ja_maya.mp3 110252
+samples/ko_sam.mp3 84524
+samples/pa_bob.mp3 101036
+samples/pt_sofia.mp3 97196
+samples/zh_aliya.mp3 112556
+tokenizer.json 11424108
+tencent/LIVoice-Simul-0.6B HTTPError HTTP Error 401: Unauthorized
+SOURCE n4ze3m/tiny-voca 288643
+SOURCE ekambrar100/Libra-TTS 892812

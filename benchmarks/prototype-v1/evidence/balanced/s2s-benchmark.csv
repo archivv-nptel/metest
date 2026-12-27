@@ -1,0 +1,14 @@
+turn_id,User_Audio_s,STT_ms,LLM_TTFT_ms,TTS_First_Chunk_ms,Voice_to_Voice_TTFA_ms,Total_Turn_ms,Barge_In_Abort_ms,Peak_RSS_GiB,transcript,reply,status,case,reference,raw_input_s,profile,llm_affinity,tts_affinity,assistant_audio_s,Interrupt_injection_to_clear_ms,Old_packets_after_clear,Discarded_buffered_samples
+1,2.08,2081.117230000018,2967.1986869998364,1214.639258000716,10180.33589999959,28850.185614999646,,3.1542510986328125,"Hey, can you tell me what you do?","I'm a Liquid Foundation Model, or LFM for short. I was built by Liquid AI and am designed to run efficiently on devices like phones, laptops, and other edge hardware. My goal is to provide helpful responses while keeping things fast and private. What would you like to know more about?",ok,1,Hey can you tell me what you do?,2.08,balanced,"{0, 1, 2}","{8, 7}",16.64,,,
+2,4.928,2557.463901000119,2332.963094999286,440.6196070003716,13138.140672999725,31382.85341899973,,3.195545196533203,"What does 0.003 millimeters mean, and what is the 99th item?","0.003 millimeters is 3 micrometers, which is a very small unit of length used in precision measurements like engineering or microscopy.
+
+As for the ""99th item,"" I don't have access to any specific list or sequence you're referring to. Could you clarify what list or context you mean? For example, are you asking about an item number from a product catalog, a database entry, or something else entirely?",ok,2,What does zero point zero zero three millimeters mean and what is the ninety-ninth item?,4.96,balanced,"{0, 1, 2}","{8, 7}",23.44,,,
+3,4.224,3677.5934439992852,2067.1903649999877,547.2524670003622,12513.63319199936,14685.398251999686,383.8520819999758,3.195545196533203,"Tell me a long, scary story about an empty station at midnight.","Once, in the deep reaches of a forgotten space station orbiting a dead star, there was an",interrupted,3,"Tell me a long, scary story about an empty station at midnight.",4.32,balanced,"{0, 1, 2}","{8, 7}",0.7762916666666667,547.609614999601,0,10169
+4,3.168,2075.0751750001655,11447.445017999598,456.1148069997216,18274.95326999906,24874.312580998776,,3.2344589233398438,Stop the story and tell me a quick joke instead.,"Sure! Here's a quick one:
+
+Why do programmers prefer dark mode? Because light attracts bugs. 
+
+Want me to go on with that or something else?",ok,5,Stop the story and tell me a quick joke instead.,3.12,balanced,"{0, 1, 2}","{8, 7}",8.88,,,
+5,3.04,2035.2022589995613,1175.9691899997051,358.94251499939855,11279.952046999824,21283.76669499903,,3.244190216064453,What was the exact measurement I mentioned earlier?,"You mentioned 0.003 millimeters earlier, which is equal to 3 micrometers (µm). That's a very precise measurement—thousandths of a millimeter.
+
+Is there anything else you'd like to know?",ok,4,What was the exact measurement I mentioned earlier?,3.04,balanced,"{0, 1, 2}","{8, 7}",11.6,,,

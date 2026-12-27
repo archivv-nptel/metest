@@ -1,0 +1,1 @@
+{"id": "03-technical-explanation", "part": 1, "text": "Self-attention computes interactions between query and key vectors, then combines the corresponding value vectors.", "tts_s": 20.83742086700022, "duration": 8.24, "first_audio_s": 0.9573598139995738, "possible_cap_reached": false}

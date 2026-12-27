@@ -1,0 +1,35 @@
+{
+ "note":"Manual semantic judgments on exact text, not human listening. Ratings: pass = requested meaning achieved; partial = some important data correct but instruction/meaning problem; fail = core answer wrong or absent. Text-only comparison isolates model behavior but tokenization/prompt differences can also matter.",
+ "direct": {
+ "01-support-t1":{"mythos":"partial: wired jack suggestion for wireless headphones","base":"partial: useful volume/Bluetooth, irrelevant Wi-Fi and cable","lfm":"partial: useful device selection/restart but wired jack advice"},
+ "02-precision-t1":{"mythos":"pass: 0.003 versus 0.03, factor 10","base":"fail: factor 1000 and quotient 0.01 contradict","lfm":"pass: exact decimals and factor 10"},
+ "03-horror-t1":{"mythos":"pass: two suspenseful sentences","base":"pass: two fictional sentences","lfm":"pass: two suspenseful sentences"},
+ "04-reasoning-t1":{"mythos":"pass: 14 square meters","base":"fail: area 56 only, ignores quarter","lfm":"pass: 14 square meters"},
+ "05-noisy-call-t1":{"mythos":"fail: does not repeat requested time","base":"partial: correct Thursday 11:40 but claims change rather than repeat only","lfm":"partial: correct day/time but claims booking changed"},
+ "06-memory-t1":{"mythos":"partial: correct color but role reversal, Lena from ASR","base":"partial: Lena from ASR and asks irrelevant color question","lfm":"partial: recalls ASR Lena and turquoise, not original spelling Leena"},
+ "06-memory-t2":{"mythos":"fail: claims speaker identity as own","base":"fail: role reversal","lfm":"partial: correct actual ASR context, name spelling changed upstream"},
+ "07-hindi-t1":{"mythos":"fail: no numeric answer; response truncated","base":"fail: irrelevant child safety claim","lfm":"fail: malformed ASR quantity treated as 1; hallucinated preference"},
+ "08-bengali-t1":{"mythos":"fail: fabricated book description","base":"fail: says five books instead of three","lfm":"fail: says six books instead of three"},
+ "09-spanish-t1":{"mythos":"fail: inaccurate warming/droplets and irrelevant tree analogy","base":"partial: water droplets gathering, cooling/condensation absent","lfm":"fail: water droplets described as rising and clouds not falling due to wind, irrelevant questions"},
+ "10-french-t1":{"mythos":"pass: Friday 19h four; no completed reservation claim","base":"pass: Friday 19h four, proposes rather than confirms","lfm":"partial: correct three facts, adds invented candidate date and unrelated fields"}
+ },
+ "relay":{
+ "07-hindi-t1":{"mythos":"pass: nine mangoes","base":"pass: nine mangoes","lfm":"pass: nine mangoes, repetitive"},
+ "08-bengali-t1":{"mythos":"pass: three books","base":"pass: three books","lfm":"pass: three books"},
+ "09-spanish-t1":{"mythos":"partial: rises and cools but does not explain condensation","base":"fail: warm air hits ground, incorrect cause","lfm":"pass: rises, cools, water droplets"},
+ "10-french-t1":{"mythos":"fail: 9 PM instead of 19h inherited from translation","base":"fail: 9 PM inherited from translation","lfm":"fail: 9 PM inherited from translation"}
+ },
+ "translation_source":{
+ "01-support-t1":"pass: preserves headphone/laptop/no sound/three steps; literal wording",
+ "02-precision-t1":"fail: malformed first decimal ০.০.০৩; unsafe",
+ "03-horror-t1":"pass: core story/instruction retained; English loanwords",
+ "04-reasoning-t1":"pass: 14, 4, quarter, blue area retained",
+ "05-noisy-call-t1":"pass: Tuesday 9:15 → Thursday 11:40 and repeat-only instruction preserved",
+ "06-memory-t1":"partial: Leena transliterated as Lina; turquoise as awkward loanword",
+ "06-memory-t2":"pass: asks name and color",
+ "07-hindi-t1":"pass: 12/3/mangoes/sister preserved",
+ "08-bengali-t1":"pass: five books minus two, friend preserved",
+ "09-spanish-t1":"pass: cloud explanation, two simple sentences, age 10 preserved",
+ "10-french-t1":"fail: translates nineteen hours to nine o'clock; all downstream models echo wrong time"
+ }
+}

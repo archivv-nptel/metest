@@ -1,0 +1,820 @@
+
+# Resuming pending whole requests ['quick-en', 'zh-intro', 'spelled-en', '10-long-horror-explainer']
+[TRACE ts=20261227-073841] runtime.model.contract_spec /tmp/major-tts/runtime-portable/model_specs/ming3_tts.json
+[TRACE ts=20261227-073841] runtime.model.contract_spec /tmp/major-tts/runtime-portable/model_specs/ming3_tts.json
+[TRACE ts=20261227-073841] runtime.model.family ming3_tts
+[TRACE ts=20261227-073841] runtime.model.variant Ming 3.0 TTS 0.5B
+[TRACE ts=20261227-073841] runtime.model.root /tmp/audiocpp-gguf/35c1667a7da9f1ab
+[TRACE ts=20261227-073841] runtime.model.discovered_config_count 3
+[TRACE ts=20261227-073841] runtime.model.discovered_weight_count 2
+[TRACE ts=20261227-073841] runtime.model.task_count 3
+[TRACE ts=20261227-073841] runtime.model.language_count 7
+[TRACE ts=20261227-073841] runtime.model.supports_speaker_reference 1
+[TRACE ts=20261227-073841] runtime.model.supports_style_condition 1
+[TRACE ts=20261227-073841] runtime.model.supports_timestamps 0
+load_backend: loaded CPU backend from /tmp/major-tts/runtime-portable/libggml-cpu-zen4.so
+[TIMING ts=20261227-073842] flowloss.cfm.model.weights.ctx_reserved_mb 4
+[TIMING ts=20261227-073842] flowloss.cfm.model.weights.ctx_used_mb 0.04351806640625
+[TIMING ts=20261227-073842] flowloss.cfm.model.weights.buffer_mb 106.8050537109375
+[TIMING ts=20261227-073842] flowloss.cfm.model.weights.buffer_name CPU
+[TIMING ts=20261227-073842] ming3_tts.patch.ctx_reserved_mb 4
+[TIMING ts=20261227-073842] ming3_tts.patch.ctx_used_mb 0.676727294921875
+[TIMING ts=20261227-073842] linear_proj_audio.weights.ctx_reserved_mb 4
+[TIMING ts=20261227-073842] linear_proj_audio.weights.ctx_used_mb 0.0417633056640625
+[TIMING ts=20261227-073842] linear_proj_audio.weights.buffer_mb 103.4117431640625
+[TIMING ts=20261227-073842] linear_proj_audio.weights.buffer_name CPU
+[TIMING ts=20261227-073842] ming3_tts.patch.ctx_reserved_mb 4
+[TIMING ts=20261227-073842] ming3_tts.patch.ctx_used_mb 0.6679534912109375
+[TRACE ts=20261227-073842] ming3_tts.flow.timesteps shape=[11] size=11 samples=[0:0,1:0.00390625,2:0.0195312,3:0.0429688,4:0.0742188,5:0.167969,6:0.292969,7:0.445312,8:0.617188,9:0.804688,10:1]
+[TIMING ts=20261227-073842] ming3_tts.ar.weights.ctx_reserved_mb 4
+[TIMING ts=20261227-073842] ming3_tts.ar.weights.ctx_used_mb 0.0614166259765625
+[TIMING ts=20261227-073842] ming3_tts.ar.weights.buffer_mb 622.6886291503906
+[TIMING ts=20261227-073842] ming3_tts.ar.weights.buffer_name CPU
+[TIMING ts=20261227-073842] ming3_tts.vae.decoder.weights.ctx_reserved_mb 4
+[TIMING ts=20261227-073842] ming3_tts.vae.decoder.weights.ctx_used_mb 0.103179931640625
+[TIMING ts=20261227-073842] ming3_tts.vae.decoder.weights.buffer_mb 366.131103515625
+[TIMING ts=20261227-073842] ming3_tts.vae.decoder.weights.buffer_name CPU
+family=ming3_tts
+task=tts
+mode=offline
+audiocpp_cli failed: unknown Ming TTS request option: num_inference_steps. The option may be misspelled or require a newer audio.cpp runtime. Supported options: https://github.com/0xShug0/audio.cpp/blob/main/model_specs/ming3_tts.json. Update audio.cpp: https://github.com/0xShug0/audio.cpp/releases
+
+# Resuming pending whole requests ['quick-en', 'zh-intro', 'spelled-en', '10-long-horror-explainer']
+[TRACE ts=20261227-073856] runtime.model.contract_spec /tmp/major-tts/runtime-portable/model_specs/ming3_tts.json
+[TRACE ts=20261227-073856] runtime.model.contract_spec /tmp/major-tts/runtime-portable/model_specs/ming3_tts.json
+[TRACE ts=20261227-073856] runtime.model.family ming3_tts
+[TRACE ts=20261227-073856] runtime.model.variant Ming 3.0 TTS 0.5B
+[TRACE ts=20261227-073856] runtime.model.root /tmp/audiocpp-gguf/35c1667a7da9f1ab
+[TRACE ts=20261227-073856] runtime.model.discovered_config_count 3
+[TRACE ts=20261227-073856] runtime.model.discovered_weight_count 2
+[TRACE ts=20261227-073856] runtime.model.task_count 3
+[TRACE ts=20261227-073856] runtime.model.language_count 7
+[TRACE ts=20261227-073856] runtime.model.supports_speaker_reference 1
+[TRACE ts=20261227-073856] runtime.model.supports_style_condition 1
+[TRACE ts=20261227-073856] runtime.model.supports_timestamps 0
+load_backend: loaded CPU backend from /tmp/major-tts/runtime-portable/libggml-cpu-zen4.so
+[TIMING ts=20261227-073856] flowloss.cfm.model.weights.ctx_reserved_mb 4
+[TIMING ts=20261227-073856] flowloss.cfm.model.weights.ctx_used_mb 0.04351806640625
+[TIMING ts=20261227-073856] flowloss.cfm.model.weights.buffer_mb 106.8050537109375
+[TIMING ts=20261227-073856] flowloss.cfm.model.weights.buffer_name CPU
+[TIMING ts=20261227-073856] ming3_tts.patch.ctx_reserved_mb 4
+[TIMING ts=20261227-073856] ming3_tts.patch.ctx_used_mb 0.676727294921875
+[TIMING ts=20261227-073856] linear_proj_audio.weights.ctx_reserved_mb 4
+[TIMING ts=20261227-073856] linear_proj_audio.weights.ctx_used_mb 0.0417633056640625
+[TIMING ts=20261227-073856] linear_proj_audio.weights.buffer_mb 103.4117431640625
+[TIMING ts=20261227-073856] linear_proj_audio.weights.buffer_name CPU
+[TIMING ts=20261227-073856] ming3_tts.patch.ctx_reserved_mb 4
+[TIMING ts=20261227-073856] ming3_tts.patch.ctx_used_mb 0.6679534912109375
+[TRACE ts=20261227-073856] ming3_tts.flow.timesteps shape=[11] size=11 samples=[0:0,1:0.00390625,2:0.0195312,3:0.0429688,4:0.0742188,5:0.167969,6:0.292969,7:0.445312,8:0.617188,9:0.804688,10:1]
+[TIMING ts=20261227-073856] ming3_tts.ar.weights.ctx_reserved_mb 4
+[TIMING ts=20261227-073856] ming3_tts.ar.weights.ctx_used_mb 0.0614166259765625
+[TIMING ts=20261227-073856] ming3_tts.ar.weights.buffer_mb 622.6886291503906
+[TIMING ts=20261227-073856] ming3_tts.ar.weights.buffer_name CPU
+[TIMING ts=20261227-073857] ming3_tts.vae.decoder.weights.ctx_reserved_mb 4
+[TIMING ts=20261227-073857] ming3_tts.vae.decoder.weights.ctx_used_mb 0.103179931640625
+[TIMING ts=20261227-073857] ming3_tts.vae.decoder.weights.buffer_mb 366.131103515625
+[TIMING ts=20261227-073857] ming3_tts.vae.decoder.weights.buffer_name CPU
+family=ming3_tts
+task=tts
+mode=offline
+[TRACE ts=20261227-073857] ming3_tts.text.chunk_count 1
+[TRACE ts=20261227-073857] ming3_tts.text.chunk "The tolerance is 0.003 millimeters."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TIMING ts=20261227-073857] ming3_tts.ar.decode.graph.build_ms 4.957021
+[TIMING ts=20261227-073857] ming3_tts.ar.decode.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-073857] ming3_tts.ar.decode.graph.ctx_used_mb 3.5408782958984375
+[TRACE ts=20261227-073857] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-073857] ming3_tts.ar.prefill.graph.build_ms 3.39909
+[TIMING ts=20261227-073857] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-073857] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-073857] ming3_tts.ar.prefill.steps 148
+[TIMING ts=20261227-073904] session.wall_ms 6627.535005
+request_index=0
+request_id=quick-en
+[TIMING] request.quick-en.wall_ms 6628.38
+audio_out=<WORKSPACE>/major-tts-evidence/ming/quick-en.wav
+metrics[quick-en].wall_ms=6628.38
+metrics[quick-en].memory.peak_rss_mb=1471
+metrics[quick-en].memory.peak_footprint_mb=3704
+metrics[quick-en].memory.peak_footprint_source=linux_vsize
+metrics[quick-en].audio_duration_ms=3900
+metrics[quick-en].rtf=1.69959
+metrics[quick-en].x_realtime=0.588379
+metrics[quick-en].audio_duration_source=output
+metrics[quick-en].sample_rate=44100
+metrics[quick-en].channels=1
+[TRACE ts=20261227-073904] ming3_tts.text.chunk_count 1
+[TRACE ts=20261227-073904] ming3_tts.text.chunk "你好，我叫小明。我喜欢学习科学。今天我们来讨论植物如何通过光合作用制造自己的食物。"
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-073904] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-073904] ming3_tts.ar.prefill.graph.build_ms 2.578713
+[TIMING ts=20261227-073904] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-073904] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-073904] ming3_tts.ar.prefill.steps 163
+[TIMING ts=20261227-073915] session.wall_ms 11756.675907
+request_index=1
+request_id=zh-intro
+[TIMING] request.zh-intro.wall_ms 11757.1
+audio_out=<WORKSPACE>/major-tts-evidence/ming/zh-intro.wav
+metrics[zh-intro].wall_ms=11757.1
+metrics[zh-intro].memory.peak_rss_mb=1517
+metrics[zh-intro].memory.peak_footprint_mb=3704
+metrics[zh-intro].memory.peak_footprint_source=linux_vsize
+metrics[zh-intro].audio_duration_ms=7400
+metrics[zh-intro].rtf=1.5888
+metrics[zh-intro].x_realtime=0.629405
+metrics[zh-intro].audio_duration_source=output
+metrics[zh-intro].sample_rate=44100
+metrics[zh-intro].channels=1
+[TRACE ts=20261227-073915] ming3_tts.text.chunk_count 1
+[TRACE ts=20261227-073915] ming3_tts.text.chunk "The tolerance is zero point zero zero three millimeters, not zero point zero three millimeters."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-073915] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-073915] ming3_tts.ar.prefill.graph.build_ms 1.671536
+[TIMING ts=20261227-073915] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-073915] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-073915] ming3_tts.ar.prefill.steps 155
+[TIMING ts=20261227-073922] session.wall_ms 6248.072025
+request_index=2
+request_id=spelled-en
+[TIMING] request.spelled-en.wall_ms 6248.14
+audio_out=<WORKSPACE>/major-tts-evidence/ming/spelled-en.wav
+metrics[spelled-en].wall_ms=6248.14
+metrics[spelled-en].memory.peak_rss_mb=1517
+metrics[spelled-en].memory.peak_footprint_mb=3704
+metrics[spelled-en].memory.peak_footprint_source=linux_vsize
+metrics[spelled-en].audio_duration_ms=4000
+metrics[spelled-en].rtf=1.56204
+metrics[spelled-en].x_realtime=0.64019
+metrics[spelled-en].audio_duration_source=output
+metrics[spelled-en].sample_rate=44100
+metrics[spelled-en].channels=1
+[TRACE ts=20261227-073922] ming3_tts.text.chunk_count 13
+[TRACE ts=20261227-073922] ming3_tts.text.chunk "At twenty minutes past midnight, the research station received a signal that wasn't supposed to exist. The observatory had been abandoned for nearly forty years."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-073922] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-073922] ming3_tts.ar.prefill.graph.build_ms 0.994986
+[TIMING ts=20261227-073922] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-073922] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-073922] ming3_tts.ar.prefill.steps 166
+[TRACE ts=20261227-073933] ming3_tts.text.chunk "Its receiver was disconnected, its generator was empty, and the nearest road had collapsed in the winter flood. Yet the signal returned every seventeen seconds, precisely on schedule."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-073933] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-073933] ming3_tts.ar.prefill.graph.build_ms 1.222901
+[TIMING ts=20261227-073933] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-073933] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-073933] ming3_tts.ar.prefill.steps 169
+[TRACE ts=20261227-073945] ming3_tts.text.chunk "Doctor Elena Voss asked her assistant to compare the waveform against the previous night's recordings. At first, the pattern resembled ordinary radio interference. Then they noticed a narrow spectral peak near eleven kilohertz."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-073945] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-073945] ming3_tts.ar.prefill.graph.build_ms 1.053987
+[TIMING ts=20261227-073945] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-073945] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-073945] ming3_tts.ar.prefill.steps 177
+[TRACE ts=20261227-074000] ming3_tts.text.chunk "It was too stable to be accidental. Elena explained that a Fourier transform separates a time domain signal into frequency components, much as a prism separates white light into a spectrum."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074000] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074000] ming3_tts.ar.prefill.graph.build_ms 1.305907
+[TIMING ts=20261227-074000] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074000] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074000] ming3_tts.ar.prefill.steps 170
+[TRACE ts=20261227-074014] ming3_tts.text.chunk "A repeating impulse creates a distinctive sequence of harmonics. If the phase changes, the peaks can shift even when the underlying source remains constant."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074014] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074014] ming3_tts.ar.prefill.graph.build_ms 3.345688
+[TIMING ts=20261227-074014] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074014] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074014] ming3_tts.ar.prefill.steps 164
+[TRACE ts=20261227-074025] ming3_tts.text.chunk "But this signal had another feature: its amplitude increased whenever someone spoke inside the control room. They switched off the microphones and repeated the experiment. Nothing changed."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074025] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074025] ming3_tts.ar.prefill.graph.build_ms 1.755003
+[TIMING ts=20261227-074025] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074025] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074025] ming3_tts.ar.prefill.steps 168
+[TRACE ts=20261227-074038] ming3_tts.text.chunk "They isolated the battery, removed the antenna cable, and watched the spectrum analyzer. The peak was still there."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074038] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074038] ming3_tts.ar.prefill.graph.build_ms 1.413855
+[TIMING ts=20261227-074038] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074038] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074038] ming3_tts.ar.prefill.steps 158
+[TRACE ts=20261227-074044] ming3_tts.text.chunk "A careful scientist would investigate measurement artifacts, faulty shielding, and electromagnetic coupling before proposing an extraordinary explanation. Elena checked the calibration reference."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074044] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074044] ming3_tts.ar.prefill.graph.build_ms 1.024116
+[TIMING ts=20261227-074044] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074044] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074044] ming3_tts.ar.prefill.steps 162
+[TRACE ts=20261227-074059] ming3_tts.text.chunk "Her assistant checked the equipment inventory. Neither found anything unusual. Suddenly the monitor displayed a timestamp dated forty years earlier. A message appeared beneath it, written in plain English."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074059] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074059] ming3_tts.ar.prefill.graph.build_ms 1.53176
+[TIMING ts=20261227-074059] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074059] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074059] ming3_tts.ar.prefill.steps 170
+[TRACE ts=20261227-074115] ming3_tts.text.chunk "Please do not repeat the experiment. Elena stared at her assistant. Had he typed that message? He shook his head. The clock reached twelve forty-three, then jumped backward by one minute."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074115] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074115] ming3_tts.ar.prefill.graph.build_ms 1.050423
+[TIMING ts=20261227-074115] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074115] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074115] ming3_tts.ar.prefill.steps 174
+[TRACE ts=20261227-074130] ming3_tts.text.chunk "All the instruments remained operational, except the thermometer, which reported a temperature below absolute zero. That reading was physically impossible under the stated conditions."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074130] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074130] ming3_tts.ar.prefill.graph.build_ms 1.113808
+[TIMING ts=20261227-074130] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074130] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074130] ming3_tts.ar.prefill.steps 164
+[TRACE ts=20261227-074143] ming3_tts.text.chunk "The obvious conclusion was that the instrument had failed. But when Elena opened the laboratory door, the corridor on the other side was not the corridor she remembered."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074143] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074143] ming3_tts.ar.prefill.graph.build_ms 1.079425
+[TIMING ts=20261227-074143] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074143] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074143] ming3_tts.ar.prefill.steps 167
+[TRACE ts=20261227-074155] ming3_tts.text.chunk "It was the station as it had looked forty years ago, on the night it was abandoned."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074155] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074155] ming3_tts.ar.prefill.graph.build_ms 0.960328
+[TIMING ts=20261227-074155] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074155] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074155] ming3_tts.ar.prefill.steps 155
+[TIMING ts=20261227-074203] session.wall_ms 161382.452878
+request_index=3
+request_id=10-long-horror-explainer
+[TIMING] request.10-long-horror-explainer.wall_ms 161383
+audio_out=<WORKSPACE>/major-tts-evidence/ming/10-long-horror-explainer.wav
+metrics[10-long-horror-explainer].wall_ms=161383
+metrics[10-long-horror-explainer].memory.peak_rss_mb=1583
+metrics[10-long-horror-explainer].memory.peak_footprint_mb=3707
+metrics[10-long-horror-explainer].memory.peak_footprint_source=linux_vsize
+metrics[10-long-horror-explainer].audio_duration_ms=112300
+metrics[10-long-horror-explainer].rtf=1.43707
+metrics[10-long-horror-explainer].x_realtime=0.695862
+metrics[10-long-horror-explainer].audio_duration_source=output
+metrics[10-long-horror-explainer].sample_rate=44100
+metrics[10-long-horror-explainer].channels=1
+
+# Resuming pending whole requests ['01-horror-story', '02-horror-character', '03-technical-explanation', '04-science-explanation', '05-numbers-structured', '06-names-and-homophones', '07-dialogue-turn0', '07-dialogue-turn1', '07-dialogue-turn2', '07-dialogue-turn3', '07-dialogue-turn4', '07-dialogue-turn5', 'zh-numbers', 'de-science', 'es-science', 'fr-science', 'ja-science', 'ko-science']
+[TRACE ts=20261227-074223] runtime.model.contract_spec /tmp/major-tts/runtime-portable/model_specs/ming3_tts.json
+[TRACE ts=20261227-074223] runtime.model.contract_spec /tmp/major-tts/runtime-portable/model_specs/ming3_tts.json
+[TRACE ts=20261227-074223] runtime.model.family ming3_tts
+[TRACE ts=20261227-074223] runtime.model.variant Ming 3.0 TTS 0.5B
+[TRACE ts=20261227-074223] runtime.model.root /tmp/audiocpp-gguf/35c1667a7da9f1ab
+[TRACE ts=20261227-074223] runtime.model.discovered_config_count 3
+[TRACE ts=20261227-074223] runtime.model.discovered_weight_count 2
+[TRACE ts=20261227-074223] runtime.model.task_count 3
+[TRACE ts=20261227-074223] runtime.model.language_count 7
+[TRACE ts=20261227-074223] runtime.model.supports_speaker_reference 1
+[TRACE ts=20261227-074223] runtime.model.supports_style_condition 1
+[TRACE ts=20261227-074223] runtime.model.supports_timestamps 0
+load_backend: loaded CPU backend from /tmp/major-tts/runtime-portable/libggml-cpu-zen4.so
+[TIMING ts=20261227-074223] flowloss.cfm.model.weights.ctx_reserved_mb 4
+[TIMING ts=20261227-074223] flowloss.cfm.model.weights.ctx_used_mb 0.04351806640625
+[TIMING ts=20261227-074223] flowloss.cfm.model.weights.buffer_mb 106.8050537109375
+[TIMING ts=20261227-074223] flowloss.cfm.model.weights.buffer_name CPU
+[TIMING ts=20261227-074223] ming3_tts.patch.ctx_reserved_mb 4
+[TIMING ts=20261227-074223] ming3_tts.patch.ctx_used_mb 0.676727294921875
+[TIMING ts=20261227-074223] linear_proj_audio.weights.ctx_reserved_mb 4
+[TIMING ts=20261227-074223] linear_proj_audio.weights.ctx_used_mb 0.0417633056640625
+[TIMING ts=20261227-074223] linear_proj_audio.weights.buffer_mb 103.4117431640625
+[TIMING ts=20261227-074223] linear_proj_audio.weights.buffer_name CPU
+[TIMING ts=20261227-074224] ming3_tts.patch.ctx_reserved_mb 4
+[TIMING ts=20261227-074224] ming3_tts.patch.ctx_used_mb 0.6679534912109375
+[TRACE ts=20261227-074224] ming3_tts.flow.timesteps shape=[11] size=11 samples=[0:0,1:0.00390625,2:0.0195312,3:0.0429688,4:0.0742188,5:0.167969,6:0.292969,7:0.445312,8:0.617188,9:0.804688,10:1]
+[TIMING ts=20261227-074224] ming3_tts.ar.weights.ctx_reserved_mb 4
+[TIMING ts=20261227-074224] ming3_tts.ar.weights.ctx_used_mb 0.0614166259765625
+[TIMING ts=20261227-074224] ming3_tts.ar.weights.buffer_mb 622.6886291503906
+[TIMING ts=20261227-074224] ming3_tts.ar.weights.buffer_name CPU
+[TIMING ts=20261227-074225] ming3_tts.vae.decoder.weights.ctx_reserved_mb 4
+[TIMING ts=20261227-074225] ming3_tts.vae.decoder.weights.ctx_used_mb 0.103179931640625
+[TIMING ts=20261227-074225] ming3_tts.vae.decoder.weights.buffer_mb 366.131103515625
+[TIMING ts=20261227-074225] ming3_tts.vae.decoder.weights.buffer_name CPU
+family=ming3_tts
+task=tts
+mode=offline
+[TRACE ts=20261227-074226] ming3_tts.text.chunk_count 4
+[TRACE ts=20261227-074226] ming3_tts.text.chunk "The last train had left Blackthorn Station, but Nora could still hear footsteps beneath the platform. She checked the clock. Eleven fifty-nine. The second hand refused to move."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TIMING ts=20261227-074226] ming3_tts.ar.decode.graph.build_ms 2.339508
+[TIMING ts=20261227-074226] ming3_tts.ar.decode.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074226] ming3_tts.ar.decode.graph.ctx_used_mb 3.5408782958984375
+[TRACE ts=20261227-074226] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074226] ming3_tts.ar.prefill.graph.build_ms 3.113108
+[TIMING ts=20261227-074226] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074226] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074226] ming3_tts.ar.prefill.steps 172
+[TRACE ts=20261227-074241] ming3_tts.text.chunk "A dusty telephone rang inside the locked ticket office. When she lifted the receiver, a familiar voice whispered, Nora, please don't turn around. She recognized the voice immediately. It was her own."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074241] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074241] ming3_tts.ar.prefill.graph.build_ms 1.666384
+[TIMING ts=20261227-074241] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074241] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074241] ming3_tts.ar.prefill.steps 176
+[TRACE ts=20261227-074258] ming3_tts.text.chunk "Outside, the fog thickened until the tracks disappeared. Then every light went out except the one above the stairs. Something dragged its fingernails slowly across the glass. Nora took a deep breath and called for help."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074258] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074258] ming3_tts.ar.prefill.graph.build_ms 1.617343
+[TIMING ts=20261227-074258] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074258] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074258] ming3_tts.ar.prefill.steps 180
+[TRACE ts=20261227-074315] ming3_tts.text.chunk "The telephone answered before she had finished speaking. There is nobody here but you."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074315] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074315] ming3_tts.ar.prefill.graph.build_ms 2.000318
+[TIMING ts=20261227-074315] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074315] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074315] ming3_tts.ar.prefill.steps 152
+[TIMING ts=20261227-074323] session.wall_ms 56902.817661
+request_index=0
+request_id=01-horror-story
+[TIMING] request.01-horror-story.wall_ms 56903.5
+audio_out=<WORKSPACE>/major-tts-evidence/ming/01-horror-story.wav
+metrics[01-horror-story].wall_ms=56903.5
+metrics[01-horror-story].memory.peak_rss_mb=1530
+metrics[01-horror-story].memory.peak_footprint_mb=3679
+metrics[01-horror-story].memory.peak_footprint_source=linux_vsize
+metrics[01-horror-story].audio_duration_ms=38100
+metrics[01-horror-story].rtf=1.49353
+metrics[01-horror-story].x_realtime=0.669555
+metrics[01-horror-story].audio_duration_source=output
+metrics[01-horror-story].sample_rate=44100
+metrics[01-horror-story].channels=1
+[TRACE ts=20261227-074323] ming3_tts.text.chunk_count 2
+[TRACE ts=20261227-074323] ming3_tts.text.chunk "Listen carefully, little traveler. You heard three knocks, but there were only two doors. The third knock came from somewhere that has no door at all. Don't mistake the echo for an invitation."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074323] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074323] ming3_tts.ar.prefill.graph.build_ms 2.116153
+[TIMING ts=20261227-074323] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074323] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074323] ming3_tts.ar.prefill.steps 176
+[TRACE ts=20261227-074338] ming3_tts.text.chunk "If the lantern flickers twice, leave the silver key beside the broken clock. And whatever you do, don't answer when the empty room asks you a question."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074338] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074338] ming3_tts.ar.prefill.graph.build_ms 1.563857
+[TIMING ts=20261227-074338] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074338] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074338] ming3_tts.ar.prefill.steps 169
+[TIMING ts=20261227-074350] session.wall_ms 27617.959971
+request_index=1
+request_id=02-horror-character
+[TIMING] request.02-horror-character.wall_ms 27618.4
+audio_out=<WORKSPACE>/major-tts-evidence/ming/02-horror-character.wav
+metrics[02-horror-character].wall_ms=27618.4
+metrics[02-horror-character].memory.peak_rss_mb=1530
+metrics[02-horror-character].memory.peak_footprint_mb=3679
+metrics[02-horror-character].memory.peak_footprint_source=linux_vsize
+metrics[02-horror-character].audio_duration_ms=17900
+metrics[02-horror-character].rtf=1.54292
+metrics[02-horror-character].x_realtime=0.64812
+metrics[02-horror-character].audio_duration_source=output
+metrics[02-horror-character].sample_rate=44100
+metrics[02-horror-character].channels=1
+[TRACE ts=20261227-074350] ming3_tts.text.chunk_count 5
+[TRACE ts=20261227-074350] ming3_tts.text.chunk "A transformer does not process every token independently. Self-attention computes interactions between query and key vectors, then combines the corresponding value vectors."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074350] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074350] ming3_tts.ar.prefill.graph.build_ms 1.343134
+[TIMING ts=20261227-074350] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074350] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074350] ming3_tts.ar.prefill.steps 163
+[TRACE ts=20261227-074404] ming3_tts.text.chunk "A causal mask prevents the model from consulting future tokens. During autoregressive generation, the key value cache stores earlier projections so they do not need to be recomputed."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074404] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074404] ming3_tts.ar.prefill.graph.build_ms 1.025605
+[TIMING ts=20261227-074404] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074404] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074404] ming3_tts.ar.prefill.steps 170
+[TRACE ts=20261227-074418] ming3_tts.text.chunk "Quantization reduces memory bandwidth by representing weights with fewer bits, but it may introduce numerical error."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074418] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074418] ming3_tts.ar.prefill.graph.build_ms 0.973782
+[TIMING ts=20261227-074418] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074418] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074418] ming3_tts.ar.prefill.steps 155
+[TRACE ts=20261227-074428] ming3_tts.text.chunk "On a CPU, throughput depends on vector instruction support, memory locality, thread scheduling, and the shape of the matrix multiplication."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074428] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074428] ming3_tts.ar.prefill.graph.build_ms 1.333708
+[TIMING ts=20261227-074428] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074428] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074428] ming3_tts.ar.prefill.steps 161
+[TRACE ts=20261227-074440] ming3_tts.text.chunk "A benchmark should distinguish time to first token, steady state throughput, and end to end latency. An impressive average can conceal a disastrous ninety-ninth percentile. Always measure warm and cold runs separately."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074440] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074440] ming3_tts.ar.prefill.graph.build_ms 1.044241
+[TIMING ts=20261227-074440] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074440] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074440] ming3_tts.ar.prefill.steps 175
+[TIMING ts=20261227-074455] session.wall_ms 64752.944714
+request_index=2
+request_id=03-technical-explanation
+[TIMING] request.03-technical-explanation.wall_ms 64753.2
+audio_out=<WORKSPACE>/major-tts-evidence/ming/03-technical-explanation.wav
+metrics[03-technical-explanation].wall_ms=64753.2
+metrics[03-technical-explanation].memory.peak_rss_mb=1530
+metrics[03-technical-explanation].memory.peak_footprint_mb=3679
+metrics[03-technical-explanation].memory.peak_footprint_source=linux_vsize
+metrics[03-technical-explanation].audio_duration_ms=43700
+metrics[03-technical-explanation].rtf=1.48177
+metrics[03-technical-explanation].x_realtime=0.674871
+metrics[03-technical-explanation].audio_duration_source=output
+metrics[03-technical-explanation].sample_rate=44100
+metrics[03-technical-explanation].channels=1
+[TRACE ts=20261227-074455] ming3_tts.text.chunk_count 4
+[TRACE ts=20261227-074455] ming3_tts.text.chunk "Mitochondria convert chemical energy through a sequence of reactions called oxidative phosphorylation. Electrons move through protein complexes in the inner mitochondrial membrane, establishing a proton gradient."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074455] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074455] ming3_tts.ar.prefill.graph.build_ms 1.083158
+[TIMING ts=20261227-074455] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074455] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074455] ming3_tts.ar.prefill.steps 169
+[TRACE ts=20261227-074511] ming3_tts.text.chunk "ATP synthase harnesses that electrochemical gradient to produce adenosine triphosphate. In a completely different field, astronomers use spectroscopy to identify the chemical composition of distant stars."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074511] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074511] ming3_tts.ar.prefill.graph.build_ms 1.309409
+[TIMING ts=20261227-074511] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074511] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074511] ming3_tts.ar.prefill.steps 174
+[TRACE ts=20261227-074527] ming3_tts.text.chunk "A redshift can arise from relative motion or the expansion of space. Absorption lines reveal the presence of elements such as sodium, calcium, and hydrogen."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074528] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074528] ming3_tts.ar.prefill.graph.build_ms 0.979633
+[TIMING ts=20261227-074528] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074528] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074528] ming3_tts.ar.prefill.steps 167
+[TRACE ts=20261227-074541] ming3_tts.text.chunk "These observations are interpreted using statistical models, calibrated instruments, and carefully estimated uncertainty. A correlation between two measurements is not, by itself, proof of causation."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074541] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074541] ming3_tts.ar.prefill.graph.build_ms 1.332319
+[TIMING ts=20261227-074541] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074541] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074541] ming3_tts.ar.prefill.steps 168
+[TIMING ts=20261227-074558] session.wall_ms 62861.480228
+request_index=3
+request_id=04-science-explanation
+[TIMING] request.04-science-explanation.wall_ms 62861.6
+audio_out=<WORKSPACE>/major-tts-evidence/ming/04-science-explanation.wav
+metrics[04-science-explanation].wall_ms=62861.6
+metrics[04-science-explanation].memory.peak_rss_mb=1530
+metrics[04-science-explanation].memory.peak_footprint_mb=3679
+metrics[04-science-explanation].memory.peak_footprint_source=linux_vsize
+metrics[04-science-explanation].audio_duration_ms=43500
+metrics[04-science-explanation].rtf=1.44509
+metrics[04-science-explanation].x_realtime=0.691997
+metrics[04-science-explanation].audio_duration_source=output
+metrics[04-science-explanation].sample_rate=44100
+metrics[04-science-explanation].channels=1
+[TRACE ts=20261227-074558] ming3_tts.text.chunk_count 2
+[TRACE ts=20261227-074558] ming3_tts.text.chunk "The fictional invoice number is QX-4072-B. On December 24, 2026, at 7:35 p.m., the balance was $1,286.47, not $1,268.74. The tolerance is 0.003 millimeters, the temperature is minus 12.5 degrees Celsius, and the frequency is 2."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074558] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074558] ming3_tts.ar.prefill.graph.build_ms 1.390797
+[TIMING ts=20261227-074558] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074558] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074558] ming3_tts.ar.prefill.steps 226
+[TRACE ts=20261227-074625] ming3_tts.text.chunk "4 gigahertz. The increase from 3.2% to 3.8% is 0.6 percentage points. Send the sample report to qa-team@example.com. The CPU has 8 cores, the RAM is 32 GB, and the file is 64.5 MB."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074625] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074625] ming3_tts.ar.prefill.graph.build_ms 1.094068
+[TIMING ts=20261227-074625] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074625] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074625] ming3_tts.ar.prefill.steps 199
+[TIMING ts=20261227-074643] session.wall_ms 44540.09747
+request_index=4
+request_id=05-numbers-structured
+[TIMING] request.05-numbers-structured.wall_ms 44540.2
+audio_out=<WORKSPACE>/major-tts-evidence/ming/05-numbers-structured.wav
+metrics[05-numbers-structured].wall_ms=44540.2
+metrics[05-numbers-structured].memory.peak_rss_mb=1572
+metrics[05-numbers-structured].memory.peak_footprint_mb=3729
+metrics[05-numbers-structured].memory.peak_footprint_source=linux_vsize
+metrics[05-numbers-structured].audio_duration_ms=30400
+metrics[05-numbers-structured].rtf=1.46514
+metrics[05-numbers-structured].x_realtime=0.68253
+metrics[05-numbers-structured].audio_duration_source=output
+metrics[05-numbers-structured].sample_rate=44100
+metrics[05-numbers-structured].channels=1
+[TRACE ts=20261227-074643] ming3_tts.text.chunk_count 3
+[TRACE ts=20261227-074643] ming3_tts.text.chunk "Saoirse O'Connor and Nguyen Thi Minh exchanged notes with Xochitl Ramirez in Reykjavik. Their colleague, Wojciech Kowalski, traveled from Wroclaw to Ljubljana via Zurich."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074643] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074643] ming3_tts.ar.prefill.graph.build_ms 1.400738
+[TIMING ts=20261227-074643] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074643] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074643] ming3_tts.ar.prefill.steps 185
+[TRACE ts=20261227-074659] ming3_tts.text.chunk "The courier said that the principal had followed the principle, and that the stationary cabinet held the stationery. She could hear the choir from here. The weather forecast was whether or not the rain would arrive by night."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074659] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074659] ming3_tts.ar.prefill.graph.build_ms 1.460593
+[TIMING ts=20261227-074659] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074659] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074659] ming3_tts.ar.prefill.steps 179
+[TRACE ts=20261227-074714] ming3_tts.text.chunk "Six slick swans swam swiftly past seven slippery stones. An entrepreneurial archaeologist documented a particularly peculiar paleontological discovery. The handwritten label said either aisle four or I'll wait for you."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074714] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074714] ming3_tts.ar.prefill.graph.build_ms 1.203447
+[TIMING ts=20261227-074714] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074714] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074714] ming3_tts.ar.prefill.steps 175
+[TIMING ts=20261227-074732] session.wall_ms 49513.823874
+request_index=5
+request_id=06-names-and-homophones
+[TIMING] request.06-names-and-homophones.wall_ms 49513.9
+audio_out=<WORKSPACE>/major-tts-evidence/ming/06-names-and-homophones.wav
+metrics[06-names-and-homophones].wall_ms=49513.9
+metrics[06-names-and-homophones].memory.peak_rss_mb=1585
+metrics[06-names-and-homophones].memory.peak_footprint_mb=3742
+metrics[06-names-and-homophones].memory.peak_footprint_source=linux_vsize
+metrics[06-names-and-homophones].audio_duration_ms=33000
+metrics[06-names-and-homophones].rtf=1.50042
+metrics[06-names-and-homophones].x_realtime=0.66648
+metrics[06-names-and-homophones].audio_duration_source=output
+metrics[06-names-and-homophones].sample_rate=44100
+metrics[06-names-and-homophones].channels=1
+[TRACE ts=20261227-074732] ming3_tts.text.chunk_count 1
+[TRACE ts=20261227-074732] ming3_tts.text.chunk "Wait, did you say the backup completed, or the backup was merely scheduled?"
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074732] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074732] ming3_tts.ar.prefill.graph.build_ms 1.123421
+[TIMING ts=20261227-074732] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074732] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074732] ming3_tts.ar.prefill.steps 152
+[TIMING ts=20261227-074740] session.wall_ms 7382.514258
+request_index=6
+request_id=07-dialogue-turn0
+[TIMING] request.07-dialogue-turn0.wall_ms 7382.59
+audio_out=<WORKSPACE>/major-tts-evidence/ming/07-dialogue-turn0.wav
+metrics[07-dialogue-turn0].wall_ms=7382.59
+metrics[07-dialogue-turn0].memory.peak_rss_mb=1585
+metrics[07-dialogue-turn0].memory.peak_footprint_mb=3742
+metrics[07-dialogue-turn0].memory.peak_footprint_source=linux_vsize
+metrics[07-dialogue-turn0].audio_duration_ms=4800
+metrics[07-dialogue-turn0].rtf=1.53804
+metrics[07-dialogue-turn0].x_realtime=0.650178
+metrics[07-dialogue-turn0].audio_duration_source=output
+metrics[07-dialogue-turn0].sample_rate=44100
+metrics[07-dialogue-turn0].channels=1
+[TRACE ts=20261227-074740] ming3_tts.text.chunk_count 1
+[TRACE ts=20261227-074740] ming3_tts.text.chunk "It was scheduled. Sorry, I mean the dry run completed; the real backup has not started."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074740] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074740] ming3_tts.ar.prefill.graph.build_ms 1.335449
+[TIMING ts=20261227-074740] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074740] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074740] ming3_tts.ar.prefill.steps 156
+[TIMING ts=20261227-074748] session.wall_ms 8145.299823
+request_index=7
+request_id=07-dialogue-turn1
+[TIMING] request.07-dialogue-turn1.wall_ms 8145.41
+audio_out=<WORKSPACE>/major-tts-evidence/ming/07-dialogue-turn1.wav
+metrics[07-dialogue-turn1].wall_ms=8145.41
+metrics[07-dialogue-turn1].memory.peak_rss_mb=1585
+metrics[07-dialogue-turn1].memory.peak_footprint_mb=3742
+metrics[07-dialogue-turn1].memory.peak_footprint_source=linux_vsize
+metrics[07-dialogue-turn1].audio_duration_ms=5300
+metrics[07-dialogue-turn1].rtf=1.53687
+metrics[07-dialogue-turn1].x_realtime=0.650673
+metrics[07-dialogue-turn1].audio_duration_source=output
+metrics[07-dialogue-turn1].sample_rate=44100
+metrics[07-dialogue-turn1].channels=1
+[TRACE ts=20261227-074748] ming3_tts.text.chunk_count 1
+[TRACE ts=20261227-074748] ming3_tts.text.chunk "So the report should say pending, not successful. And what happened to the duplicate request?"
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074748] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074748] ming3_tts.ar.prefill.graph.build_ms 1.575768
+[TIMING ts=20261227-074748] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074748] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074748] ming3_tts.ar.prefill.steps 154
+[TIMING ts=20261227-074756] session.wall_ms 8438.704147
+request_index=8
+request_id=07-dialogue-turn2
+[TIMING] request.07-dialogue-turn2.wall_ms 8438.79
+audio_out=<WORKSPACE>/major-tts-evidence/ming/07-dialogue-turn2.wav
+metrics[07-dialogue-turn2].wall_ms=8438.79
+metrics[07-dialogue-turn2].memory.peak_rss_mb=1585
+metrics[07-dialogue-turn2].memory.peak_footprint_mb=3742
+metrics[07-dialogue-turn2].memory.peak_footprint_source=linux_vsize
+metrics[07-dialogue-turn2].audio_duration_ms=5500
+metrics[07-dialogue-turn2].rtf=1.53433
+metrics[07-dialogue-turn2].x_realtime=0.651752
+metrics[07-dialogue-turn2].audio_duration_source=output
+metrics[07-dialogue-turn2].sample_rate=44100
+metrics[07-dialogue-turn2].channels=1
+[TRACE ts=20261227-074756] ming3_tts.text.chunk_count 1
+[TRACE ts=20261227-074756] ming3_tts.text.chunk "Um, the server recognized the same request identifier and returned its original response, without creating another record."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074756] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074756] ming3_tts.ar.prefill.graph.build_ms 1.107458
+[TIMING ts=20261227-074756] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074756] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074756] ming3_tts.ar.prefill.steps 156
+[TIMING ts=20261227-074807] session.wall_ms 11058.445441
+request_index=9
+request_id=07-dialogue-turn3
+[TIMING] request.07-dialogue-turn3.wall_ms 11058.5
+audio_out=<WORKSPACE>/major-tts-evidence/ming/07-dialogue-turn3.wav
+metrics[07-dialogue-turn3].wall_ms=11058.5
+metrics[07-dialogue-turn3].memory.peak_rss_mb=1585
+metrics[07-dialogue-turn3].memory.peak_footprint_mb=3742
+metrics[07-dialogue-turn3].memory.peak_footprint_source=linux_vsize
+metrics[07-dialogue-turn3].audio_duration_ms=7000
+metrics[07-dialogue-turn3].rtf=1.57979
+metrics[07-dialogue-turn3].x_realtime=0.632996
+metrics[07-dialogue-turn3].audio_duration_source=output
+metrics[07-dialogue-turn3].sample_rate=44100
+metrics[07-dialogue-turn3].channels=1
+[TRACE ts=20261227-074807] ming3_tts.text.chunk_count 1
+[TRACE ts=20261227-074807] ming3_tts.text.chunk "Right. One record, one charge, zero duplicate entries. Please double-check that the timestamp is in UTC."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074807] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074807] ming3_tts.ar.prefill.graph.build_ms 1.143751
+[TIMING ts=20261227-074807] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074807] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074807] ming3_tts.ar.prefill.steps 158
+[TIMING ts=20261227-074817] session.wall_ms 10214.91146
+request_index=10
+request_id=07-dialogue-turn4
+[TIMING] request.07-dialogue-turn4.wall_ms 10215.1
+audio_out=<WORKSPACE>/major-tts-evidence/ming/07-dialogue-turn4.wav
+metrics[07-dialogue-turn4].wall_ms=10215.1
+metrics[07-dialogue-turn4].memory.peak_rss_mb=1585
+metrics[07-dialogue-turn4].memory.peak_footprint_mb=3742
+metrics[07-dialogue-turn4].memory.peak_footprint_source=linux_vsize
+metrics[07-dialogue-turn4].audio_duration_ms=7400
+metrics[07-dialogue-turn4].rtf=1.38042
+metrics[07-dialogue-turn4].x_realtime=0.724419
+metrics[07-dialogue-turn4].audio_duration_source=output
+metrics[07-dialogue-turn4].sample_rate=44100
+metrics[07-dialogue-turn4].channels=1
+[TRACE ts=20261227-074817] ming3_tts.text.chunk_count 1
+[TRACE ts=20261227-074817] ming3_tts.text.chunk "Confirmed. I will send the corrected report after the verification finishes."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074817] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074817] ming3_tts.ar.prefill.graph.build_ms 0.925554
+[TIMING ts=20261227-074817] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074817] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074817] ming3_tts.ar.prefill.steps 149
+[TIMING ts=20261227-074823] session.wall_ms 5940.588588
+request_index=11
+request_id=07-dialogue-turn5
+[TIMING] request.07-dialogue-turn5.wall_ms 5940.66
+audio_out=<WORKSPACE>/major-tts-evidence/ming/07-dialogue-turn5.wav
+metrics[07-dialogue-turn5].wall_ms=5940.66
+metrics[07-dialogue-turn5].memory.peak_rss_mb=1585
+metrics[07-dialogue-turn5].memory.peak_footprint_mb=3742
+metrics[07-dialogue-turn5].memory.peak_footprint_source=linux_vsize
+metrics[07-dialogue-turn5].audio_duration_ms=4300
+metrics[07-dialogue-turn5].rtf=1.38155
+metrics[07-dialogue-turn5].x_realtime=0.723826
+metrics[07-dialogue-turn5].audio_duration_source=output
+metrics[07-dialogue-turn5].sample_rate=44100
+metrics[07-dialogue-turn5].channels=1
+[TRACE ts=20261227-074823] ming3_tts.text.chunk_count 1
+[TRACE ts=20261227-074823] ming3_tts.text.chunk "我有五百元。三本笔记本每本六十元，两支铅笔每支十五元。一共二百一十元，还剩二百九十元。"
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074823] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074823] ming3_tts.ar.prefill.graph.build_ms 1.342292
+[TIMING ts=20261227-074823] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074823] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074823] ming3_tts.ar.prefill.steps 173
+[TIMING ts=20261227-074835] session.wall_ms 11878.080603
+request_index=12
+request_id=zh-numbers
+[TIMING] request.zh-numbers.wall_ms 11878.1
+audio_out=<WORKSPACE>/major-tts-evidence/ming/zh-numbers.wav
+metrics[zh-numbers].wall_ms=11878.1
+metrics[zh-numbers].memory.peak_rss_mb=1585
+metrics[zh-numbers].memory.peak_footprint_mb=3742
+metrics[zh-numbers].memory.peak_footprint_source=linux_vsize
+metrics[zh-numbers].audio_duration_ms=8300
+metrics[zh-numbers].rtf=1.4311
+metrics[zh-numbers].x_realtime=0.698762
+metrics[zh-numbers].audio_duration_source=output
+metrics[zh-numbers].sample_rate=44100
+metrics[zh-numbers].channels=1
+[TIMING ts=20261227-074835] ming3_tts.vae.encoder.weights.ctx_reserved_mb 4
+[TIMING ts=20261227-074835] ming3_tts.vae.encoder.weights.ctx_used_mb 0.121429443359375
+[TIMING ts=20261227-074835] ming3_tts.vae.encoder.weights.buffer_mb 425.773681640625
+[TIMING ts=20261227-074835] ming3_tts.vae.encoder.weights.buffer_name CPU
+[TIMING ts=20261227-074837] framework.campplus.weights.ctx_reserved_mb 512
+[TIMING ts=20261227-074837] framework.campplus.weights.ctx_used_mb 0.1786346435546875
+[TIMING ts=20261227-074837] framework.campplus.weights.buffer_mb 26.8480224609375
+[TIMING ts=20261227-074837] framework.campplus.weights.buffer_name CPU
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074838] ming3_tts.text.chunk_count 1
+[TRACE ts=20261227-074838] ming3_tts.text.chunk "Guten Morgen. Mein Name ist Anna. Pflanzen nutzen Sonnenlicht, Wasser und Kohlendioxid, um Zucker herzustellen. Das nennt man Photosynthese."
+[TIMING ts=20261227-074838] ming3_tts.patch.ctx_reserved_mb 4
+[TIMING ts=20261227-074838] ming3_tts.patch.ctx_used_mb 0.6679534912109375
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074838] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074838] ming3_tts.ar.prefill.graph.build_ms 1.36126
+[TIMING ts=20261227-074838] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074838] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074838] ming3_tts.ar.prefill.steps 160
+[TIMING ts=20261227-074850] session.wall_ms 14611.982829
+request_index=13
+request_id=de-science
+[TIMING] request.de-science.wall_ms 14612
+audio_out=<WORKSPACE>/major-tts-evidence/ming/de-science.wav
+metrics[de-science].wall_ms=14612
+metrics[de-science].memory.peak_rss_mb=2046
+metrics[de-science].memory.peak_footprint_mb=4673
+metrics[de-science].memory.peak_footprint_source=linux_vsize
+metrics[de-science].audio_duration_ms=7900
+metrics[de-science].rtf=1.84963
+metrics[de-science].x_realtime=0.54065
+metrics[de-science].audio_duration_source=output
+metrics[de-science].sample_rate=44100
+metrics[de-science].channels=1
+[TRACE ts=20261227-074850] ming3_tts.text.chunk_count 1
+[TRACE ts=20261227-074850] ming3_tts.text.chunk "Buenos días. Me llamo Ana. Las plantas usan la luz del sol, el agua y el dióxido de carbono para producir azúcar mediante la fotosíntesis."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074850] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074850] ming3_tts.ar.prefill.graph.build_ms 1.146586
+[TIMING ts=20261227-074850] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074850] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074850] ming3_tts.ar.prefill.steps 163
+[TIMING ts=20261227-074902] session.wall_ms 12607.066077
+request_index=14
+request_id=es-science
+[TIMING] request.es-science.wall_ms 12607.2
+audio_out=<WORKSPACE>/major-tts-evidence/ming/es-science.wav
+metrics[es-science].wall_ms=12607.2
+metrics[es-science].memory.peak_rss_mb=2046
+metrics[es-science].memory.peak_footprint_mb=4673
+metrics[es-science].memory.peak_footprint_source=linux_vsize
+metrics[es-science].audio_duration_ms=8700
+metrics[es-science].rtf=1.4491
+metrics[es-science].x_realtime=0.690084
+metrics[es-science].audio_duration_source=output
+metrics[es-science].sample_rate=44100
+metrics[es-science].channels=1
+[TRACE ts=20261227-074902] ming3_tts.text.chunk_count 1
+[TRACE ts=20261227-074902] ming3_tts.text.chunk "Bonjour. Je m’appelle Camille. Les plantes utilisent la lumière du soleil, l’eau et le dioxyde de carbone pour fabriquer du sucre par photosynthèse."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074903] ming3_tts.ar.decode.cache_steps 512
+[TRACE ts=20261227-074903] ming3_tts.ar.prefill.steps 163
+[TIMING ts=20261227-074914] session.wall_ms 11617.870717
+request_index=15
+request_id=fr-science
+[TIMING] request.fr-science.wall_ms 11617.9
+audio_out=<WORKSPACE>/major-tts-evidence/ming/fr-science.wav
+metrics[fr-science].wall_ms=11617.9
+metrics[fr-science].memory.peak_rss_mb=2046
+metrics[fr-science].memory.peak_footprint_mb=4673
+metrics[fr-science].memory.peak_footprint_source=linux_vsize
+metrics[fr-science].audio_duration_ms=8000
+metrics[fr-science].rtf=1.45224
+metrics[fr-science].x_realtime=0.68859
+metrics[fr-science].audio_duration_source=output
+metrics[fr-science].sample_rate=44100
+metrics[fr-science].channels=1
+[TRACE ts=20261227-074914] ming3_tts.text.chunk_count 1
+[TRACE ts=20261227-074914] ming3_tts.text.chunk "こんにちは。私は美咲です。植物は太陽の光と水、二酸化炭素を使って糖を作ります。この働きを光合成といいます。"
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074914] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074914] ming3_tts.ar.prefill.graph.build_ms 1.086126
+[TIMING ts=20261227-074914] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074914] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074914] ming3_tts.ar.prefill.steps 154
+[TIMING ts=20261227-074926] session.wall_ms 12217.842822
+request_index=16
+request_id=ja-science
+[TIMING] request.ja-science.wall_ms 12217.9
+audio_out=<WORKSPACE>/major-tts-evidence/ming/ja-science.wav
+metrics[ja-science].wall_ms=12217.9
+metrics[ja-science].memory.peak_rss_mb=2046
+metrics[ja-science].memory.peak_footprint_mb=4673
+metrics[ja-science].memory.peak_footprint_source=linux_vsize
+metrics[ja-science].audio_duration_ms=8900
+metrics[ja-science].rtf=1.3728
+metrics[ja-science].x_realtime=0.728439
+metrics[ja-science].audio_duration_source=output
+metrics[ja-science].sample_rate=44100
+metrics[ja-science].channels=1
+[TRACE ts=20261227-074926] ming3_tts.text.chunk_count 1
+[TRACE ts=20261227-074926] ming3_tts.text.chunk "안녕하세요. 제 이름은 지민입니다. 식물은 햇빛과 물, 이산화탄소를 이용해 당을 만듭니다. 이를 광합성이라고 합니다."
+[warning][ming3_tts] using default Torch RNG layout policy (multiprocessor_count=1, max_threads_per_multiprocessor=256): backend is not CUDA
+[TRACE ts=20261227-074926] ming3_tts.ar.decode.cache_steps 512
+[TIMING ts=20261227-074926] ming3_tts.ar.prefill.graph.build_ms 0.981528
+[TIMING ts=20261227-074926] ming3_tts.ar.prefill.graph.ctx_reserved_mb 8
+[TIMING ts=20261227-074926] ming3_tts.ar.prefill.graph.ctx_used_mb 3.5071868896484375
+[TRACE ts=20261227-074926] ming3_tts.ar.prefill.steps 164
+[TIMING ts=20261227-074938] session.wall_ms 11814.44605
+request_index=17
+request_id=ko-science
+[TIMING] request.ko-science.wall_ms 11814.5
+audio_out=<WORKSPACE>/major-tts-evidence/ming/ko-science.wav
+metrics[ko-science].wall_ms=11814.5
+metrics[ko-science].memory.peak_rss_mb=2055
+metrics[ko-science].memory.peak_footprint_mb=4673
+metrics[ko-science].memory.peak_footprint_source=linux_vsize
+metrics[ko-science].audio_duration_ms=8500
+metrics[ko-science].rtf=1.38995
+metrics[ko-science].x_realtime=0.719452
+metrics[ko-science].audio_duration_source=output
+metrics[ko-science].sample_rate=44100
+metrics[ko-science].channels=1

@@ -1,0 +1,4 @@
+{"model": "phonon40", "load_seconds": 0.13674656000000596, "sample_rate": 24000}
+{"model": "breeze-q4_k", "load_seconds": 8.547786084999984, "sample_rate": 24000, "peak_rss_mib": 2779.1171875}
+{"model": "phonon40", "load_seconds": 0.5214849459999868, "sample_rate": 24000}
+{"model": "breeze-q4_k", "load_seconds": 5.216880144000015, "sample_rate": 24000, "peak_rss_mib": 2779.16015625}

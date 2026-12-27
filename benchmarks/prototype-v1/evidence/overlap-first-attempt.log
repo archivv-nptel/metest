@@ -1,0 +1,10 @@
+ENGINES LOAD 18.280669298000248
+INPUT 1 2.88
+INPUT 2 5.12
+INPUT 3 4.32
+INPUT 4 3.04
+INPUT 5 3.36
+METRICS {"turn_id": 1, "User_Audio_s": 1.344, "STT_ms": 530.4898620006497, "LLM_TTFT_ms": null, "TTS_First_Chunk_ms": null, "Voice_to_Voice_TTFA_ms": null, "Total_Turn_ms": 1010.8726509997723, "Barge_In_Abort_ms": 274.597573000392, "Peak_RSS_GiB": 2.9611740112304688, "transcript": "", "reply": "", "status": "interrupted"}
+TRANSCRIPT 2 What can you do for me?
+REPLY 2 I can help you with a variety of tasks. I can answer questions, write and edit text, explain concepts, and assist with coding or problem-solving. Just let me know what you need.
+METRICS {"turn_id": 2, "User_Audio_s": 1.44, "STT_ms": 414.51685300035024, "LLM_TTFT_ms": 1125.0872950004123, "TTS_First_Chunk_ms": 978.1381049997435, "Voice_to_Voice_TTFA_ms": 3571.3799359991754, "Total_Turn_ms": 8386.78678999986, "Barge_In_Abort_ms": null, "Peak_RSS_GiB": 3.09539794921875, "transcript": "What can you do for me?", "reply": "I can help you with a variety of tasks. I can answer questions, write and edit text, explain concepts, and assist with coding or problem-solving. Just let me know what you need.", "status": "ok"}

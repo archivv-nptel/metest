@@ -1,0 +1,7 @@
+import sys,pathlib,json,wave,subprocess,shutil,hashlib,csv
+D=pathlib.Path(__file__).resolve().parent;kind=sys.argv[1];lang=sys.argv[2];O=D/'results'/kind;rows=[r for r in map(json.loads,(O/'results.jsonl').read_text().splitlines()) if r.get('status')=='ok' and r['source_lang']==lang];assert len(rows)==1;r=rows[0];names={'fr':'French','es':'Spanish','pt':'Portuguese','de':'German'};prefix='Hibiki-Zero' if kind=='zero' else 'Hibiki-2B';p=f'{prefix}-{names[lang]}';n=O/r['output_file'];assert hashlib.sha256(n.read_bytes()).hexdigest()==r['output_sha256'];q=O/f'{p}-to-English-120s.wav';temp=q.with_suffix('.tmp.wav');tempo=r['output_seconds']/120;target=24000*120
+for _ in range(5):
+ subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-threads','1','-i',str(n),'-af',f'atempo={tempo:.12f}','-ar','24000','-ac','1','-c:a','pcm_s16le',str(temp)],check=True);w=wave.open(str(temp));length=w.getnframes();b=w.readframes(length);w.close()
+ if length<=target and target-length<48000:break
+ tempo*=length/target*1.001
+assert length<=target and target-length<48000;w=wave.open(str(q),'wb');w.setparams((1,2,24000,0,'NONE','not compressed'));w.writeframes(b+b'\0'*(2*(target-length)));w.close();temp.unlink();src=O/f'{p}-original-120s.wav';shutil.copyfile(D.parent.parent/'asr-benchmark'/'two-minute'/f'{lang}.wav',src);assert hashlib.sha256(src.read_bytes()).hexdigest()==r['source_sha256'];report=O/f'{p}-exact-result.json';report.write_text(json.dumps(r,ensure_ascii=False,indent=2));print(str(src),str(q),str(n),str(report),sep='\n')

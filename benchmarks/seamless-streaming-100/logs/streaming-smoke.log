@@ -1,0 +1,32 @@
+LOADING UNITY
+<WORKSPACE>/translation-benchmark/stream-runtime/venv/lib/python3.11/site-packages/torch/_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+Downloading the tokenizer of seamlessM4T_v2_large...
+  0%|          | 0.00/360k [00:00<?, ?B/s]  4%|▍         | 16.0k/360k [00:00<00:03, 89.4kB/s] 13%|█▎        | 48.0k/360k [00:00<00:02, 142kB/s]  24%|██▍       | 88.0k/360k [00:00<00:01, 205kB/s] 38%|███▊      | 136k/360k [00:00<00:00, 271kB/s]  56%|█████▌    | 200k/360k [00:00<00:00, 370kB/s] 78%|███████▊  | 280k/360k [00:00<00:00, 485kB/s]100%|██████████| 360k/360k [00:00<00:00, 396kB/s]
+Downloading the tokenizer of seamlessM4T_v2_large...
+  0%|          | 0.00/4.93M [00:00<?, ?B/s]  4%|▍         | 200k/4.93M [00:00<00:03, 1.24MB/s] 11%|█         | 560k/4.93M [00:00<00:01, 2.31MB/s] 16%|█▌        | 816k/4.93M [00:00<00:01, 2.40MB/s] 24%|██▍       | 1.17M/4.93M [00:00<00:01, 2.87MB/s] 35%|███▌      | 1.73M/4.93M [00:00<00:00, 3.82MB/s] 48%|████▊     | 2.38M/4.93M [00:00<00:00, 4.77MB/s] 69%|██████▊   | 3.38M/4.93M [00:00<00:00, 6.55MB/s] 94%|█████████▍| 4.65M/4.93M [00:00<00:00, 8.61MB/s]100%|██████████| 4.93M/4.93M [00:00<00:00, 5.71MB/s]
+LOADING MONOTONIC
+2026-12-27 12:14:18,849 INFO -- seamless_communication.streaming.agents.online_vocoder: Loading the Vocoder model: vocoder_v2 on device=cpu, dtype=torch.bfloat16
+<WORKSPACE>/translation-benchmark/stream-runtime/venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:30: UserWarning: torch.nn.utils.weight_norm is deprecated in favor of torch.nn.utils.parametrizations.weight_norm.
+  warnings.warn("torch.nn.utils.weight_norm is deprecated in favor of torch.nn.utils.parametrizations.weight_norm.")
+{"kind": "load", "seconds": 20.079214416000013, "peak_rss_mib": 6282.0234375, "dtype": "BF16", "segment_ms": 320}
+{"id": "en-dialogue-1", "source_lang": "eng", "role": "teacher", "reference": "Good morning, Ravi. Can you meet me at the library at seven fifteen?", "audio": "en-dialogue-1.wav", "seconds": 4.56, "tts_seconds": 1.8651604840000005, "sha256": "8af8aaad3e899213f7bb5284ee758d313187d499b169cc8425fcc0bae6c4accd", "target": "eng", "status": "error", "error": "TypeError('Object of type CString is not JSON serializable')", "inference_seconds": 8.396582806999959, "traceback": "Traceback (most recent call last):\n  File \"<WORKSPACE>/translation-benchmark/run_streaming.py\", line 74, in <module>\n    sec=time.perf_counter()-t;assert parts,'No generated speech';wav=np.concatenate(parts);assert len(wav) and np.isfinite(wav).all() and np.max(np.abs(wav))>1e-6\n                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<WORKSPACE>/translation-benchmark/run_streaming.py\", line 12, in log\n    with L.open('a') as f:f.write(json.dumps(row,ensure_ascii=False)+'\\n');f.flush();os.fsync(f.fileno())\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<WORKSPACE>/translation-benchmark/stream-runtime/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py\", line 238, in dumps\n    **kw).encode(obj)\n          ^^^^^^^^^^^\n  File \"<WORKSPACE>/translation-benchmark/stream-runtime/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/encoder.py\", line 200, in encode\n    chunks = self.iterencode(o, _one_shot=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<WORKSPACE>/translation-benchmark/stream-runtime/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/encoder.py\", line 258, in iterencode\n    return _iterencode(o, 0)\n           ^^^^^^^^^^^^^^^^^\n  File \"<WORKSPACE>/translation-benchmark/stream-runtime/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/encoder.py\", line 180, in default\n    raise TypeError(f'Object of type {o.__class__.__name__} '\nTypeError: Object of type CString is not JSON serializable\n"}
+Traceback (most recent call last):
+  File "<WORKSPACE>/translation-benchmark/run_streaming.py", line 74, in <module>
+    sec=time.perf_counter()-t;assert parts,'No generated speech';wav=np.concatenate(parts);assert len(wav) and np.isfinite(wav).all() and np.max(np.abs(wav))>1e-6
+                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>/translation-benchmark/run_streaming.py", line 12, in log
+    with L.open('a') as f:f.write(json.dumps(row,ensure_ascii=False)+'\n');f.flush();os.fsync(f.fileno())
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>/translation-benchmark/stream-runtime/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "<WORKSPACE>/translation-benchmark/stream-runtime/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>/translation-benchmark/stream-runtime/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>/translation-benchmark/stream-runtime/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type CString is not JSON serializable

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "10-long-horror-explainer",
+    "duration": 139.64,
+    "sha256": "9acce356c65ec3c2af0096816a49ef9f18b8074dd4770a91787f595102b96305"
+  },
+  {
+    "id": "bn-intro",
+    "duration": 7.2,
+    "sha256": "be0c0477e721243438c0af89eb8db45fb67db874d240660515271e483f60a5d0"
+  },
+  {
+    "id": "hi-intro",
+    "duration": 9.2,
+    "sha256": "f8db188d9eb0872cbe351206a0bd696be4ff4d7dcbcb0cca5bc98220cb6f556f"
+  },
+  {
+    "id": "omni-clone-en",
+    "duration": 2.56,
+    "sha256": "a5a050b283a90e9539133b9ac6da87a1f4fe7fea3776b10ebe7a20adea66287f"
+  },
+  {
+    "id": "omni-precision-32",
+    "duration": 2.85,
+    "sha256": "6f70c594bec6933870bd7ca5cb1a640dae95b34f389a8aa8c2a79f66a43b31e9"
+  },
+  {
+    "id": "quick-en",
+    "duration": 2.87,
+    "sha256": "26461b055b270bc20c3aaa3c52dcf16bc3e7aefd209f7d7d4d2b1db4e7990389"
+  },
+  {
+    "id": "spelled-en",
+    "duration": 5.39,
+    "sha256": "e5ac0f76d5510f87a58d48bf03119735dea90c9aa150f75843936837c78f819b"
+  },
+  {
+    "id": "zh-intro",
+    "duration": 8.2,
+    "sha256": "298a55c9ae64c85ee7f7aaaa1e600f09cb947e6f867711e55031697a7e8c6a6e"
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "file": "ming-3.0-tts-0.5b-q8_0.gguf",
+    "file_bytes": 1742280896,
+    "tensor_count": 1799,
+    "tensor_elements_including_buffers": 1486362932,
+    "tensor_elements_by_prefix": {
+      "audio": 780385426,
+      "_audiocpp": 1313472,
+      "flowloss": 103117920,
+      "linear_proj_audio": 101740448,
+      "model": 494032768,
+      "speaker": 5598176,
+      "spk_head": 172928,
+      "stop_head": 1794
+    },
+    "tensor_elements_by_gguf_type": {
+      "1": 138503744,
+      "30": 1214292,
+      "8": 1339736832,
+      "0": 6908064
+    },
+    "example_tensor_names": [
+      "audio.decoder.decoder.embed_tokens.weight",
+      "audio.decoder.decoder.layers.0.input_layernorm.weight",
+      "audio.decoder.decoder.layers.0.mlp.down_proj.weight",
+      "audio.decoder.decoder.layers.0.mlp.gate_proj.weight",
+      "audio.decoder.decoder.layers.0.mlp.up_proj.weight",
+      "audio.decoder.decoder.layers.0.post_attention_layernorm.weight",
+      "audio.decoder.decoder.layers.0.self_attn.k_proj.bias",
+      "audio.decoder.decoder.layers.0.self_attn.k_proj.weight"
+    ]
+  },
+  {
+    "file": "omnivoice-q8_0.gguf",
+    "file_bytes": 1350296096,
+    "tensor_count": 840,
+    "tensor_elements_including_buffers": 813977841,
+    "tensor_elements_by_prefix": {
+      "audio_tokenizer_weights": 37556201,
+      "_audiocpp": 163844352,
+      "weights": 612577288
+    },
+    "tensor_elements_by_gguf_type": {
+      "0": 107216225,
+      "8": 537272320,
+      "1": 169489288,
+      "27": 8
+    },
+    "example_tensor_names": [
+      "audio_tokenizer_weights/acoustic_decoder.block.0.conv_t1.bias",
+      "audio_tokenizer_weights/acoustic_decoder.block.0.conv_t1.weight",
+      "_audiocpp.2",
+      "_audiocpp.3",
+      "_audiocpp.4",
+      "_audiocpp.5",
+      "_audiocpp.6",
+      "_audiocpp.7"
+    ]
+  },
+  {
+    "file": "qwen3-tts-12hz-0.6b-base-q8_0.gguf",
+    "file_bytes": 1991217728,
+    "tensor_count": 974,
+    "tensor_elements_including_buffers": 1085200449,
+    "tensor_elements_by_prefix": {
+      "model_weights": 804242944,
+      "_audiocpp": 211851200,
+      "speech_tokenizer_weights": 69106305
+    },
+    "tensor_elements_by_gguf_type": {
+      "30": 8935488,
+      "8": 559939584,
+      "1": 345767936,
+      "0": 170557441
+    },
+    "example_tensor_names": [
+      "model_weights/speaker_encoder.asp.conv.bias",
+      "model_weights/speaker_encoder.asp.conv.weight",
+      "model_weights/speaker_encoder.asp.tdnn.conv.bias",
+      "model_weights/speaker_encoder.asp.tdnn.conv.weight",
+      "model_weights/speaker_encoder.blocks.0.conv.bias",
+      "model_weights/speaker_encoder.blocks.0.conv.weight",
+      "_audiocpp.6",
+      "_audiocpp.7"
+    ]
+  },
+  {
+    "file": "qwen3-tts-12hz-1.7b-base-q8_0_v2.gguf",
+    "file_bytes": 2695186240,
+    "tensor_count": 976,
+    "tensor_elements_including_buffers": 2099234881,
+    "tensor_elements_by_prefix": {
+      "model_weights": 1784693248,
+      "_audiocpp": 245435328,
+      "speech_tokenizer_weights": 69106305
+    },
+    "tensor_elements_by_gguf_type": {
+      "30": 490719297,
+      "8": 1608515584
+    },
+    "example_tensor_names": [
+      "model_weights/speaker_encoder.asp.conv.bias",
+      "model_weights/speaker_encoder.asp.conv.weight",
+      "model_weights/speaker_encoder.asp.tdnn.conv.bias",
+      "model_weights/speaker_encoder.asp.tdnn.conv.weight",
+      "model_weights/speaker_encoder.blocks.0.conv.bias",
+      "model_weights/speaker_encoder.blocks.0.conv.weight",
+      "_audiocpp.6",
+      "_audiocpp.7"
+    ]
+  }
+]

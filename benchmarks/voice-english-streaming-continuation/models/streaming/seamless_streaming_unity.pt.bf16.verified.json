@@ -1,0 +1,11 @@
+{
+  "name": "seamless_streaming_unity.pt",
+  "source_bytes": 3587576654,
+  "source_sha256": "ce7dfdb0af9d81c2a5d2accf508cc1e5fd2d120cdaf15d9c8606655e1dea89eb",
+  "converted_bytes": 1793972365,
+  "converted_sha256": "6f98eb5d70f86c5fef962744c64091fb39fdbc98f23a6543b2ee0512fdb0b65e",
+  "tensors": 1013,
+  "param_elements_including_aliases": 907130435,
+  "conversion": "float tensors -> BF16, exact cast; unchanged integer tensors; matching storage views share tensors",
+  "seconds": 11.446356001999902
+}

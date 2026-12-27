@@ -1,0 +1,12 @@
+[
+{"id":"01-support","lang":"en","target":"hin","turns":["My wireless headphones connect to my laptop but there is no sound. Give me three simple troubleshooting steps."]},
+{"id":"02-precision","lang":"en","target":"ben","turns":["The tolerance is zero point zero zero three millimeters, not zero point zero three millimeters. Which value is smaller, and by what factor?"]},
+{"id":"03-horror","lang":"en","target":"hin","turns":["At midnight, Mara heard three knocks inside the sealed library. Then a voice whispered her name. Continue this fictional horror story in two suspenseful sentences."]},
+{"id":"04-reasoning","lang":"en","target":"ben","turns":["A rectangle is fourteen meters long and four meters wide. A quarter of its area is painted blue. How many square meters are blue?"]},
+{"id":"05-noisy-call","lang":"en","target":"hin","turns":["Please change my fictional booking from Tuesday at nine fifteen to Thursday at eleven forty. Repeat the new day and time only."]},
+{"id":"06-memory","lang":"en","target":"ben","turns":["My name is Leena and my favorite color is turquoise. Please remember both for this conversation.","What is my name and what is my favorite color?"]},
+{"id":"07-hindi","lang":"hi","target":"eng","turns":["मेरा नाम आरव है। मेरे पास बारह आम हैं। अगर मैं तीन आम अपनी बहन को दे दूँ, तो मेरे पास कितने आम बचेंगे?"]},
+{"id":"08-bengali","lang":"bn","target":"eng","turns":["আমার নাম মীরা। আমি আজ পাঁচটি বই কিনেছি এবং দুটি বই বন্ধুকে দিয়েছি। আমার কাছে এখন কতগুলি বই আছে?"]},
+{"id":"09-spanish","lang":"es","target":"eng","turns":["Necesito explicar por qué se forman las nubes. Explícalo en dos frases sencillas para un niño de diez años."]},
+{"id":"10-french","lang":"fr","target":"eng","turns":["Je voudrais réserver une table pour quatre personnes vendredi à dix-neuf heures. Répétez la date, l'heure et le nombre de personnes sans inventer une confirmation."]}
+]

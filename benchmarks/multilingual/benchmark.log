@@ -1,0 +1,19 @@
+[1798199962.889207] [9b1670de0219:6    :f]        vfs_fuse.c:413  UCX  ERROR failed to create VFS socket: Operation not permitted
+[0;93m2026-12-25 17:29:23.120526648 [W:onnxruntime:Default, telemetry_1ds.cc:613 operator()] Failed to persist telemetry device ID; using an in-memory identifier[m
+{"stage": "input", "lang": "hi", "turn": 1, "ref": "नमस्ते, मेरा नाम आरव है और मेरा पसंदीदा रंग नीला है।", "tts": "Phonon 40M Hindi Q8", "first_ms": 208.94, "total_ms": 1086.35, "duration_s": 4.0, "file": "hi-1-input.wav"}
+{"stage": "input", "lang": "hi", "turn": 2, "ref": "समझाइए कि बारिश कैसे होती है।", "tts": "Phonon 40M Hindi Q8", "first_ms": 28.19, "total_ms": 843.16, "duration_s": 2.24, "file": "hi-2-input.wav"}
+{"stage": "input", "lang": "hi", "turn": 3, "ref": "मेरा नाम और पसंदीदा रंग क्या था?", "tts": "Phonon 40M Hindi Q8", "first_ms": 144.12, "total_ms": 894.15, "duration_s": 2.32, "file": "hi-3-input.wav"}
+Loading weights:   0%|          | 0/762 [00:00<?, ?it/s]Loading weights:  34%|███▍      | 262/762 [00:00<00:00, 2554.14it/s]Loading weights:  68%|██████▊   | 518/762 [00:00<00:00, 1882.21it/s]Loading weights: 100%|██████████| 762/762 [00:00<00:00, 2738.45it/s]
+{"stage": "tts_comparison", "lang": "hi", "turn": 1, "ref": "नमस्ते, मेरा नाम आरव है और मेरा पसंदीदा रंग नीला है।", "tts": "MMS-TTS hi", "first_ms": 3255.32, "total_ms": 3260.68, "duration_s": 4.96, "file": "hi-1-mms-input.wav"}
+{"stage": "tts_comparison", "lang": "hi", "turn": 2, "ref": "समझाइए कि बारिश कैसे होती है।", "tts": "MMS-TTS hi", "first_ms": 777.02, "total_ms": 781.33, "duration_s": 2.752, "file": "hi-2-mms-input.wav"}
+{"stage": "tts_comparison", "lang": "hi", "turn": 3, "ref": "मेरा नाम और पसंदीदा रंग क्या था?", "tts": "MMS-TTS hi", "first_ms": 1131.28, "total_ms": 1135.09, "duration_s": 3.024, "file": "hi-3-mms-input.wav"}
+Loading weights:   0%|          | 0/762 [00:00<?, ?it/s]Loading weights:  39%|███▉      | 297/762 [00:00<00:00, 2962.50it/s]Loading weights:  78%|███████▊  | 594/762 [00:00<00:00, 2627.56it/s]Loading weights: 100%|██████████| 762/762 [00:00<00:00, 3347.39it/s]
+{"stage": "input", "lang": "bn", "turn": 1, "ref": "নমস্কার, আমার নাম আরিফ আর আমার প্রিয় রং নীল।", "tts": "MMS-TTS bn", "first_ms": 1540.93, "total_ms": 1545.36, "duration_s": 4.656, "file": "bn-1-input.wav"}
+{"stage": "input", "lang": "bn", "turn": 2, "ref": "বৃষ্টি কীভাবে হয় সহজ করে বুঝিয়ে বলুন।", "tts": "MMS-TTS bn", "first_ms": 1323.17, "total_ms": 1326.54, "duration_s": 4.352, "file": "bn-2-input.wav"}
+{"stage": "input", "lang": "bn", "turn": 3, "ref": "আমার নাম আর প্রিয় রং কী ছিল?", "tts": "MMS-TTS bn", "first_ms": 780.07, "total_ms": 783.89, "duration_s": 2.864, "file": "bn-3-input.wav"}
+Loading weights:   0%|          | 0/762 [00:00<?, ?it/s]Loading weights:  50%|█████     | 382/762 [00:00<00:00, 3809.72it/s]Loading weights: 100%|██████████| 762/762 [00:00<00:00, 5147.92it/s]
+{"stage": "input", "lang": "es", "turn": 1, "ref": "Hola, me llamo Ana y mi color favorito es el azul.", "tts": "MMS-TTS es", "first_ms": 1128.31, "total_ms": 1132.99, "duration_s": 4.544, "file": "es-1-input.wav"}
+{"stage": "input", "lang": "es", "turn": 2, "ref": "Explícame cómo se forma la lluvia.", "tts": "MMS-TTS es", "first_ms": 1079.89, "total_ms": 1086.77, "duration_s": 4.192, "file": "es-2-input.wav"}
+{"stage": "input", "lang": "es", "turn": 3, "ref": "¿Cuál era mi nombre y mi color favorito?", "tts": "MMS-TTS es", "first_ms": 933.53, "total_ms": 939.05, "duration_s": 4.096, "file": "es-3-input.wav"}
+Loading weights:   0%|          | 0/762 [00:00<?, ?it/s]Loading weights:  46%|████▌     | 347/762 [00:00<00:00, 3466.04it/s]Loading weights: 100%|██████████| 762/762 [00:00<00:00, 4966.13it/s]
+{"stage": "input", "lang": "fr", "turn": 1, "ref": "Bonjour, je m’appelle Camille et ma couleur préférée est le bleu.", "tts": "MMS-TTS fr", "first_ms": 1100.02, "total_ms": 1105.42, "duration_s": 4.848, "file": "fr-1-input.wav"}

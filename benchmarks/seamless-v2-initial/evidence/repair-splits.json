@@ -1,0 +1,92 @@
+[
+  {
+    "chunk": "3-1",
+    "parent": 3,
+    "reference": "Elena explained that a Fourier transform separates a time-domain signal into frequency components, much as a prism separates white light into a spectrum.",
+    "audio": "en-03-part1.wav",
+    "source_seconds": 8.14,
+    "start_samples": 0,
+    "end_samples": 130240,
+    "sha256": "1f27eb93f088de2edcf4e16330e3d73831b41aec678cc29e99f3023dd064eaa8"
+  },
+  {
+    "chunk": "3-2",
+    "parent": 3,
+    "reference": "A repeating impulse creates a distinctive sequence of harmonics. A change in phase can alter the pattern.",
+    "audio": "en-03-part2.wav",
+    "source_seconds": 6.329625,
+    "start_samples": 130240,
+    "end_samples": 231514,
+    "sha256": "02b233fcabbacbd1af93e8e1bd0f18199a8fe3b8491c88be0603e9dd544407f7"
+  },
+  {
+    "chunk": "4-1",
+    "parent": 4,
+    "reference": "The amplitude increased whenever someone spoke inside the control room.",
+    "audio": "en-04-part1.wav",
+    "source_seconds": 3.665,
+    "start_samples": 0,
+    "end_samples": 58640,
+    "sha256": "9f2bd679b57d855c2dcc1719b32deb87293db661a8ca0f2f14d6ad5fe578dc10"
+  },
+  {
+    "chunk": "4-2",
+    "parent": 4,
+    "reference": "They switched off the microphones and repeated the experiment. Nothing changed.",
+    "audio": "en-04-part2.wav",
+    "source_seconds": 4.29,
+    "start_samples": 58640,
+    "end_samples": 127280,
+    "sha256": "a30deef8105d21666d7948f03785fddd48fedfe9de1df1def72d04d495229f74"
+  },
+  {
+    "chunk": "4-3",
+    "parent": 4,
+    "reference": "They isolated the battery and removed the antenna cable, yet the spectral peak was still visible on the screen.",
+    "audio": "en-04-part3.wav",
+    "source_seconds": 6.348125,
+    "start_samples": 127280,
+    "end_samples": 228850,
+    "sha256": "c26ad108c7554e1ce77286466b7f3d52cc79bd59626ca8878b23c3d1c20cd24a"
+  },
+  {
+    "chunk": "6-1",
+    "parent": 6,
+    "reference": "Suddenly the monitor displayed a timestamp dated forty years earlier. A message appeared beneath it, written in plain English: please do not repeat the experiment.",
+    "audio": "en-06-part1.wav",
+    "source_seconds": 8.94,
+    "start_samples": 0,
+    "end_samples": 143040,
+    "sha256": "79b71a31fdfc5d339a7db8382a9e304c930495e4fb40c0067e14e54c1d91c3c6"
+  },
+  {
+    "chunk": "6-2",
+    "parent": 6,
+    "reference": "Elena asked her assistant if he had typed the message. He shook his head.",
+    "audio": "en-06-part2.wav",
+    "source_seconds": 5.030125,
+    "start_samples": 143040,
+    "end_samples": 223522,
+    "sha256": "419071e68d85db06a3a3965826dd2ad6ac3a87e1f7d368fdef4caeae76fe7727"
+  },
+  {
+    "chunk": "7-1",
+    "parent": 7,
+    "reference": "The clock reached twelve forty-three, then jumped backward by one minute. The thermometer reported a temperature below absolute zero.",
+    "audio": "en-07-part1.wav",
+    "source_seconds": 6.895,
+    "start_samples": 0,
+    "end_samples": 110320,
+    "sha256": "96cf9c6bd07c8e226b7d82645ac8a2aa66017d820d73ee640aca78fcaaea21a4"
+  },
+  {
+    "chunk": "7-2",
+    "parent": 7,
+    "reference": "That reading was physically impossible under the stated conditions. The obvious conclusion was to check whether the instrument had failed.",
+    "audio": "en-07-part2.wav",
+    "source_seconds": 7.324875,
+    "start_samples": 110320,
+    "end_samples": 227518,
+    "sha256": "a575ba6e56e8e8d9079052d74736891fb37d42aa6e81a272ce677b916c201cde"
+  }
+]

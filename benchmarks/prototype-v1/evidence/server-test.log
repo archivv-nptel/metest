@@ -1,0 +1,7 @@
+[0;93m2026-12-25 13:40:47.336887821 [W:onnxruntime:Default, telemetry_1ds.cc:613 operator()] Failed to persist telemetry device ID; using an in-memory identifier[m
+test_push_to_talk_transport (test_server.ServerTests.test_push_to_talk_transport) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.248s
+
+OK

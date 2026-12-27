@@ -1,0 +1,26 @@
+[
+  {
+    "model": "phonon40",
+    "clips": 4,
+    "total_tts_s": 3.7903401900000517,
+    "total_audio_s": 21.76,
+    "rtfx": 5.740909498680039,
+    "median_first_audio_s": 0.061806725999986156,
+    "peak_rss_mib": 310.22265625,
+    "word_errors": 5,
+    "reference_words": 57,
+    "strict_wer_pct": 8.771929824561404
+  },
+  {
+    "model": "breeze-q4_k",
+    "clips": 4,
+    "total_tts_s": 105.15266169999995,
+    "total_audio_s": 27.84,
+    "rtfx": 0.26475792005557963,
+    "median_first_audio_s": 1.3770662875000426,
+    "peak_rss_mib": 2779.1171875,
+    "word_errors": 8,
+    "reference_words": 57,
+    "strict_wer_pct": 14.035087719298245
+  }
+]

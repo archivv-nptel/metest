@@ -1,0 +1,18 @@
+[
+  {
+    "repo": "CohereLabs/cohere-transcribe-2.0",
+    "rev": "e7a14c47621a0b2f905fe22e42f601ac0e218201",
+    "file": "model.safetensors",
+    "size": 4294823566,
+    "sha256": "fa297096a0ca09110b7d21c89a8987ed5e8bfbd377809221dd45f0da11319e30",
+    "reason": "User-authorized old replaceable downloads; active quantized Mythos and Nano/OmniASR preserved."
+  },
+  {
+    "repo": "keyvan-ai/Mythos-WSP-Qwen3.5-0.8B",
+    "rev": "80959c590c4ace2a85732f2cf5890b986d841c35",
+    "file": "Mythos-WSP-Qwen3.5-0.8B-bf16.gguf",
+    "size": 1516744608,
+    "sha256": "c5a1fcfc7aa505b6f5726bf0765b2d423dd232900b3ca12d2e0e28673b27d3fc",
+    "reason": "User-authorized old replaceable downloads; active quantized Mythos and Nano/OmniASR preserved."
+  }
+]

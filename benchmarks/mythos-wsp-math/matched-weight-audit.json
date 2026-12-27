@@ -1,0 +1,221 @@
+{
+  "base_size": 1516744288,
+  "base_sha256": "72ca38c2233daadccedaab6d43b6cce4a0d0f9fa5946e68f370203791b810991",
+  "wsp_size": 1516744608,
+  "wsp_sha256": "c5a1fcfc7aa505b6f5726bf0765b2d423dd232900b3ca12d2e0e28673b27d3fc",
+  "tensor_count": 320,
+  "tensor_shapes_and_types_match": true,
+  "field_equality": {
+    "general.architecture": true,
+    "tokenizer.chat_template": true,
+    "qwen35.context_length": true,
+    "tokenizer.ggml.tokens": true,
+    "tokenizer.ggml.merges": true
+  },
+  "changed_tensor_count": 13,
+  "changed_tensors": [
+    {
+      "name": "blk.12.ssm_a",
+      "changed_storage_elements": 1,
+      "total_storage_elements": 16,
+      "tensor_shape": [
+        16
+      ],
+      "type": "0"
+    },
+    {
+      "name": "blk.13.ssm_a",
+      "changed_storage_elements": 1,
+      "total_storage_elements": 16,
+      "tensor_shape": [
+        16
+      ],
+      "type": "0"
+    },
+    {
+      "name": "blk.15.attn_output.weight",
+      "changed_storage_elements": 2181724,
+      "total_storage_elements": 4194304,
+      "tensor_shape": [
+        2048,
+        1024
+      ],
+      "type": "30"
+    },
+    {
+      "name": "blk.16.ssm_a",
+      "changed_storage_elements": 1,
+      "total_storage_elements": 16,
+      "tensor_shape": [
+        16
+      ],
+      "type": "0"
+    },
+    {
+      "name": "blk.19.attn_output.weight",
+      "changed_storage_elements": 2140146,
+      "total_storage_elements": 4194304,
+      "tensor_shape": [
+        2048,
+        1024
+      ],
+      "type": "30"
+    },
+    {
+      "name": "blk.20.ssm_a",
+      "changed_storage_elements": 1,
+      "total_storage_elements": 16,
+      "tensor_shape": [
+        16
+      ],
+      "type": "0"
+    },
+    {
+      "name": "blk.21.ssm_a",
+      "changed_storage_elements": 1,
+      "total_storage_elements": 16,
+      "tensor_shape": [
+        16
+      ],
+      "type": "0"
+    },
+    {
+      "name": "blk.23.ffn_down.weight",
+      "changed_storage_elements": 7986,
+      "total_storage_elements": 7340032,
+      "tensor_shape": [
+        3584,
+        1024
+      ],
+      "type": "30"
+    },
+    {
+      "name": "blk.23.ffn_gate.weight",
+      "changed_storage_elements": 7688,
+      "total_storage_elements": 7340032,
+      "tensor_shape": [
+        1024,
+        3584
+      ],
+      "type": "30"
+    },
+    {
+      "name": "blk.23.ffn_up.weight",
+      "changed_storage_elements": 7665,
+      "total_storage_elements": 7340032,
+      "tensor_shape": [
+        1024,
+        3584
+      ],
+      "type": "30"
+    },
+    {
+      "name": "blk.23.attn_output.weight",
+      "changed_storage_elements": 2179997,
+      "total_storage_elements": 4194304,
+      "tensor_shape": [
+        2048,
+        1024
+      ],
+      "type": "30"
+    },
+    {
+      "name": "blk.8.ssm_a",
+      "changed_storage_elements": 1,
+      "total_storage_elements": 16,
+      "tensor_shape": [
+        16
+      ],
+      "type": "0"
+    },
+    {
+      "name": "blk.9.ssm_a",
+      "changed_storage_elements": 1,
+      "total_storage_elements": 16,
+      "tensor_shape": [
+        16
+      ],
+      "type": "0"
+    }
+  ],
+  "unchanged_tensor_count": 307,
+  "minor_fp32_differences": [
+    {
+      "name": "blk.12.ssm_a",
+      "differences": [
+        {
+          "index": 8,
+          "base": -0.11045743525028229,
+          "wsp": -0.11045744270086288,
+          "float32_ulp": 1
+        }
+      ]
+    },
+    {
+      "name": "blk.13.ssm_a",
+      "differences": [
+        {
+          "index": 7,
+          "base": -0.11045743525028229,
+          "wsp": -0.11045744270086288,
+          "float32_ulp": 1
+        }
+      ]
+    },
+    {
+      "name": "blk.16.ssm_a",
+      "differences": [
+        {
+          "index": 1,
+          "base": -0.4056178629398346,
+          "wsp": -0.405617892742157,
+          "float32_ulp": 1
+        }
+      ]
+    },
+    {
+      "name": "blk.20.ssm_a",
+      "differences": [
+        {
+          "index": 6,
+          "base": -0.4402940571308136,
+          "wsp": -0.4402940273284912,
+          "float32_ulp": 1
+        }
+      ]
+    },
+    {
+      "name": "blk.21.ssm_a",
+      "differences": [
+        {
+          "index": 3,
+          "base": -0.4742153286933899,
+          "wsp": -0.4742153584957123,
+          "float32_ulp": 1
+        }
+      ]
+    },
+    {
+      "name": "blk.8.ssm_a",
+      "differences": [
+        {
+          "index": 14,
+          "base": -0.658382773399353,
+          "wsp": -0.6583828330039978,
+          "float32_ulp": 1
+        }
+      ]
+    },
+    {
+      "name": "blk.9.ssm_a",
+      "differences": [
+        {
+          "index": 0,
+          "base": -0.4056178629398346,
+          "wsp": -0.405617892742157,
+          "float32_ulp": 1
+        }
+      ]
+    }
+  ]
+}

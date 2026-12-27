@@ -1,0 +1,29 @@
+{
+  "id": "fr-120s",
+  "status": "ok",
+  "model": "hibiki-zero-3b-pytorch-bf16",
+  "input_seconds": 120,
+  "source_lang": "fr",
+  "target": "en",
+  "source_sha256": "30a50ae07c0b4b484407fdd696078239ab4381427e57ec2abee334b515ee740f",
+  "source_reference": "depuis la fondation d'asunción en 1537 le paraguay a réussi à conserver une grande partie de son caractère et de son identité autochtones des chercheurs de l'université de princeton aux états-unis et de l'université d'uppsala en suède ont indiqué que la nouvelle espèce avait évolué en seulement deux générations bien que ce processus ait été estimé beaucoup plus long suite à la reproduction entre un pinson de darwin endémique geospiza fortis et le pinson immigrant à bec conique geospiza conirostris depuis la fondation d'asunción en 1537 le paraguay a réussi à conserver une grande partie de son caractère et de son identité autochtones des chercheurs de l'université de princeton aux états-unis et de l'université d'uppsala en suède ont indiqué que la nouvelle espèce avait évolué en seulement deux générations bien que ce processus ait été estimé beaucoup plus long suite à la reproduction entre un pinson de darwin endémique geospiza fortis et le pinson immigrant à bec conique geospiza conirostris depuis la fondation d'asunción en 1537 le paraguay a réussi à conserver une grande partie de son caractère et de son identité autochtones des chercheurs de l'université de princeton aux états-unis et de l'université d'uppsala en suède ont indiqué que la nouvelle espèce avait évolué en seulement deux générations bien que ce processus ait été estimé beaucoup plus long suite à la reproduction entre un pinson de darwin endémique geospiza fortis et le pinson immigrant à bec conique geospiza conirostris depuis la fondation d'asunción en 1537 le paraguay a réussi à conserver une grande partie de son caractère et de son identité autochtones",
+  "output_file": "fr-120s-to-en.wav",
+  "output_sha256": "ebe5b07230f835788466fe515a94ce41d3a8df19eaed831cee13ac7bf3ac5d7c",
+  "output_seconds": 112.0,
+  "translation_text": "Since the foundation of the association, so in 1727, Paraguay managed to retain much of its character and its native identity. Researchers from Princeton University in the United States and the University of Absalom in Sweden have indicated that the new species had evolved in just two generations, although this process was estimated to be much longer following reproduction between an endemic Darwinian fish, Jospisa Fortis, and the immigrant fish with Conic. Jospisa Conis Rossitri. Since the foundation of the new domination in 1547, Paraguay has managed to retain much of its character and its indigenous identity. Researchers at Princeton University in the United States and the University of Obsalom in Sweden have indicated that the new species had evolved in just two generations, although this process was estimated much longer according to reproduction between a Darwinian fish of Arvin. Jospisa Fortis and the immigrant fish with Conic. Jospisa Conis Rossitri. Since the foundation of the new system in 1547, Paraguay managed to retain much of its indigenous character and identity. Researchers at Princeton University in the United States and Obsalom University in Sweden have indicated that the new species had evolved in just two generations, although this process was estimated much longer after reproduction between an endemic Darwinian fish. Jospisa Fortis and the immigrant fish with Conic. Jospisa Conis Rossitris. Since the foundation of the new system in 1547, Paraguay is embodiment of its heritage. Its original indigenous identity.",
+  "encode_seconds": 5.4872306889992615,
+  "generation_seconds": 521.4277507350016,
+  "decode_seconds": 8.364271155998722,
+  "total_seconds": 535.3252300179993,
+  "first_generated_token": {
+    "compute_seconds": 20.64872608299993,
+    "source_consumed_s": 0.08
+  },
+  "first_nonpad_text_token": {
+    "compute_seconds": 29.80731297300008,
+    "source_consumed_s": 2.08
+  },
+  "natural_eos": true,
+  "peak_rss_mib": 7081.05078125,
+  "mode": "offline, batch source encoding; first token compute not live first audio"
+}

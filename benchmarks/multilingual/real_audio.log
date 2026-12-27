@@ -1,0 +1,4 @@
+ERROR es_419 HTTPError('501 Server Error: Not Implemented for url: https://datasets-server.huggingface.co/first-rows?dataset=google%2Ffleurs&config=es_419&split=test')
+ERROR fr_fr HTTPError('501 Server Error: Not Implemented for url: https://datasets-server.huggingface.co/first-rows?dataset=google%2Ffleurs&config=fr_fr&split=test')
+ERROR bn_in HTTPError('501 Server Error: Not Implemented for url: https://datasets-server.huggingface.co/first-rows?dataset=google%2Ffleurs&config=bn_in&split=test')
+ERROR hi_in HTTPError('501 Server Error: Not Implemented for url: https://datasets-server.huggingface.co/first-rows?dataset=google%2Ffleurs&config=hi_in&split=test')

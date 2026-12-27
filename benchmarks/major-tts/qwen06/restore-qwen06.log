@@ -1,0 +1,5 @@
+range done qwen3-tts-12hz-0.6b-base-q8_0.gguf 1
+range done qwen3-tts-12hz-0.6b-base-q8_0.gguf 0
+range done qwen3-tts-12hz-0.6b-base-q8_0.gguf 3
+range done qwen3-tts-12hz-0.6b-base-q8_0.gguf 2
+VERIFIED qwen3-tts-12hz-0.6b-base-q8_0.gguf 1991217728 c7d0e6c9485a25ae1f6a4c0796f0023230a0051c44cbd2bd05d73770f2cce637 89.2

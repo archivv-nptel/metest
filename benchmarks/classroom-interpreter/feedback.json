@@ -1,0 +1,66 @@
+{
+  "01": {
+    "grade": "incorrect",
+    "feedback": "You got the area right, but the perimeter is not forty-eight. Add twelve plus eight, then double the result. That gives forty metres. Area is ninety-six square metres, while the perimeter is forty metres. Notice how the two answers use different units."
+  },
+  "02": {
+    "grade": "partial",
+    "feedback": "Well done explaining why you keep moving. One important adjustment: a seat belt does not guarantee that you stay completely still or avoid all injury. It acts on your body to slow you down with the bus. The tendency to keep moving is called inertia."
+  },
+  "03": {
+    "grade": "partial",
+    "feedback": "You're right that both changes are physical. The salt doesn't actually disappear, though. Its ions separate and become surrounded by water molecules. When the water evaporates, the ions can form salt crystals again. That is why we can recover the original salt."
+  },
+  "04": {
+    "grade": "partial",
+    "feedback": "Good start. Let me make the roles more precise. Carbon dioxide supplies the carbon used to build sugar. Water supplies hydrogen, and oxygen gas is released from the splitting of water. Sunlight supplies the energy. The plant is converting energy, not eating soil."
+  },
+  "05": {
+    "grade": "incorrect",
+    "feedback": "You identified the milder coastal temperatures, but reversed the heating speeds. Water has a higher specific heat capacity, so it warms and cools more slowly than land. The ocean moderates coastal temperatures, rather like a thermal buffer. That is the important mechanism."
+  },
+  "06": {
+    "grade": "incorrect",
+    "feedback": "It's fine to feel uncertain, but give it a try. A historian can compare evidence rather than simply accept one voice. The longest account is not necessarily the best. Ask what each witness could observe, check other independent evidence, and separate established facts from interpretations."
+  },
+  "07": {
+    "grade": "correct",
+    "feedback": "Exactly. The corrected sentence is: she has lived in Delhi for three years. For introduces a length of time, while since introduces a starting point. For example, I have studied English for six months, or I have studied English since January. Both describe a connection with the present."
+  },
+  "08": {
+    "grade": "incorrect",
+    "feedback": "That's a common misconception. The northern and southern hemispheres are practically the same distance from the Sun. Seasons are caused mainly by Earth's tilted axis. When the north tilts toward the Sun, days become longer and sunlight more direct. Meanwhile the south experiences winter."
+  },
+  "09": {
+    "grade": "incorrect",
+    "feedback": "Remember that I said the list was already sorted, so we do not need to sort it again. Check the middle name first. If it comes before the target, search the upper half; otherwise search the lower half. Repeating that process quickly reduces the list."
+  },
+  "10": {
+    "grade": "partial",
+    "feedback": "Your explanation about independence is exactly right. But the final probability is one half, not one quarter. We already know the first two results, so we're only considering the third toss. A fair coin has two equally likely possibilities, heads or tails."
+  },
+  "11": {
+    "grade": "correct",
+    "feedback": "Yes, well explained. Scarcity can put upward pressure on prices, and increasing supply can put downward pressure on them. Remember that the prediction assumes other things stay the same. In a real market, costs, competition and seasonal demand also matter."
+  },
+  "12": {
+    "grade": "partial",
+    "feedback": "That's a useful distinction between short-term conditions and long-term trends. One refinement: climate is not necessarily stable. It includes variation and can change over decades or longer. A cold morning doesn't tell us whether a long-term warming trend has ended; we need many measurements."
+  },
+  "13": {
+    "grade": "partial",
+    "feedback": "You calculated both numbers correctly. But here the median is the more useful typical score, as you suggested at the end. Four students scored ten, and only one scored sixty. The high value pulls the mean up to twenty, even though most students scored ten."
+  },
+  "14": {
+    "grade": "partial",
+    "feedback": "Excellent point about confounding variables. Your proposed alternative, breakfast itself causing the improvement, is not really an alternative explanation. Imagine that students who sleep well are also more likely to eat breakfast. Sleep might explain some of the difference. Your suggestion to control for relevant factors is sensible."
+  },
+  "15": {
+    "grade": "incorrect",
+    "feedback": "Please don't click that link or type your password into it. Scammers often use urgency to frighten people. Open the official website or app independently and inspect your account there. If necessary contact support through a trusted number or address. Never use the suspicious email to verify your account."
+  },
+  "16": {
+    "grade": "correct",
+    "feedback": "That's a thoughtful answer. Let each student explain what matters to them. Then agree on specific tasks, a fair distribution of effort, and a deadline. A short check-in helps them adjust the plan. This approach solves the shared problem instead of assigning blame."
+  }
+}

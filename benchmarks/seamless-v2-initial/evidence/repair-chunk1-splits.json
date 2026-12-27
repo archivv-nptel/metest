@@ -1,0 +1,22 @@
+[
+  {
+    "chunk": "1-1",
+    "parent": 1,
+    "reference": "At twenty minutes past midnight, the research station received a signal that was not supposed to exist.",
+    "audio": "en-1-1.wav",
+    "source_seconds": 5.09,
+    "start_samples": 0,
+    "end_samples": 81440,
+    "sha256": "1c1c86b6a12fb430099b69033b17e0b64f4be31ca13a6b8ed0ba8efee080959c"
+  },
+  {
+    "chunk": "1-2",
+    "parent": 1,
+    "reference": "The observatory had been abandoned for nearly forty years. The receiver was disconnected, and the nearest road had collapsed in the winter flood.",
+    "audio": "en-1-2.wav",
+    "source_seconds": 8.048375,
+    "start_samples": 81440,
+    "end_samples": 210214,
+    "sha256": "db1f9bbfac389adbbbdc5020f1bd7e29209ac605dd15213793a1c0c2b9ac839e"
+  }
+]

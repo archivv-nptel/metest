@@ -1,0 +1,24 @@
+[
+  {
+    "lang": "hin",
+    "source": "english-to-hin-complete.wav",
+    "natural_seconds": 123.08,
+    "output": "english-to-hin-120s-paced.wav",
+    "output_seconds": 120.0,
+    "atempo_factor": 1.0273789649415692,
+    "tail_silence_seconds": 0.201625,
+    "sha256": "4f857a247ae526c3cb9df936ab5ddf0f0e4c359ccda2679e26bf0261a56729af",
+    "note": "Pitch-preserving playback retiming, no speech truncated. Native outputs preserved."
+  },
+  {
+    "lang": "ben",
+    "source": "english-to-ben-resegmented.wav",
+    "natural_seconds": 136.0,
+    "output": "english-to-ben-120s-paced.wav",
+    "output_seconds": 120.0,
+    "atempo_factor": 1.1352253756260435,
+    "tail_silence_seconds": 0.181875,
+    "sha256": "3d21e33ead1208d7665088f0b3546b345993ff17b0f2a057c7fa905deff7cf00",
+    "note": "Pitch-preserving playback retiming, no speech truncated. Native outputs preserved."
+  }
+]

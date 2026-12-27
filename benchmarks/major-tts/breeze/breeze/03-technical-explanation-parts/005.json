@@ -1,0 +1,1 @@
+{"id": "03-technical-explanation", "part": 5, "text": "On a CPU, throughput depends on vector instruction support, memory locality, thread scheduling, and the shape of the matrix", "tts_s": 20.87002022500019, "duration": 7.76, "first_audio_s": 1.155296413000542, "possible_cap_reached": false}

@@ -1,0 +1,99 @@
+{
+  "groups": {
+    "Complex English (WER)": {
+      "cases": 10,
+      "audio": 469.29466666666667,
+      "2B_sec": 651.2902133030004,
+      "Nano_sec": 157.67771409600002,
+      "speedup": 4.130515317506892,
+      "2B_rtfx": 0.720561520933428,
+      "Nano_rtfx": 2.976290399421587,
+      "2B_errors": 45,
+      "Nano_errors": 49,
+      "units": 1213,
+      "2B_pct": 3.709810387469085,
+      "Nano_pct": 4.03957131079967,
+      "2B_RSS": 5182.03125,
+      "Nano_RSS": 1930.4375,
+      "wins_2B": 3,
+      "wins_Nano": 1,
+      "ties": 6
+    },
+    "FLEURS (WER, 11 languages)": {
+      "cases": 11,
+      "audio": 1320,
+      "2B_sec": 1243.8433369880004,
+      "Nano_sec": 367.684813676,
+      "speedup": 3.3829064751204605,
+      "2B_rtfx": 1.0612268930880113,
+      "Nano_rtfx": 3.5900313281994025,
+      "2B_errors": 189,
+      "Nano_errors": 228,
+      "units": 2401,
+      "2B_pct": 7.871720116618076,
+      "Nano_pct": 9.496043315285299,
+      "2B_RSS": 5235.17578125,
+      "Nano_RSS": 2067.8359375,
+      "wins_2B": 7,
+      "wins_Nano": 1,
+      "ties": 3
+    },
+    "FLEURS (CER, 3 languages)": {
+      "cases": 3,
+      "audio": 360,
+      "2B_sec": 387.06887921500015,
+      "Nano_sec": 103.25710249099984,
+      "speedup": 3.748593267458169,
+      "2B_rtfx": 0.9300670225157406,
+      "Nano_rtfx": 3.4864429788873705,
+      "2B_errors": 212,
+      "Nano_errors": 229,
+      "units": 1244,
+      "2B_pct": 17.041800643086816,
+      "Nano_pct": 18.408360128617364,
+      "2B_RSS": 5235.17578125,
+      "Nano_RSS": 2067.8359375,
+      "wins_2B": 1,
+      "wins_Nano": 1,
+      "ties": 1
+    }
+  },
+  "timing_only_all": {
+    "cases": 24,
+    "audio": 2149.2946666666667,
+    "2B_sec": 2282.202429506001,
+    "Nano_sec": 628.6196302629999,
+    "speedup": 3.6304981894236747,
+    "2B_rtfx": 0.9417633768499216,
+    "Nano_rtfx": 3.4190702345191664,
+    "2B_RSS": 5235.17578125,
+    "Nano_RSS": 2067.8359375,
+    "wins_2B": 11,
+    "wins_Nano": 3,
+    "ties": 10
+  },
+  "model_load": {
+    "Nano (450M)": {
+      "type": "load",
+      "seconds": 1.1972142350000183,
+      "threads": 8,
+      "parameters": 455948663,
+      "dtype": "torch.bfloat16",
+      "torch": "2.16.0+cpu"
+    },
+    "2B": {
+      "type": "load",
+      "seconds": 8.834040101000028,
+      "threads": 8,
+      "parameters": 2147146103,
+      "dtype": "torch.bfloat16",
+      "torch": "2.16.0+cpu"
+    }
+  },
+  "Nano_revision": "d99838e261282b5198596c33d7a106ca66230ff0",
+  "Nano_weight_bytes": 912147414,
+  "Nano_sha256": "4b59b6cec716eb988ac7e2e519293d42c5ddd6c615f58914849508f6d2bedc14",
+  "2B_revision": "e7a14c47621a0b2f905fe22e42f601ac0e218201",
+  "2B_weight_bytes": 4294823566,
+  "2B_sha256": "fa297096a0ca09110b7d21c89a8987ed5e8bfbd377809221dd45f0da11319e30"
+}

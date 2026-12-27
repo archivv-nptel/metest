@@ -1,0 +1,455 @@
+{
+  "id": "Ekam/Libra-TTS",
+  "sha": "a29b9e64155bffd08966f180502ca412cb358c92",
+  "gated": false,
+  "items": [
+    {
+      "type": "directory",
+      "oid": "75f48c10704ddaa965b470b4d59395092e8b4f0e",
+      "size": 0,
+      "path": "assets",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "22b33c7f1a5cef4be1b8178a731f4bbe4791886f",
+      "size": 0,
+      "path": "frontend",
+      "lastCommit": {
+        "id": "a29b9e64155bffd08966f180502ca412cb358c92",
+        "title": "Libra TTS 0.1.1: better acronym pronunciation",
+        "date": "2026-11-28T07:04:36.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "e1b35a98bc2cd1c33d485ba1f9956eca8569cd2c",
+      "size": 0,
+      "path": "onnx",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "5e852d2673a36e605add04ae6c3c303811e0b875",
+      "size": 0,
+      "path": "samples",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "8e2b379a4553d114296ac482d312a5d9291c1d9f",
+      "size": 2130,
+      "path": ".gitattributes",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "size": 11357,
+      "path": "LICENSE",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "e64e41276254c83e8248892cc5c6e95a2780a094",
+      "size": 10807,
+      "path": "README.md",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "c82965c6c6608d2d33283f6245c2d5fad1521cd0",
+      "size": 437572,
+      "lfs": {
+        "oid": "90e12f6086dc82c879d6dc394e8f722f707499a21c06bcdd6e97a2af612f7f3d",
+        "size": 437572,
+        "pointerSize": 131
+      },
+      "xetHash": "4b9abaa82e6459ca42efe7b52ae8207c31bfa7fc684f82ac3114d56a03f22c49",
+      "path": "assets/banner-dark.png",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "a7d56499a52951c65651dc3f76014dcccb92aaf6",
+      "size": 395284,
+      "lfs": {
+        "oid": "302ac0975d93db94535b874c75bf7fff421e811504e12b35ba165f8fa533a8c9",
+        "size": 395284,
+        "pointerSize": 131
+      },
+      "xetHash": "624f745dc3472ebbb00cceaaea96139b6382bc26f469af0587b194e8cf23d102",
+      "path": "assets/banner.png",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "79f203c55805ba296d67b00f0c50bbde1aa7435c",
+      "size": 373485748,
+      "lfs": {
+        "oid": "6e943a7e31d72f3d51e012562756af941a7a01b60eb42c9a32f4fc166d62c00c",
+        "size": 373485748,
+        "pointerSize": 134
+      },
+      "xetHash": "af7d72568bcf0bf1c50ed7c1b30e8a4d191368b18ce6a63b92696e480f294353",
+      "path": "codec.safetensors",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "5a9e973199e40e693f58337242efbd01966cf971",
+      "size": 5117,
+      "path": "config.json",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "7f44f0691f200ef2a745f3e0bf3327cb7f6378b8",
+      "size": 1999,
+      "path": "frontend/en_acronyms.txt",
+      "lastCommit": {
+        "id": "a29b9e64155bffd08966f180502ca412cb358c92",
+        "title": "Libra TTS 0.1.1: better acronym pronunciation",
+        "date": "2026-11-28T07:04:36.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "67fddf59896e7c9c69768e4cd64de17dbcaf0dbc",
+      "size": 10847,
+      "path": "frontend/en_lexicon.tsv",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "3edc19a5f41899813df7b7ac622c2a95f78c821d",
+      "size": 118848,
+      "path": "frontend/zh_rare_tokens.json",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "81bc01c93d8fd054bb786d3359ae27a389c88cd4",
+      "size": 614335540,
+      "lfs": {
+        "oid": "f57fbe7cf62a429e470a7b90b4ad5ca4405ae909d17db6f641c5b9cec1ed9ec2",
+        "size": 614335540,
+        "pointerSize": 134
+      },
+      "xetHash": "1ae6eec8289af9a550a9684d4e24c9f169c6763620ff2ac3d90a7dcfaced1e84",
+      "path": "model.safetensors",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "c2ee210618192d0e168ba289bac38d054c69be57",
+      "size": 456334536,
+      "lfs": {
+        "oid": "84dc39a3a7366002b721cc635d0f266dfde9846196f8f95796827b3ca604903e",
+        "size": 456334536,
+        "pointerSize": 134
+      },
+      "xetHash": "253b444a463f050913bc560ad9ec14f99d559b84c60a9961c6f0c606d0ac70e2",
+      "path": "onnx/decoder.onnx",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "4fcb6cf9d8baca3d7542f71a1f3e6d7d9d3389ef",
+      "size": 175268473,
+      "lfs": {
+        "oid": "a4eecb0ec7842075f8d91e2ae32e62b399f220c334a8e3c63491e2d1a3792fc2",
+        "size": 175268473,
+        "pointerSize": 134
+      },
+      "xetHash": "e90ea264198b88122388e3a9b7d7fca852d9b453e91391080061428300c3218a",
+      "path": "onnx/predictor.onnx",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "f1a5086aa1392db3343fbba95bceac159bd0c505",
+      "size": 1110407765,
+      "lfs": {
+        "oid": "5cf29ea9c9ba21937e01f56be683bb6f6cc0e91cb309dd77b44f3925b9ab5eba",
+        "size": 1110407765,
+        "pointerSize": 135
+      },
+      "xetHash": "b97553bee5c15b93ed9896e336e8cb20eab63842948375d1320bf173c03dc9cb",
+      "path": "onnx/talker.onnx",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "839494358e8d6c39d6b7e760dbe8724fee6a12b8",
+      "size": 76844,
+      "path": "samples/ar_aliya.mp3",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "b68f4965dc1b43a36fe1868fa336376e092ec9fa",
+      "size": 69164,
+      "path": "samples/de_omar.mp3",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "f6454a4cdf9bad1e701b0d22ce84d875bf3e3d73",
+      "size": 149804,
+      "lfs": {
+        "oid": "3b8a1fe230549f86adb30d86c0cee4ceb13ea598317694e9ddfd57071311d3aa",
+        "size": 149804,
+        "pointerSize": 131
+      },
+      "xetHash": "e56f6b3e4be37aafe35dc09d7bfeb48d28b2b8ee951771570ad995adae715df3",
+      "path": "samples/en_bob.mp3",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "a5a8be85e51bea38c14288b01925c49aaaab1e6b",
+      "size": 188204,
+      "lfs": {
+        "oid": "1c0e2a9187e590247c11c56dc1d4e58c908b1710f2010d6daec14e6477f827d0",
+        "size": 188204,
+        "pointerSize": 131
+      },
+      "xetHash": "2c18549b2aa648d1ec2d8811e9e9878dbff611f2f83005e7d5e78d067afdf54f",
+      "path": "samples/en_nina.mp3",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "86cd5789bbc568c2f477a63f2ba62404ca9696f7",
+      "size": 150956,
+      "lfs": {
+        "oid": "4801dee4d228f0f462669fac5f1e9caa421253f4f7e632cbbe311b36d4160382",
+        "size": 150956,
+        "pointerSize": 131
+      },
+      "xetHash": "4d6a4a7f7e8a48fa2737fe5e758a4ed98196306ea383413ebe388273880e8f4b",
+      "path": "samples/en_sofia.mp3",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "5ec744aead0027dd4e0ce2a0a5154e1103b76331",
+      "size": 107564,
+      "lfs": {
+        "oid": "fe66db5fc37c1f5fd89fa1e27cc0916c11516e639a90638e8fc4852ec7cdeca5",
+        "size": 107564,
+        "pointerSize": 131
+      },
+      "xetHash": "3218f3a15f9b65b29d86af35c6a1d3bceb6a31863053b34618eb0268a33aaae8",
+      "path": "samples/es_jon.mp3",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "c1dadc1d17e8d5d75e8c07caebcde56e5ec5d16f",
+      "size": 83372,
+      "path": "samples/fr_nina.mp3",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "57e3b4db8b913d453fe84687dc1557d8c7f2622a",
+      "size": 103724,
+      "lfs": {
+        "oid": "15ff99157bb422718f68918ee0414ecfcf3d6b2f293efd7c50407587c8e46fb4",
+        "size": 103724,
+        "pointerSize": 131
+      },
+      "xetHash": "560b4e0e37a9d0dbad94b3ec6924c7c19bb17d3bf5fb61e9052dca0904cf8e43",
+      "path": "samples/hi_omar.mp3",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "aeb30ac5a14e44a5e3e3a2305233801f468f9d3a",
+      "size": 110252,
+      "lfs": {
+        "oid": "bcb2bbdbc2433bf454041712141e9acc5ec5aa4a756f1a57cb1f7892c2e01a22",
+        "size": 110252,
+        "pointerSize": 131
+      },
+      "xetHash": "dcd5cf616ac7fe41929d04bd33ecfb0d2fa2036d8246f0ff45f4f2560b909552",
+      "path": "samples/ja_maya.mp3",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "83cbb4ee97e7502525e108cfd296a69b306c54aa",
+      "size": 84524,
+      "path": "samples/ko_sam.mp3",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "afb242a7cfd83735086bcf2e1d1502d4a153aa9d",
+      "size": 101036,
+      "lfs": {
+        "oid": "0b4b9dca2fdf8a2dc8c304320ff1ab524605b95eb807ea0ca6d79e7ab5e50563",
+        "size": 101036,
+        "pointerSize": 131
+      },
+      "xetHash": "f15a59d18102aed703b672f3d4df3e24237441792f4f69b56beb7a0c05e6534e",
+      "path": "samples/pa_bob.mp3",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "9f56629271947c87d447b016e96094b4ea6d3c0a",
+      "size": 97196,
+      "path": "samples/pt_sofia.mp3",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "18c8877d0d4d7e66f78a6d4a8b7a859dfb14487a",
+      "size": 112556,
+      "lfs": {
+        "oid": "64dff637da360848035ca8a67537626994d55f06ee80e88486145bfd89d311e0",
+        "size": 112556,
+        "pointerSize": 131
+      },
+      "xetHash": "89f715b2d8195e62a28914ae77bbc575b5ce76fee16d3dd2c4116fb93f7812f2",
+      "path": "samples/zh_aliya.mp3",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "45f03e69bce2fbc8e1224baf7225c73ee29a9fee",
+      "size": 11424108,
+      "lfs": {
+        "oid": "21cbba93fc2b3723c68db44ba5a8ff1a22a3f7bed34a5adbd5a165e17fff551c",
+        "size": 11424108,
+        "pointerSize": 133
+      },
+      "xetHash": "04222c1b399a471af97b23d8a520d19dcfefec83eb93aa41d684e9bace285732",
+      "path": "tokenizer.json",
+      "lastCommit": {
+        "id": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+        "title": "Libra TTS 0.1.0",
+        "date": "2026-11-24T05:00:02.000Z"
+      }
+    }
+  ]
+}

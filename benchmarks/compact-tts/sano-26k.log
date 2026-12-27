@@ -1,0 +1,7 @@
+{"model": "sano-26k", "stage": "voice-load", "voice": "en-hfc-26k", "seconds": 0.05700687700004892}
+{"model": "sano-26k", "stage": "tts", "status": "ok", "lang": "en", "id": "01-horror-story", "duration": 43.294666666666664, "elapsed": 0.3032099829999879, "file": "sano-26k-01-horror-story.wav", "sha256": "854848db3e60ded0db293f1f8cd24c6a6d3f19d662441df3b9df833c7a051e16", "peak_rss_mib": 132.734375, "peak": 0.25738105177879333}
+{"model": "sano-26k", "stage": "tts", "status": "ok", "lang": "en", "id": "05-numbers-structured", "duration": 40.60666666666667, "elapsed": 0.2091939449999245, "file": "sano-26k-05-numbers-structured.wav", "sha256": "a82d4294488193da2ac5382ed50b84640374aa340eae6ef755d6123a9a9d62ea", "peak_rss_mib": 132.734375, "peak": 0.24409714341163635}
+{"model": "sano-26k", "stage": "tts", "status": "ok", "lang": "en", "id": "07-dialogue", "duration": 37.176, "elapsed": 0.17389670000011392, "file": "sano-26k-07-dialogue.wav", "sha256": "509d264ceddc8148d24717a023accee981b698f3cc680a72a163e3c10db9b323", "peak_rss_mib": 132.734375, "peak": 0.24249383807182312}
+{"model": "sano-26k", "stage": "voice-load", "voice": "en-hfc-26k", "seconds": 0.030930613999998968}
+START sano-26k quick-en
+{"model": "sano-26k", "stage": "tts", "status": "ok", "lang": "en", "id": "quick-en", "duration": 3.488, "elapsed": 0.16967529099997591, "file": "sano-26k-quick-en.wav", "sha256": "246e2fa2fe48dd2ab47a948121180aad03cbbfb3fd49cd954e7caffc2b2a7b59", "peak_rss_mib": 132.2421875, "peak": 0.23744383454322815}

@@ -1,0 +1,58 @@
+[
+  {
+    "model": "base-bf16",
+    "mode": "nonthinking",
+    "attempted": 1,
+    "valid": 1,
+    "correct": 0,
+    "accuracy": 0.0,
+    "wilson_95_low": 0,
+    "wilson_95_high": 79.34506882081973,
+    "truncated": 0,
+    "mean_tokens": 1043,
+    "mean_wall_seconds": 29.721738962000018,
+    "total_seconds": 29.721738962000018
+  },
+  {
+    "model": "base-bf16",
+    "mode": "thinking",
+    "attempted": 7,
+    "valid": 7,
+    "correct": 0,
+    "accuracy": 0.0,
+    "wilson_95_low": 0,
+    "wilson_95_high": 35.433043867586825,
+    "truncated": 7,
+    "mean_tokens": 32768,
+    "mean_wall_seconds": 2078.3372269257143,
+    "total_seconds": 14548.36058848
+  },
+  {
+    "model": "mythos-bf16",
+    "mode": "nonthinking",
+    "attempted": 1,
+    "valid": 1,
+    "correct": 1,
+    "accuracy": 100.0,
+    "wilson_95_low": 20.65493117918027,
+    "wilson_95_high": 100,
+    "truncated": 0,
+    "mean_tokens": 5454,
+    "mean_wall_seconds": 179.45584991899887,
+    "total_seconds": 179.45584991899887
+  },
+  {
+    "model": "mythos-bf16",
+    "mode": "thinking",
+    "attempted": 7,
+    "valid": 7,
+    "correct": 3,
+    "accuracy": 42.857142857142854,
+    "wilson_95_low": 15.821985399244538,
+    "wilson_95_high": 74.95416372469643,
+    "truncated": 2,
+    "mean_tokens": 15967.142857142857,
+    "mean_wall_seconds": 900.4688868902858,
+    "total_seconds": 6303.282208232001
+  }
+]

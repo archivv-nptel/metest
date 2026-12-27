@@ -1,0 +1,11 @@
+['bn-google-nano', 'zh-xiaoya-1p55m', 'zh-xiaoya-nano']
+verified ampixa/sanoTTS bn-google-nano/dsp_decoder.npz 104164 8d378eb2a7fb270d8fba997f393ce5001bbd2852ca33fefdc365a04464c22c2f 4.28
+verified ampixa/sanoTTS bn-google-nano/front_q8.bin 99216 47ac1d822c6765b9bb8c2eeca247835045c9bea2bc790f7f180fc7bab6b93247 9.93
+verified ampixa/sanoTTS bn-google-nano/meta.json 1008 2b8403dbc8d73b0b3130eed286cfb5262c8183fe0439c1fd23b30625aac43afc 5.81
+verified ampixa/sanoTTS bn-google-nano/nano_q8_meta.h 6374 e83d5d1fa093ba5807a73000e30e113bb34dc4d68ab625fdb24a31eb5574c261 7.07
+verified ampixa/sanoTTS bn-google-nano/piper-phoneme-config.json 6556 d33f871f293f8351498884ee61b23eba39daf92e760e997d7532d819258788fb 6.78
+verified ampixa/sanoTTS zh-xiaoya-nano/dsp_decoder.npz 104164 94fb974b4fa8881603b70a0c870cdb7f49ac14c57a60845afc5e2bdec146326e 6.29
+verified ampixa/sanoTTS zh-xiaoya-nano/front_q8.bin 78016 12aaf2d2ae4dafd7e88e3fd51e00334e86cdf92627d7e323c7dfbdd9b0a3d1f8 4.95
+verified ampixa/sanoTTS zh-xiaoya-nano/meta.json 1066 50c0c3ebce05b49e03df569730b0a7be1a427b4160ae819e483f8965b2eb744f 4.11
+verified ampixa/sanoTTS zh-xiaoya-nano/nano_q8_meta.h 6369 17ccd8ff3f10a06c4175664c0f8732ad4c8cb584546a2e12f0a18af398043654 6.07
+verified ampixa/sanoTTS zh-xiaoya-nano/piper-phoneme-config.json 2927 e1ec027b7065959643c1463705398d413ed4fdaa626d7d8ef1d12ab87e9a0320 4.89

@@ -1,0 +1,29 @@
+{
+ "key": "heart-nano",
+ "runtime": "snt_nano",
+ "lineage": "heart-nano (sanotts 0.5.8): 56,981-param int8 local-feature front end distilled from Kokoro-82M af_heart + 47,234-param harmonic-plus-noise decoder, float16 decoder weights",
+ "weights": "int8 front end, float16 decoder",
+ "front": "front_q8.bin",
+ "front_bytes": 75504,
+ "front_sha256": "a8681189df2e8299800c56179b66d8c274cc6756cee2114492ef9b6898354acb",
+ "sample_rate": 24000,
+ "hop": 256,
+ "n_fft": 1024,
+ "mel_channels": 100,
+ "vocab_size": 62,
+ "frontend": "misaki-normalized espeak-ng IPA, character-level 62-symbol vocabulary (web/trellis_frontend.js)",
+ "params": 104215,
+ "param_breakdown": {
+  "duration": 14746,
+  "acoustic": 42235,
+  "dsp_decoder": 47234
+ },
+ "offsets_header": "nano_q8_meta.h",
+ "offsets_header_sha256": "fb6298b5d2cb595139151796374e32d87532f05f6b7340d942f2d963e68d5692",
+ "local_features": true,
+ "teacher": "Kokoro-82M af_heart (Apache-2.0)",
+ "selection": "checkpoints chosen on held-out Wikipedia sentences, never on CV3-Eval",
+ "dsp_decoder": "dsp_decoder.npz",
+ "dsp_decoder_bytes": 104164,
+ "dsp_decoder_sha256": "2e760754ccbef54bd768aa38ec3ee5afe8175d86d234a8def58e9c71623e8459"
+}

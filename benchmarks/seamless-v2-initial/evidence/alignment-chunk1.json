@@ -1,0 +1,293 @@
+[
+  {
+    "chunk": 1,
+    "reference": "At twenty minutes past midnight, the research station received a signal that was not supposed to exist. The observatory had been abandoned for nearly forty years. The receiver was disconnected, and the nearest road had collapsed in the winter flood.",
+    "alignment": {
+      "text": "At twenty minutes past midnight, the research station received a signal that was not supposed to exist. The observatory had been abandoned for nearly forty years. The receiver was disconnected, and the nearest road had collapsed in the winter flood.",
+      "chunks": [
+        {
+          "text": "At",
+          "timestamp": [
+            0.1,
+            0.26
+          ]
+        },
+        {
+          "text": "twenty",
+          "timestamp": [
+            0.26,
+            0.56
+          ]
+        },
+        {
+          "text": "minutes",
+          "timestamp": [
+            0.56,
+            0.82
+          ]
+        },
+        {
+          "text": "past",
+          "timestamp": [
+            0.82,
+            1.12
+          ]
+        },
+        {
+          "text": "midnight,",
+          "timestamp": [
+            1.12,
+            1.53
+          ]
+        },
+        {
+          "text": "the",
+          "timestamp": [
+            1.87,
+            1.96
+          ]
+        },
+        {
+          "text": "research",
+          "timestamp": [
+            1.96,
+            2.32
+          ]
+        },
+        {
+          "text": "station",
+          "timestamp": [
+            2.32,
+            2.72
+          ]
+        },
+        {
+          "text": "received",
+          "timestamp": [
+            2.72,
+            3.04
+          ]
+        },
+        {
+          "text": "a",
+          "timestamp": [
+            3.04,
+            3.11
+          ]
+        },
+        {
+          "text": "signal",
+          "timestamp": [
+            3.11,
+            3.52
+          ]
+        },
+        {
+          "text": "that",
+          "timestamp": [
+            3.52,
+            3.65
+          ]
+        },
+        {
+          "text": "was",
+          "timestamp": [
+            3.65,
+            3.78
+          ]
+        },
+        {
+          "text": "not",
+          "timestamp": [
+            3.78,
+            3.98
+          ]
+        },
+        {
+          "text": "supposed",
+          "timestamp": [
+            3.98,
+            4.31
+          ]
+        },
+        {
+          "text": "to",
+          "timestamp": [
+            4.31,
+            4.4
+          ]
+        },
+        {
+          "text": "exist.",
+          "timestamp": [
+            4.4,
+            4.86
+          ]
+        },
+        {
+          "text": "The",
+          "timestamp": [
+            5.32,
+            5.4
+          ]
+        },
+        {
+          "text": "observatory",
+          "timestamp": [
+            5.41,
+            6.03
+          ]
+        },
+        {
+          "text": "had",
+          "timestamp": [
+            6.03,
+            6.2
+          ]
+        },
+        {
+          "text": "been",
+          "timestamp": [
+            6.2,
+            6.34
+          ]
+        },
+        {
+          "text": "abandoned",
+          "timestamp": [
+            6.34,
+            6.8
+          ]
+        },
+        {
+          "text": "for",
+          "timestamp": [
+            6.8,
+            6.93
+          ]
+        },
+        {
+          "text": "nearly",
+          "timestamp": [
+            6.93,
+            7.23
+          ]
+        },
+        {
+          "text": "forty",
+          "timestamp": [
+            7.23,
+            7.56
+          ]
+        },
+        {
+          "text": "years.",
+          "timestamp": [
+            7.56,
+            8.0
+          ]
+        },
+        {
+          "text": "The",
+          "timestamp": [
+            8.69,
+            8.79
+          ]
+        },
+        {
+          "text": "receiver",
+          "timestamp": [
+            8.79,
+            9.22
+          ]
+        },
+        {
+          "text": "was",
+          "timestamp": [
+            9.22,
+            9.39
+          ]
+        },
+        {
+          "text": "disconnected,",
+          "timestamp": [
+            9.39,
+            10.1
+          ]
+        },
+        {
+          "text": "and",
+          "timestamp": [
+            10.37,
+            10.47
+          ]
+        },
+        {
+          "text": "the",
+          "timestamp": [
+            10.47,
+            10.54
+          ]
+        },
+        {
+          "text": "nearest",
+          "timestamp": [
+            10.54,
+            10.89
+          ]
+        },
+        {
+          "text": "road",
+          "timestamp": [
+            10.89,
+            11.12
+          ]
+        },
+        {
+          "text": "had",
+          "timestamp": [
+            11.12,
+            11.27
+          ]
+        },
+        {
+          "text": "collapsed",
+          "timestamp": [
+            11.27,
+            11.72
+          ]
+        },
+        {
+          "text": "in",
+          "timestamp": [
+            11.72,
+            11.79
+          ]
+        },
+        {
+          "text": "the",
+          "timestamp": [
+            11.79,
+            11.86
+          ]
+        },
+        {
+          "text": "winter",
+          "timestamp": [
+            11.86,
+            12.12
+          ]
+        },
+        {
+          "text": "flood.",
+          "timestamp": [
+            12.12,
+            12.49
+          ]
+        }
+      ],
+      "unaligned_words": [],
+      "alignment_error": null
+    }
+  }
+]

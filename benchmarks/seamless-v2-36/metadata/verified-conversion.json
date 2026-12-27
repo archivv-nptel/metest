@@ -1,0 +1,22 @@
+[
+  {
+    "name": "model-00001-of-00002.safetensors",
+    "source_bytes": 4999163080,
+    "source_sha256": "85cab984fbc111f8713827c440499453b9e66f262862866eeed8725c302ba2ac",
+    "converted_bytes": 2499647968,
+    "converted_sha256": "00fd152ae3b271135c41ffaaabe6f07c587ad484ed53b64ec2149d5af43f62d2",
+    "tensor_count": 1033,
+    "seconds": 785.1374092259999,
+    "conversion": "F32 -> BF16 round-to-nearest-even"
+  },
+  {
+    "name": "model-00002-of-00002.safetensors",
+    "source_bytes": 4238114628,
+    "source_sha256": "9536dc05892a6ca8410bcfea763dde422e2430c3cc1f3acd26c55182c8989017",
+    "converted_bytes": 2119131506,
+    "converted_sha256": "9c93f7d9c0dc4b74dc035a1b13d2ae2369919e939ae9f21f4a6bcf4bc3aea0a3",
+    "tensor_count": 1199,
+    "seconds": 600.536671537,
+    "conversion": "F32 -> BF16 round-to-nearest-even"
+  }
+]

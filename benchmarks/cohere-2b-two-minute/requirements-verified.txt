@@ -1,0 +1,11 @@
+torch==2.16.0+cpu
+torchaudio==2.11.1+cpu
+transformers==5.27.1
+accelerate==1.16.0
+soundfile==0.14.0
+librosa==1.0.1
+numpy==2.5.5
+scipy==1.18.1
+safetensors==0.8.0
+tokenizers==0.23.3
+huggingface_hub==2.8.0

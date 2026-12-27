@@ -1,0 +1,1 @@
+{"llm": "LFM3-1.7B-Q4_K_M", "threads": 4, "history_turns": 4, "TTFT_ms": 4775.867588999972, "generated_tokens": 23, "tokens_s_after_first": 3.7248247095669273, "total_ms": 10682.18579600034, "reply": "You asked me to remember 0.003 mm.</think>You asked me to remember 0.003 mm.", "peak_RSS_GiB": 1.9078559875488281}

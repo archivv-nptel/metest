@@ -1,0 +1,557 @@
+{
+  "id": "ampixa/sanoTTS",
+  "sha": "1b18567c3c86869bf3ce0eccb7db51bc18d06d35",
+  "gated": false,
+  "items": [
+    {
+      "type": "directory",
+      "oid": "5b899272a57a03ddc7cf410d5380e794a030da99",
+      "size": 0,
+      "path": "af-google-nano",
+      "lastCommit": {
+        "id": "3274009548e752ff4948a7f19054abb9f489ee61",
+        "title": "sanotts 0.10.0 / sanotts-web 0.7.0 / voices-v6: 20 new clean studio ~110k nano voices (50 languages total)",
+        "date": "2026-12-25T22:48:10.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "69243f25e170b2d338a078288d99310db718c241",
+      "size": 0,
+      "path": "amy-en-1p1m",
+      "lastCommit": {
+        "id": "c79c043401cbe79c8ab4d38d736322f4de6e4408",
+        "title": "sanoTTS voice packages: 7 voices, 6 languages, 1.08M-1.84M params",
+        "date": "2026-07-13T16:15:17.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "a4a82aff030aa15ae654d15b8faa33b446229b28",
+      "size": 0,
+      "path": "amy-en-1p46m",
+      "lastCommit": {
+        "id": "c79c043401cbe79c8ab4d38d736322f4de6e4408",
+        "title": "sanoTTS voice packages: 7 voices, 6 languages, 1.08M-1.84M params",
+        "date": "2026-07-13T16:15:17.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "84fbed54fe134e2b73a18481334c97cd732399a0",
+      "size": 0,
+      "path": "amy-en-1p46m/sibilant-injection",
+      "lastCommit": {
+        "id": "c79c043401cbe79c8ab4d38d736322f4de6e4408",
+        "title": "sanoTTS voice packages: 7 voices, 6 languages, 1.08M-1.84M params",
+        "date": "2026-07-13T16:15:17.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "b0eaedadcde961e3af5d84f88682b0e46b71bb21",
+      "size": 0,
+      "path": "amy-en-1p8m",
+      "lastCommit": {
+        "id": "c79c043401cbe79c8ab4d38d736322f4de6e4408",
+        "title": "sanoTTS voice packages: 7 voices, 6 languages, 1.08M-1.84M params",
+        "date": "2026-07-13T16:15:17.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "84fbed54fe134e2b73a18481334c97cd732399a0",
+      "size": 0,
+      "path": "amy-en-1p8m/sibilant-injection",
+      "lastCommit": {
+        "id": "c79c043401cbe79c8ab4d38d736322f4de6e4408",
+        "title": "sanoTTS voice packages: 7 voices, 6 languages, 1.08M-1.84M params",
+        "date": "2026-07-13T16:15:17.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "b635b6157b2cb5aac9bc296dc6711972802c4832",
+      "size": 0,
+      "path": "ar-kareem-1p57m",
+      "lastCommit": {
+        "id": "7015450c9f73fba16c8926d1908d93c5a388fe2e",
+        "title": "Add 18 voices in 10 new languages (de, tr, ru, fr, es, it, pt, ro, cs, ar)",
+        "date": "2026-09-08T14:13:16.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "b59fab9ac6cf4bbf65543529fffd30ab8ee5eecd",
+      "size": 0,
+      "path": "ar-kareem-nano",
+      "lastCommit": {
+        "id": "49c76c581dd9a41693a9d998624a4b95e7d57317",
+        "title": "Add 7 flagship ~110k nano voices (voices-v4): pt, cs, ro, tr, pl, ar, zh + web/voices bundles",
+        "date": "2026-12-23T10:19:45.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "f617965459cf9982d97122035dff2d71d4745027",
+      "size": 0,
+      "path": "bg-dimitar-nano",
+      "lastCommit": {
+        "id": "3274009548e752ff4948a7f19054abb9f489ee61",
+        "title": "sanotts 0.10.0 / sanotts-web 0.7.0 / voices-v6: 20 new clean studio ~110k nano voices (50 languages total)",
+        "date": "2026-12-25T22:48:10.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "75ac98a08dabaa005819173017e50b99ee259d5a",
+      "size": 0,
+      "path": "bn-google-nano",
+      "lastCommit": {
+        "id": "b23f3f499920d4474f3e30de3f7c93394b91c159",
+        "title": "sanotts 0.9.0 / voices-v5: add 13 clean studio ~110k nano voices (30 languages total) + lazy browser espeak dicts",
+        "date": "2026-12-24T18:39:07.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "e08211b88ab59296c013881ff734de449da3066c",
+      "size": 0,
+      "path": "ca-ona-nano",
+      "lastCommit": {
+        "id": "3274009548e752ff4948a7f19054abb9f489ee61",
+        "title": "sanotts 0.10.0 / sanotts-web 0.7.0 / voices-v6: 20 new clean studio ~110k nano voices (50 languages total)",
+        "date": "2026-12-25T22:48:10.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "3598a2614eedd9f77cbe0a2b32e99590c58fc9e0",
+      "size": 0,
+      "path": "cs-jirka-0p51m",
+      "lastCommit": {
+        "id": "7015450c9f73fba16c8926d1908d93c5a388fe2e",
+        "title": "Add 18 voices in 10 new languages (de, tr, ru, fr, es, it, pt, ro, cs, ar)",
+        "date": "2026-09-08T14:13:16.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "bdaa29152f9ccf7f0a85980b6599733c1ea8104e",
+      "size": 0,
+      "path": "cs-jirka-1p57m",
+      "lastCommit": {
+        "id": "7015450c9f73fba16c8926d1908d93c5a388fe2e",
+        "title": "Add 18 voices in 10 new languages (de, tr, ru, fr, es, it, pt, ro, cs, ar)",
+        "date": "2026-09-08T14:13:16.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "dc7c9d3e558188829962e4496830043f96543a1f",
+      "size": 0,
+      "path": "cs-jirka-nano",
+      "lastCommit": {
+        "id": "49c76c581dd9a41693a9d998624a4b95e7d57317",
+        "title": "Add 7 flagship ~110k nano voices (voices-v4): pt, cs, ro, tr, pl, ar, zh + web/voices bundles",
+        "date": "2026-12-23T10:19:45.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "8018ced93e6b18cc5abf32ce9aad948515a258ae",
+      "size": 0,
+      "path": "da-talesyntese-nano",
+      "lastCommit": {
+        "id": "3274009548e752ff4948a7f19054abb9f489ee61",
+        "title": "sanotts 0.10.0 / sanotts-web 0.7.0 / voices-v6: 20 new clean studio ~110k nano voices (50 languages total)",
+        "date": "2026-12-25T22:48:10.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "4fc377bb81311d2371d2a4f2955aba78263cf58f",
+      "size": 0,
+      "path": "de-thorsten-0p51m",
+      "lastCommit": {
+        "id": "7015450c9f73fba16c8926d1908d93c5a388fe2e",
+        "title": "Add 18 voices in 10 new languages (de, tr, ru, fr, es, it, pt, ro, cs, ar)",
+        "date": "2026-09-08T14:13:16.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "0565d75caed57951bcad723d53311064117eec8a",
+      "size": 0,
+      "path": "de-thorsten-1p57m",
+      "lastCommit": {
+        "id": "7015450c9f73fba16c8926d1908d93c5a388fe2e",
+        "title": "Add 18 voices in 10 new languages (de, tr, ru, fr, es, it, pt, ro, cs, ar)",
+        "date": "2026-09-08T14:13:16.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "3242b1cfe44874ff019e2b0b182843ae03141f13",
+      "size": 0,
+      "path": "de-thorsten-nano",
+      "lastCommit": {
+        "id": "7c78916f93f05b7c2252dd540a5354d0d96fcfa5",
+        "title": "Contact: ashish@ampixa.com",
+        "date": "2026-12-19T21:04:10.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "7c5931d4fcf7837063b8a843f0bb0f3b884b33b8",
+      "size": 0,
+      "path": "el-rapunzelina-nano",
+      "lastCommit": {
+        "id": "b23f3f499920d4474f3e30de3f7c93394b91c159",
+        "title": "sanotts 0.9.0 / voices-v5: add 13 clean studio ~110k nano voices (30 languages total) + lazy browser espeak dicts",
+        "date": "2026-12-24T18:39:07.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "1ec95b19e6ecf85ca31215a546b322e981621db1",
+      "size": 0,
+      "path": "en-amy-nano",
+      "lastCommit": {
+        "id": "7c78916f93f05b7c2252dd540a5354d0d96fcfa5",
+        "title": "Contact: ashish@ampixa.com",
+        "date": "2026-12-19T21:04:10.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "641dbe1c106537eaba92a44a7e7411c703344f1c",
+      "size": 0,
+      "path": "en-hfc-26k",
+      "lastCommit": {
+        "id": "7c78916f93f05b7c2252dd540a5354d0d96fcfa5",
+        "title": "Contact: ashish@ampixa.com",
+        "date": "2026-12-19T21:04:10.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "c1367435302c5e215116177d1663faa22d11e807",
+      "size": 0,
+      "path": "en-hfc-nano",
+      "lastCommit": {
+        "id": "7c78916f93f05b7c2252dd540a5354d0d96fcfa5",
+        "title": "Contact: ashish@ampixa.com",
+        "date": "2026-12-19T21:04:10.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "9505a5ca67196f1cebf377dbd1c9a76be0adc180",
+      "size": 0,
+      "path": "en-kristin-nano",
+      "lastCommit": {
+        "id": "7c78916f93f05b7c2252dd540a5354d0d96fcfa5",
+        "title": "Contact: ashish@ampixa.com",
+        "date": "2026-12-19T21:04:10.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "556d575a6f60f1fb38bd3476301167218b9b26a7",
+      "size": 0,
+      "path": "es-davefx-0p51m",
+      "lastCommit": {
+        "id": "7015450c9f73fba16c8926d1908d93c5a388fe2e",
+        "title": "Add 18 voices in 10 new languages (de, tr, ru, fr, es, it, pt, ro, cs, ar)",
+        "date": "2026-09-08T14:13:16.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "214bed5deadb9e77b78c6fa6d4f68e8abda4acf0",
+      "size": 0,
+      "path": "es-davefx-1p56m",
+      "lastCommit": {
+        "id": "7015450c9f73fba16c8926d1908d93c5a388fe2e",
+        "title": "Add 18 voices in 10 new languages (de, tr, ru, fr, es, it, pt, ro, cs, ar)",
+        "date": "2026-09-08T14:13:16.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "28f25079c251f99fd360fbc611cfad52219c8bfb",
+      "size": 0,
+      "path": "es-davefx-nano",
+      "lastCommit": {
+        "id": "7c78916f93f05b7c2252dd540a5354d0d96fcfa5",
+        "title": "Contact: ashish@ampixa.com",
+        "date": "2026-12-19T21:04:10.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "2c974be1c541bca6c21293d0f1de0f2e87ecfc7f",
+      "size": 0,
+      "path": "et-news-nano",
+      "lastCommit": {
+        "id": "3274009548e752ff4948a7f19054abb9f489ee61",
+        "title": "sanotts 0.10.0 / sanotts-web 0.7.0 / voices-v6: 20 new clean studio ~110k nano voices (50 languages total)",
+        "date": "2026-12-25T22:48:10.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "b8594bbf0577164ba3f2382592e0333ebee0e2e8",
+      "size": 0,
+      "path": "eu-antton-nano",
+      "lastCommit": {
+        "id": "3274009548e752ff4948a7f19054abb9f489ee61",
+        "title": "sanotts 0.10.0 / sanotts-web 0.7.0 / voices-v6: 20 new clean studio ~110k nano voices (50 languages total)",
+        "date": "2026-12-25T22:48:10.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "ca3d21cc76244bcf72b0c3497b96aec7cf9c16d1",
+      "size": 0,
+      "path": "evidence",
+      "lastCommit": {
+        "id": "ef1faacf728e1679bca33eef9ddd4a94d31c7b01",
+        "title": "heart-nano for sanotts 0.5.8: four samples of the 201k stack, card section and evidence",
+        "date": "2026-11-26T15:27:21.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "f960ae5f494f3b655b8557c2506d80ac80a09864",
+      "size": 0,
+      "path": "fa-amir-nano",
+      "lastCommit": {
+        "id": "b23f3f499920d4474f3e30de3f7c93394b91c159",
+        "title": "sanotts 0.9.0 / voices-v5: add 13 clean studio ~110k nano voices (30 languages total) + lazy browser espeak dicts",
+        "date": "2026-12-24T18:39:07.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "65cdd0a1ffe325594dd89eb3600529a5261fb18a",
+      "size": 0,
+      "path": "fi-harri-nano",
+      "lastCommit": {
+        "id": "3274009548e752ff4948a7f19054abb9f489ee61",
+        "title": "sanotts 0.10.0 / sanotts-web 0.7.0 / voices-v6: 20 new clean studio ~110k nano voices (50 languages total)",
+        "date": "2026-12-25T22:48:10.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "14884a49e11aeadcb710d0588ec6e2ba7f2da14e",
+      "size": 0,
+      "path": "fr-siwis-1p57m",
+      "lastCommit": {
+        "id": "7015450c9f73fba16c8926d1908d93c5a388fe2e",
+        "title": "Add 18 voices in 10 new languages (de, tr, ru, fr, es, it, pt, ro, cs, ar)",
+        "date": "2026-09-08T14:13:16.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "5087164b2214a2c8441234b067268d41d30db04d",
+      "size": 0,
+      "path": "fr-siwis-nano",
+      "lastCommit": {
+        "id": "7c78916f93f05b7c2252dd540a5354d0d96fcfa5",
+        "title": "Contact: ashish@ampixa.com",
+        "date": "2026-12-19T21:04:10.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "095ca783135dda12d7d9cd479d55c3313394ad6f",
+      "size": 0,
+      "path": "gguf",
+      "lastCommit": {
+        "id": "7e570599c4f6d3b87f6cf3ed1a757c4dc6d3631f",
+        "title": "gguf: add the hi piperlite voice for audio.cpp",
+        "date": "2026-09-09T13:46:55.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "4bab3524b097f23c21d344a0d393a60e1fdac551",
+      "size": 0,
+      "path": "gguf/amy",
+      "lastCommit": {
+        "id": "3e74916959bfcae906d1f44090ab185c1f10455d",
+        "title": "gguf: amy config",
+        "date": "2026-09-04T11:07:04.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "df558881555b0ffa8b6aeb68c097006c71d4255e",
+      "size": 0,
+      "path": "gguf/cs",
+      "lastCommit": {
+        "id": "6c187c02d95a11b1cd9f53ac4347e5347584e6cc",
+        "title": "gguf: nine piperlite language voices for audio.cpp (cs, de, es, fr, it, pt, ro, ru, tr)",
+        "date": "2026-09-09T12:36:23.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "48ba4a2fa0ba5de606c2e7f5ece3ae6a09bf56c5",
+      "size": 0,
+      "path": "gguf/de",
+      "lastCommit": {
+        "id": "6c187c02d95a11b1cd9f53ac4347e5347584e6cc",
+        "title": "gguf: nine piperlite language voices for audio.cpp (cs, de, es, fr, it, pt, ro, ru, tr)",
+        "date": "2026-09-09T12:36:23.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "85148b33207d48617618d9dcd692b6e83082afad",
+      "size": 0,
+      "path": "gguf/es",
+      "lastCommit": {
+        "id": "6c187c02d95a11b1cd9f53ac4347e5347584e6cc",
+        "title": "gguf: nine piperlite language voices for audio.cpp (cs, de, es, fr, it, pt, ro, ru, tr)",
+        "date": "2026-09-09T12:36:23.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "249c69dec5b4bdc3438e4f09a1a59c7123e68ab5",
+      "size": 0,
+      "path": "gguf/fr",
+      "lastCommit": {
+        "id": "6c187c02d95a11b1cd9f53ac4347e5347584e6cc",
+        "title": "gguf: nine piperlite language voices for audio.cpp (cs, de, es, fr, it, pt, ro, ru, tr)",
+        "date": "2026-09-09T12:36:23.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "358428d689753d455e5c4a922ee6c9470ede854a",
+      "size": 0,
+      "path": "gguf/heart",
+      "lastCommit": {
+        "id": "3fe79ead4abca3903a143b6693950a89d605aa72",
+        "title": "gguf: heart config",
+        "date": "2026-09-04T10:59:20.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "7ef133298279ecb1a89881f47d3fb7876efbbf93",
+      "size": 0,
+      "path": "gguf/hfc",
+      "lastCommit": {
+        "id": "2cbee3b716065edd778de56f63e264b6e3f591ef",
+        "title": "gguf: hfc config",
+        "date": "2026-09-04T11:07:14.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "7d3e1d07a8dbba3036ef18f2e2919780d85249e4",
+      "size": 0,
+      "path": "gguf/hi",
+      "lastCommit": {
+        "id": "7e570599c4f6d3b87f6cf3ed1a757c4dc6d3631f",
+        "title": "gguf: add the hi piperlite voice for audio.cpp",
+        "date": "2026-09-09T13:46:55.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "7b203673324e2684627ec209c75582f6265a5c1c",
+      "size": 0,
+      "path": "gguf/id",
+      "lastCommit": {
+        "id": "4c43b208a077051c954f64b439959e52a7a00f82",
+        "title": "gguf: id config",
+        "date": "2026-09-04T11:07:47.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "26442c921907340931c60f891db572759c6e35ae",
+      "size": 0,
+      "path": "gguf/it",
+      "lastCommit": {
+        "id": "6c187c02d95a11b1cd9f53ac4347e5347584e6cc",
+        "title": "gguf: nine piperlite language voices for audio.cpp (cs, de, es, fr, it, pt, ro, ru, tr)",
+        "date": "2026-09-09T12:36:23.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "9efc8b6c3c7176ad5b6e3ab5eea02372f887f71a",
+      "size": 0,
+      "path": "gguf/kristin",
+      "lastCommit": {
+        "id": "62a0d282dc6dea1e510415b30828444c150f91ed",
+        "title": "gguf: kristin config",
+        "date": "2026-09-04T11:07:24.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "148afa1627cd572577b2d59b36dd0c400fefc013",
+      "size": 0,
+      "path": "gguf/ne",
+      "lastCommit": {
+        "id": "21abfad64aa9dd02bf2fd68872bfa7e012619bfb",
+        "title": "gguf: add the ne piperlite voice for audio.cpp",
+        "date": "2026-09-09T13:46:51.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "b77f338cca1e7a213271ba4ff54e0d0682a8a62c",
+      "size": 0,
+      "path": "gguf/pt",
+      "lastCommit": {
+        "id": "6c187c02d95a11b1cd9f53ac4347e5347584e6cc",
+        "title": "gguf: nine piperlite language voices for audio.cpp (cs, de, es, fr, it, pt, ro, ru, tr)",
+        "date": "2026-09-09T12:36:23.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "240caa70ff48600650c1a2577b54394cffcae47b",
+      "size": 0,
+      "path": "gguf/ro",
+      "lastCommit": {
+        "id": "6c187c02d95a11b1cd9f53ac4347e5347584e6cc",
+        "title": "gguf: nine piperlite language voices for audio.cpp (cs, de, es, fr, it, pt, ro, ru, tr)",
+        "date": "2026-09-09T12:36:23.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "c2bd6c5e8bc8414f1b4804d3c66474f8e22d9fd1",
+      "size": 0,
+      "path": "gguf/ru",
+      "lastCommit": {
+        "id": "6c187c02d95a11b1cd9f53ac4347e5347584e6cc",
+        "title": "gguf: nine piperlite language voices for audio.cpp (cs, de, es, fr, it, pt, ro, ru, tr)",
+        "date": "2026-09-09T12:36:23.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "1f30dd68dc6b8f008bba2073d01a1df1b8080717",
+      "size": 0,
+      "path": "gguf/tr",
+      "lastCommit": {
+        "id": "6c187c02d95a11b1cd9f53ac4347e5347584e6cc",
+        "title": "gguf: nine piperlite language voices for audio.cpp (cs, de, es, fr, it, pt, ro, ru, tr)",
+        "date": "2026-09-09T12:36:23.000Z"
+      }
+    }
+  ]
+}

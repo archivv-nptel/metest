@@ -1,0 +1,123 @@
+[
+  {
+    "name": "clean",
+    "path": "samples/clean.wav",
+    "reference": "The quick brown fox jumps over the lazy dog. This is a speech recognition test.",
+    "voice": "slt"
+  },
+  {
+    "name": "male",
+    "path": "samples/male.wav",
+    "reference": "The quick brown fox jumps over the lazy dog. This is a speech recognition test.",
+    "voice": "kal"
+  },
+  {
+    "name": "numbers",
+    "path": "samples/numbers.wav",
+    "reference": "At nine thirty on Tuesday, Doctor Morgan ordered three hundred and forty two books for the library.",
+    "voice": "slt"
+  },
+  {
+    "name": "short",
+    "path": "samples/short.wav",
+    "reference": "Good morning.",
+    "voice": "slt"
+  },
+  {
+    "name": "disfluencies",
+    "path": "samples/disfluencies.wav",
+    "reference": "Uh, I, I think we should, um, start the meeting now.",
+    "voice": "slt"
+  },
+  {
+    "name": "technical",
+    "path": "samples/technical.wav",
+    "reference": "The Python function returns a JSON object. The server uses HTTPS and a PostgreSQL database.",
+    "voice": "slt"
+  },
+  {
+    "name": "long",
+    "path": "samples/long.wav",
+    "reference": "The morning was calm and the sky was blue. We walked to the library and read a book about science. Then we discussed our plans for next week. The morning was calm and the sky was blue. We walked to the library and read a book about science. Then we discussed our plans for next week. The morning was calm and the sky was blue. We walked to the library and read a book about science. Then we discussed our plans for next week. The morning was calm and the sky was blue. We walked to the library and read a book about science. Then we discussed our plans for next week. The morning was calm and the sky was blue. We walked to the library and read a book about science. Then we discussed our plans for next week.",
+    "voice": "slt"
+  },
+  {
+    "name": "fast",
+    "path": "samples/fast.wav",
+    "reference": "The quick brown fox jumps over the lazy dog. This is a speech recognition test."
+  },
+  {
+    "name": "slow",
+    "path": "samples/slow.wav",
+    "reference": "The quick brown fox jumps over the lazy dog. This is a speech recognition test."
+  },
+  {
+    "name": "quiet",
+    "path": "samples/quiet.wav",
+    "reference": "The quick brown fox jumps over the lazy dog. This is a speech recognition test."
+  },
+  {
+    "name": "telephone",
+    "path": "samples/telephone.wav",
+    "reference": "The quick brown fox jumps over the lazy dog. This is a speech recognition test."
+  },
+  {
+    "name": "stereo44100",
+    "path": "samples/stereo44100.wav",
+    "reference": "The quick brown fox jumps over the lazy dog. This is a speech recognition test."
+  },
+  {
+    "name": "clip",
+    "path": "samples/clip.wav",
+    "reference": "The quick brown fox jumps over the lazy dog. This is a speech recognition test."
+  },
+  {
+    "name": "padded",
+    "path": "samples/padded.wav",
+    "reference": "The quick brown fox jumps over the lazy dog. This is a speech recognition test."
+  },
+  {
+    "name": "noise_20db",
+    "path": "samples/noise_20db.wav",
+    "reference": "The quick brown fox jumps over the lazy dog. This is a speech recognition test.",
+    "nominal_snr_db": 20
+  },
+  {
+    "name": "noise_10db",
+    "path": "samples/noise_10db.wav",
+    "reference": "The quick brown fox jumps over the lazy dog. This is a speech recognition test.",
+    "nominal_snr_db": 10
+  },
+  {
+    "name": "noise_0db",
+    "path": "samples/noise_0db.wav",
+    "reference": "The quick brown fox jumps over the lazy dog. This is a speech recognition test.",
+    "nominal_snr_db": 0
+  },
+  {
+    "name": "noise_-5db",
+    "path": "samples/noise_-5db.wav",
+    "reference": "The quick brown fox jumps over the lazy dog. This is a speech recognition test.",
+    "nominal_snr_db": -5
+  },
+  {
+    "name": "silence",
+    "path": "samples/silence.wav",
+    "reference": ""
+  },
+  {
+    "name": "noise_only",
+    "path": "samples/noise_only.wav",
+    "reference": ""
+  },
+  {
+    "name": "mp3",
+    "path": "samples/clean.mp3",
+    "reference": "The quick brown fox jumps over the lazy dog. This is a speech recognition test."
+  },
+  {
+    "name": "flac",
+    "path": "samples/clean.flac",
+    "reference": "The quick brown fox jumps over the lazy dog. This is a speech recognition test."
+  }
+]

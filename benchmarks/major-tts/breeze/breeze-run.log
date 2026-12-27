@@ -1,0 +1,209 @@
+START quick-en 0 1
+{"id": "quick-en", "part": 0, "text": "The tolerance is 0.003 millimeters.", "tts_s": 13.584275154999887, "duration": 4.72, "first_audio_s": 0.8532064479995825, "possible_cap_reached": false}
+{"model": "breeze", "id": "quick-en", "tts_s": 13.584275154999887, "duration": 4.72, "file": "breeze/quick-en.wav", "sha256": "ee576533d7c9b678b43c445aae363f090cd47a9b187334c47e9aa1d6748af622", "parts": 1, "peak_rss_mb": 2779.03125}
+START zh-intro 0 1
+{"id": "zh-intro", "part": 0, "text": "你好，我叫小明。我喜欢学习科学。今天我们来讨论植物如何通过光合作用制造自己的食物。", "tts_s": 25.48356393600079, "duration": 8.88, "first_audio_s": 1.245438949000345, "possible_cap_reached": false}
+{"model": "breeze", "id": "zh-intro", "tts_s": 25.48356393600079, "duration": 8.88, "file": "breeze/zh-intro.wav", "sha256": "0c526defb6c9e3f8c89ce62352afbb5a66cfb8ef061a4584ebefdb25ceb32de9", "parts": 1, "peak_rss_mb": 2779.03125}
+START spelled-en 0 1
+{"id": "spelled-en", "part": 0, "text": "The tolerance is zero point zero zero three millimeters, not zero point zero three millimeters.", "tts_s": 16.878514391999488, "duration": 6.16, "first_audio_s": 1.0306357339995884, "possible_cap_reached": false}
+{"model": "breeze", "id": "spelled-en", "tts_s": 16.878514391999488, "duration": 6.16, "file": "breeze/spelled-en.wav", "sha256": "5ab9ee9bdbee89a6d9764043516dfcb791358b7f59e4fabe21a67da77a8e1b10", "parts": 1, "peak_rss_mb": 2779.03125}
+START 10-long-horror-explainer 0 34
+{"id": "10-long-horror-explainer", "part": 0, "text": "At twenty minutes past midnight, the research station received a signal that wasn't supposed to exist.", "tts_s": 17.020431826000276, "duration": 6.4, "first_audio_s": 0.9907089690004796, "possible_cap_reached": false}
+START 10-long-horror-explainer 1 34
+{"id": "10-long-horror-explainer", "part": 1, "text": "The observatory had been abandoned for nearly forty years.", "tts_s": 10.553663169000174, "duration": 3.76, "first_audio_s": 0.7607777989996976, "possible_cap_reached": false}
+START 10-long-horror-explainer 2 34
+{"id": "10-long-horror-explainer", "part": 2, "text": "Its receiver was disconnected, its generator was empty, and the nearest road had collapsed in the winter flood.", "tts_s": 17.589375027000642, "duration": 6.16, "first_audio_s": 1.016395325999838, "possible_cap_reached": false}
+START 10-long-horror-explainer 3 34
+{"id": "10-long-horror-explainer", "part": 3, "text": "Yet the signal returned every seventeen seconds, precisely on schedule.", "tts_s": 12.67466462900029, "duration": 4.56, "first_audio_s": 0.8025161790001221, "possible_cap_reached": false}
+START 10-long-horror-explainer 4 34
+{"id": "10-long-horror-explainer", "part": 4, "text": "Doctor Elena Voss asked her assistant to compare the waveform against the previous night's recordings.", "tts_s": 15.16918300799989, "duration": 5.52, "first_audio_s": 0.9020958740002243, "possible_cap_reached": false}
+START 10-long-horror-explainer 5 34
+{"id": "10-long-horror-explainer", "part": 5, "text": "At first, the pattern resembled ordinary radio interference.", "tts_s": 12.227435738999702, "duration": 4.0, "first_audio_s": 0.8407270749994495, "possible_cap_reached": false}
+START 10-long-horror-explainer 6 34
+{"id": "10-long-horror-explainer", "part": 6, "text": "Then they noticed a narrow spectral peak near eleven kilohertz.", "tts_s": 11.254539157000181, "duration": 3.84, "first_audio_s": 0.8478727830006392, "possible_cap_reached": false}
+START 10-long-horror-explainer 7 34
+{"id": "10-long-horror-explainer", "part": 7, "text": "It was too stable to be accidental.", "tts_s": 6.513940699000159, "duration": 2.16, "first_audio_s": 0.7513375380003708, "possible_cap_reached": false}
+START 10-long-horror-explainer 8 34
+{"id": "10-long-horror-explainer", "part": 8, "text": "Elena explained that a Fourier transform separates a time domain signal into frequency components, much as a prism separates white", "tts_s": 22.750006750000466, "duration": 8.32, "first_audio_s": 1.140489262000301, "possible_cap_reached": false}
+START 10-long-horror-explainer 9 34
+{"id": "10-long-horror-explainer", "part": 9, "text": "light into a spectrum.", "tts_s": 4.436638329999369, "duration": 1.44, "first_audio_s": 0.6614673309995851, "possible_cap_reached": false}
+START 10-long-horror-explainer 10 34
+{"id": "10-long-horror-explainer", "part": 10, "text": "A repeating impulse creates a distinctive sequence of harmonics.", "tts_s": 12.611010560999603, "duration": 4.16, "first_audio_s": 0.8749902640001892, "possible_cap_reached": false}
+START 10-long-horror-explainer 11 34
+{"id": "10-long-horror-explainer", "part": 11, "text": "If the phase changes, the peaks can shift even when the underlying source remains constant.", "tts_s": 12.42706368799918, "duration": 4.56, "first_audio_s": 0.9720372189995032, "possible_cap_reached": false}
+START 10-long-horror-explainer 12 34
+{"id": "10-long-horror-explainer", "part": 12, "text": "But this signal had another feature: its amplitude increased whenever someone spoke inside the control room.", "tts_s": 23.459793910999906, "duration": 8.72, "first_audio_s": 0.9244271979996483, "possible_cap_reached": false}
+START 10-long-horror-explainer 13 34
+{"id": "10-long-horror-explainer", "part": 13, "text": "They switched off the microphones and repeated the experiment.", "tts_s": 9.777549983999961, "duration": 3.52, "first_audio_s": 0.7474347070001386, "possible_cap_reached": false}
+START 10-long-horror-explainer 14 34
+{"id": "10-long-horror-explainer", "part": 14, "text": "Nothing changed.", "tts_s": 3.8017006849995596, "duration": 1.28, "first_audio_s": 0.5683037259996127, "possible_cap_reached": false}
+START 10-long-horror-explainer 15 34
+{"id": "10-long-horror-explainer", "part": 15, "text": "They isolated the battery, removed the antenna cable, and watched the spectrum analyzer.", "tts_s": 14.106316292999509, "duration": 5.2, "first_audio_s": 0.8563453759998083, "possible_cap_reached": false}
+START 10-long-horror-explainer 16 34
+{"id": "10-long-horror-explainer", "part": 16, "text": "The peak was still there.", "tts_s": 3.4752248750000945, "duration": 1.04, "first_audio_s": 0.6620267289999902, "possible_cap_reached": false}
+START 10-long-horror-explainer 17 34
+{"id": "10-long-horror-explainer", "part": 17, "text": "A careful scientist would investigate measurement artifacts, faulty shielding, and electromagnetic coupling before proposing an", "tts_s": 21.372612293999737, "duration": 8.32, "first_audio_s": 0.8687970179998956, "possible_cap_reached": false}
+START 10-long-horror-explainer 18 34
+{"id": "10-long-horror-explainer", "part": 18, "text": "extraordinary explanation.", "tts_s": 6.391952916000264, "duration": 2.32, "first_audio_s": 0.5436285890000363, "possible_cap_reached": false}
+START 10-long-horror-explainer 19 34
+{"id": "10-long-horror-explainer", "part": 19, "text": "Elena checked the calibration reference.", "tts_s": 5.570257518999824, "duration": 1.92, "first_audio_s": 0.6420290309997654, "possible_cap_reached": false}
+START 10-long-horror-explainer 20 34
+{"id": "10-long-horror-explainer", "part": 20, "text": "Her assistant checked the equipment inventory.", "tts_s": 6.587031516000025, "duration": 2.24, "first_audio_s": 0.6742592259997764, "possible_cap_reached": false}
+START 10-long-horror-explainer 21 34
+{"id": "10-long-horror-explainer", "part": 21, "text": "Neither found anything unusual.", "tts_s": 6.173454476000188, "duration": 2.16, "first_audio_s": 0.606832329000099, "possible_cap_reached": false}
+START 10-long-horror-explainer 22 34
+{"id": "10-long-horror-explainer", "part": 22, "text": "Suddenly the monitor displayed a timestamp dated forty years earlier.", "tts_s": 13.004996734000088, "duration": 4.72, "first_audio_s": 0.7612943160002033, "possible_cap_reached": false}
+START 10-long-horror-explainer 23 34
+{"id": "10-long-horror-explainer", "part": 23, "text": "A message appeared beneath it, written in plain English.", "tts_s": 8.648288149999644, "duration": 2.88, "first_audio_s": 0.8279985139997734, "possible_cap_reached": false}
+START 10-long-horror-explainer 24 34
+{"id": "10-long-horror-explainer", "part": 24, "text": "Please do not repeat the experiment.", "tts_s": 6.893869006999921, "duration": 2.48, "first_audio_s": 0.6294915080006831, "possible_cap_reached": false}
+START 10-long-horror-explainer 25 34
+{"id": "10-long-horror-explainer", "part": 25, "text": "Elena stared at her assistant.", "tts_s": 6.089878417999898, "duration": 2.16, "first_audio_s": 0.6344841949994589, "possible_cap_reached": false}
+START 10-long-horror-explainer 26 34
+{"id": "10-long-horror-explainer", "part": 26, "text": "Had he typed that message?", "tts_s": 3.5767977720006456, "duration": 1.2, "first_audio_s": 0.665101164000589, "possible_cap_reached": false}
+START 10-long-horror-explainer 27 34
+{"id": "10-long-horror-explainer", "part": 27, "text": "He shook his head.", "tts_s": 3.8480699380006627, "duration": 0.88, "first_audio_s": 0.82845098100006, "possible_cap_reached": false}
+START 10-long-horror-explainer 28 34
+{"id": "10-long-horror-explainer", "part": 28, "text": "The clock reached twelve forty-three, then jumped backward by one minute.", "tts_s": 14.762322237000262, "duration": 4.96, "first_audio_s": 1.3257581400002891, "possible_cap_reached": false}
+START 10-long-horror-explainer 29 34
+{"id": "10-long-horror-explainer", "part": 29, "text": "All the instruments remained operational, except the thermometer, which reported a temperature below absolute zero.", "tts_s": 19.064498296000238, "duration": 7.04, "first_audio_s": 0.9076058310001827, "possible_cap_reached": false}
+START 10-long-horror-explainer 30 34
+{"id": "10-long-horror-explainer", "part": 30, "text": "That reading was physically impossible under the stated conditions.", "tts_s": 10.378747191000002, "duration": 3.92, "first_audio_s": 0.7214270590002343, "possible_cap_reached": false}
+START 10-long-horror-explainer 31 34
+{"id": "10-long-horror-explainer", "part": 31, "text": "The obvious conclusion was that the instrument had failed.", "tts_s": 9.540860164999685, "duration": 3.52, "first_audio_s": 0.7317522129997087, "possible_cap_reached": false}
+START 10-long-horror-explainer 32 34
+{"id": "10-long-horror-explainer", "part": 32, "text": "But when Elena opened the laboratory door, the corridor on the other side was not the corridor she remembered.", "tts_s": 15.435076894999838, "duration": 5.92, "first_audio_s": 0.9101987900003223, "possible_cap_reached": false}
+START 10-long-horror-explainer 33 34
+{"id": "10-long-horror-explainer", "part": 33, "text": "It was the station as it had looked forty years ago, on the night it was abandoned.", "tts_s": 14.335845089999566, "duration": 5.36, "first_audio_s": 0.9911794589997953, "possible_cap_reached": false}
+{"model": "breeze", "id": "10-long-horror-explainer", "tts_s": 381.52309694499945, "duration": 139.94, "file": "breeze/10-long-horror-explainer.wav", "sha256": "bef1037bb9ad661418a4d15e59a9c3b8252b07313abc8431db12dba7fd60f642", "parts": 34, "peak_rss_mb": 2779.03125}
+START 01-horror-story 0 14
+{"id": "01-horror-story", "part": 0, "text": "The last train had left Blackthorn Station, but Nora could still hear footsteps beneath the platform.", "tts_s": 18.221101045999603, "duration": 6.4, "first_audio_s": 1.0019572809997044, "possible_cap_reached": false}
+START 01-horror-story 1 14
+{"id": "01-horror-story", "part": 1, "text": "She checked the clock.", "tts_s": 5.240690407000329, "duration": 1.76, "first_audio_s": 0.6650333110001156, "possible_cap_reached": false}
+START 01-horror-story 2 14
+{"id": "01-horror-story", "part": 2, "text": "Eleven fifty-nine.", "tts_s": 5.404238269000416, "duration": 1.68, "first_audio_s": 0.7718114030003562, "possible_cap_reached": false}
+START 01-horror-story 3 14
+{"id": "01-horror-story", "part": 3, "text": "The second hand refused to move.", "tts_s": 6.1847531840003285, "duration": 2.08, "first_audio_s": 0.7348660960005873, "possible_cap_reached": false}
+START 01-horror-story 4 14
+{"id": "01-horror-story", "part": 4, "text": "A dusty telephone rang inside the locked ticket office.", "tts_s": 7.677088157999606, "duration": 2.64, "first_audio_s": 0.7249024359998657, "possible_cap_reached": false}
+START 01-horror-story 5 14
+{"id": "01-horror-story", "part": 5, "text": "When she lifted the receiver, a familiar voice whispered, Nora, please don't turn around.", "tts_s": 19.884368967000228, "duration": 7.28, "first_audio_s": 0.9923622690002958, "possible_cap_reached": false}
+START 01-horror-story 6 14
+{"id": "01-horror-story", "part": 6, "text": "She recognized the voice immediately.", "tts_s": 5.804865318999873, "duration": 2.0, "first_audio_s": 0.7133866039994246, "possible_cap_reached": false}
+START 01-horror-story 7 14
+{"id": "01-horror-story", "part": 7, "text": "It was her own.", "tts_s": 2.8568490620000375, "duration": 0.8, "first_audio_s": 0.8082013329994879, "possible_cap_reached": false}
+START 01-horror-story 8 14
+{"id": "01-horror-story", "part": 8, "text": "Outside, the fog thickened until the tracks disappeared.", "tts_s": 10.245382566000444, "duration": 3.92, "first_audio_s": 0.7206859150001037, "possible_cap_reached": false}
+START 01-horror-story 9 14
+{"id": "01-horror-story", "part": 9, "text": "Then every light went out except the one above the stairs.", "tts_s": 11.808025161999467, "duration": 4.24, "first_audio_s": 0.7715772439996726, "possible_cap_reached": false}
+START 01-horror-story 10 14
+{"id": "01-horror-story", "part": 10, "text": "Something dragged its fingernails slowly across the glass.", "tts_s": 12.30995923699993, "duration": 4.32, "first_audio_s": 0.7051938289996542, "possible_cap_reached": false}
+START 01-horror-story 11 14
+{"id": "01-horror-story", "part": 11, "text": "Nora took a deep breath and called for help.", "tts_s": 7.104670000000624, "duration": 2.4, "first_audio_s": 0.7920295379999516, "possible_cap_reached": false}
+START 01-horror-story 12 14
+{"id": "01-horror-story", "part": 12, "text": "The telephone answered before she had finished speaking.", "tts_s": 10.066440507000152, "duration": 3.52, "first_audio_s": 0.7478881830002138, "possible_cap_reached": false}
+START 01-horror-story 13 14
+{"id": "01-horror-story", "part": 13, "text": "There is nobody here but you.", "tts_s": 6.020152414000222, "duration": 2.0, "first_audio_s": 0.6340566250000848, "possible_cap_reached": false}
+{"model": "breeze", "id": "01-horror-story", "tts_s": 128.82858429800126, "duration": 46.34, "file": "breeze/01-horror-story.wav", "sha256": "f755625afacd13f24b4c9e7e5a57f1b0a7a56e240a0ad6ec1151e2705eb86043", "parts": 14, "peak_rss_mb": 2779.171875}
+START 02-horror-character 0 6
+{"id": "02-horror-character", "part": 0, "text": "Listen carefully, little traveler.", "tts_s": 8.001574783000251, "duration": 2.72, "first_audio_s": 0.6915946019998955, "possible_cap_reached": false}
+START 02-horror-character 1 6
+{"id": "02-horror-character", "part": 1, "text": "You heard three knocks, but there were only two doors.", "tts_s": 9.090014549999978, "duration": 3.2, "first_audio_s": 0.7970784340004684, "possible_cap_reached": false}
+START 02-horror-character 2 6
+{"id": "02-horror-character", "part": 2, "text": "The third knock came from somewhere that has no door at all.", "tts_s": 9.557768087999648, "duration": 3.36, "first_audio_s": 0.9135088189996168, "possible_cap_reached": false}
+START 02-horror-character 3 6
+{"id": "02-horror-character", "part": 3, "text": "Don't mistake the echo for an invitation.", "tts_s": 7.569635271000152, "duration": 2.56, "first_audio_s": 0.7598716309994415, "possible_cap_reached": false}
+START 02-horror-character 4 6
+{"id": "02-horror-character", "part": 4, "text": "If the lantern flickers twice, leave the silver key beside the broken clock.", "tts_s": 18.280135220000375, "duration": 5.92, "first_audio_s": 0.8720692150000104, "possible_cap_reached": false}
+START 02-horror-character 5 6
+{"id": "02-horror-character", "part": 5, "text": "And whatever you do, don't answer when the empty room asks you a question.", "tts_s": 13.446037122000234, "duration": 4.88, "first_audio_s": 1.025506308000331, "possible_cap_reached": false}
+{"model": "breeze", "id": "02-horror-character", "tts_s": 65.94516503400064, "duration": 23.14, "file": "breeze/02-horror-character.wav", "sha256": "d56398d26815857d9f7cb62e667f775985cab1faa7bba09c26598b0588a9f9a3", "parts": 6, "peak_rss_mb": 2779.171875}
+START 03-technical-explanation 0 10
+{"id": "03-technical-explanation", "part": 0, "text": "A transformer does not process every token independently.", "tts_s": 11.955391019000672, "duration": 4.48, "first_audio_s": 0.7610908020005809, "possible_cap_reached": false}
+START 03-technical-explanation 1 10
+{"id": "03-technical-explanation", "part": 1, "text": "Self-attention computes interactions between query and key vectors, then combines the corresponding value vectors.", "tts_s": 20.83742086700022, "duration": 8.24, "first_audio_s": 0.9573598139995738, "possible_cap_reached": false}
+START 03-technical-explanation 2 10
+{"id": "03-technical-explanation", "part": 2, "text": "A causal mask prevents the model from consulting future tokens.", "tts_s": 10.771333165000215, "duration": 3.84, "first_audio_s": 0.7388273360002131, "possible_cap_reached": false}
+START 03-technical-explanation 3 10
+{"id": "03-technical-explanation", "part": 3, "text": "During autoregressive generation, the key value cache stores earlier projections so they do not need to be recomputed.", "tts_s": 21.428791296999407, "duration": 7.92, "first_audio_s": 1.0171589390001827, "possible_cap_reached": false}
+START 03-technical-explanation 4 10
+{"id": "03-technical-explanation", "part": 4, "text": "Quantization reduces memory bandwidth by representing weights with fewer bits, but it may introduce numerical error.", "tts_s": 19.416336260999742, "duration": 6.96, "first_audio_s": 0.9765944649998346, "possible_cap_reached": false}
+START 03-technical-explanation 5 10
+{"id": "03-technical-explanation", "part": 5, "text": "On a CPU, throughput depends on vector instruction support, memory locality, thread scheduling, and the shape of the matrix", "tts_s": 20.87002022500019, "duration": 7.76, "first_audio_s": 1.155296413000542, "possible_cap_reached": false}
+START 03-technical-explanation 6 10
+{"id": "03-technical-explanation", "part": 6, "text": "multiplication.", "tts_s": 3.835463209000409, "duration": 1.2, "first_audio_s": 0.6208613090002473, "possible_cap_reached": false}
+START 03-technical-explanation 7 10
+{"id": "03-technical-explanation", "part": 7, "text": "A benchmark should distinguish time to first token, steady state throughput, and end to end latency.", "tts_s": 16.76481043700005, "duration": 6.0, "first_audio_s": 0.9504561940002532, "possible_cap_reached": false}
+START 03-technical-explanation 8 10
+{"id": "03-technical-explanation", "part": 8, "text": "An impressive average can conceal a disastrous ninety-ninth percentile.", "tts_s": 15.26937349400032, "duration": 5.52, "first_audio_s": 0.8406327190004959, "possible_cap_reached": false}
+START 03-technical-explanation 9 10
+{"id": "03-technical-explanation", "part": 9, "text": "Always measure warm and cold runs separately.", "tts_s": 7.8342740230000345, "duration": 2.72, "first_audio_s": 0.7405474759998469, "possible_cap_reached": false}
+{"model": "breeze", "id": "03-technical-explanation", "tts_s": 148.98321399700126, "duration": 55.54, "file": "breeze/03-technical-explanation.wav", "sha256": "c4d100b22d701de3047311ce94b2f9ab48fd8755a960efb19eaab1c90d666340", "parts": 10, "peak_rss_mb": 2779.171875}
+START 04-science-explanation 0 8
+{"id": "04-science-explanation", "part": 0, "text": "Mitochondria convert chemical energy through a sequence of reactions called oxidative phosphorylation.", "tts_s": 17.78879323700039, "duration": 6.64, "first_audio_s": 0.8836515570001211, "possible_cap_reached": false}
+START 04-science-explanation 1 8
+{"id": "04-science-explanation", "part": 1, "text": "Electrons move through protein complexes in the inner mitochondrial membrane, establishing a proton gradient.", "tts_s": 16.41844694500014, "duration": 6.16, "first_audio_s": 0.8864790759998868, "possible_cap_reached": false}
+START 04-science-explanation 2 8
+{"id": "04-science-explanation", "part": 2, "text": "ATP synthase harnesses that electrochemical gradient to produce adenosine triphosphate.", "tts_s": 16.20560259299964, "duration": 6.0, "first_audio_s": 0.86802400400029, "possible_cap_reached": false}
+START 04-science-explanation 3 8
+{"id": "04-science-explanation", "part": 3, "text": "In a completely different field, astronomers use spectroscopy to identify the chemical composition of distant stars.", "tts_s": 21.866699982999307, "duration": 8.32, "first_audio_s": 0.8566697709993605, "possible_cap_reached": false}
+START 04-science-explanation 4 8
+{"id": "04-science-explanation", "part": 4, "text": "A redshift can arise from relative motion or the expansion of space.", "tts_s": 22.814548555999863, "duration": 8.08, "first_audio_s": 0.7408502349999253, "possible_cap_reached": false}
+START 04-science-explanation 5 8
+{"id": "04-science-explanation", "part": 5, "text": "Absorption lines reveal the presence of elements such as sodium, calcium, and hydrogen.", "tts_s": 18.082108055999925, "duration": 5.92, "first_audio_s": 1.0312923279998358, "possible_cap_reached": false}
+START 04-science-explanation 6 8
+{"id": "04-science-explanation", "part": 6, "text": "These observations are interpreted using statistical models, calibrated instruments, and carefully estimated uncertainty.", "tts_s": 24.179420095999376, "duration": 8.56, "first_audio_s": 0.9658059670000512, "possible_cap_reached": false}
+START 04-science-explanation 7 8
+{"id": "04-science-explanation", "part": 7, "text": "A correlation between two measurements is not, by itself, proof of causation.", "tts_s": 13.651915200000076, "duration": 4.64, "first_audio_s": 0.8263061790003121, "possible_cap_reached": false}
+{"model": "breeze", "id": "04-science-explanation", "tts_s": 151.00753466599872, "duration": 55.02, "file": "breeze/04-science-explanation.wav", "sha256": "bd064e851bce37d5d218f223d81f0c90d3d5af1940d5cb0b24eae967294a0ce7", "parts": 8, "peak_rss_mb": 2779.171875}
+START 05-numbers-structured 0 6
+{"id": "05-numbers-structured", "part": 0, "text": "The fictional invoice number is QX-4072-B.", "tts_s": 19.149360387999877, "duration": 7.04, "first_audio_s": 0.8831958199998553, "possible_cap_reached": false}
+START 05-numbers-structured 1 6
+{"id": "05-numbers-structured", "part": 1, "text": "On December 24, 2026, at 7:35 p.m., the balance was $1,286.47, not $1,268.74.", "tts_s": 49.05943811599991, "duration": 18.8, "first_audio_s": 1.4891683539999576, "possible_cap_reached": false}
+START 05-numbers-structured 2 6
+{"id": "05-numbers-structured", "part": 2, "text": "The tolerance is 0.003 millimeters, the temperature is minus 12.5 degrees Celsius, and the frequency is 2.4 gigahertz.", "tts_s": 23.92038114299976, "duration": 9.2, "first_audio_s": 1.1789232560004166, "possible_cap_reached": false}
+START 05-numbers-structured 3 6
+{"id": "05-numbers-structured", "part": 3, "text": "The increase from 3.2% to 3.8% is 0.6 percentage points.", "tts_s": 15.46180017899951, "duration": 5.6, "first_audio_s": 1.003078362999986, "possible_cap_reached": false}
+START 05-numbers-structured 4 6
+{"id": "05-numbers-structured", "part": 4, "text": "Send the sample report to qa-team@example.com.", "tts_s": 10.75874576699971, "duration": 3.92, "first_audio_s": 0.7765009049999207, "possible_cap_reached": false}
+START 05-numbers-structured 5 6
+{"id": "05-numbers-structured", "part": 5, "text": "The CPU has 8 cores, the RAM is 32 GB, and the file is 64.5 MB.", "tts_s": 21.107343785000012, "duration": 8.0, "first_audio_s": 1.071828127000117, "possible_cap_reached": false}
+{"model": "breeze", "id": "05-numbers-structured", "tts_s": 139.45706937799878, "duration": 53.06, "file": "breeze/05-numbers-structured.wav", "sha256": "7afebca9fcf42bd6ca5d11b30437e415e44d43d6e9e634339f986c373af27be9", "parts": 6, "peak_rss_mb": 2779.171875}
+START 06-names-and-homophones 0 8
+{"id": "06-names-and-homophones", "part": 0, "text": "Saoirse O'Connor and Nguyen Thi Minh exchanged notes with Xochitl Ramirez in Reykjavik.", "tts_s": 16.886824971999886, "duration": 6.16, "first_audio_s": 0.9110723730000245, "possible_cap_reached": false}
+START 06-names-and-homophones 1 8
+{"id": "06-names-and-homophones", "part": 1, "text": "Their colleague, Wojciech Kowalski, traveled from Wroclaw to Ljubljana via Zurich.", "tts_s": 15.735017138999865, "duration": 5.84, "first_audio_s": 0.8513938340001914, "possible_cap_reached": false}
+START 06-names-and-homophones 2 8
+{"id": "06-names-and-homophones", "part": 2, "text": "The courier said that the principal had followed the principle, and that the stationary cabinet held the stationery.", "tts_s": 20.292544885000098, "duration": 7.76, "first_audio_s": 0.9327627530001337, "possible_cap_reached": false}
+START 06-names-and-homophones 3 8
+{"id": "06-names-and-homophones", "part": 3, "text": "She could hear the choir from here.", "tts_s": 8.605329449999772, "duration": 2.4, "first_audio_s": 0.9570048699997642, "possible_cap_reached": false}
+START 06-names-and-homophones 4 8
+{"id": "06-names-and-homophones", "part": 4, "text": "The weather forecast was whether or not the rain would arrive by night.", "tts_s": 13.56278052000016, "duration": 4.24, "first_audio_s": 0.9868912900001305, "possible_cap_reached": false}
+START 06-names-and-homophones 5 8
+{"id": "06-names-and-homophones", "part": 5, "text": "Six slick swans swam swiftly past seven slippery stones.", "tts_s": 14.252155350000066, "duration": 4.4, "first_audio_s": 0.8341860800001086, "possible_cap_reached": false}
+START 06-names-and-homophones 6 8
+{"id": "06-names-and-homophones", "part": 6, "text": "An entrepreneurial archaeologist documented a particularly peculiar paleontological discovery.", "tts_s": 19.52030090900007, "duration": 5.84, "first_audio_s": 1.001953328000127, "possible_cap_reached": false}
+START 06-names-and-homophones 7 8
+{"id": "06-names-and-homophones", "part": 7, "text": "The handwritten label said either aisle four or I'll wait for you.", "tts_s": 17.66095944100016, "duration": 5.92, "first_audio_s": 0.9286883730001136, "possible_cap_reached": false}
+{"model": "breeze", "id": "06-names-and-homophones", "tts_s": 126.51591266600008, "duration": 43.26, "file": "breeze/06-names-and-homophones.wav", "sha256": "fceecbf20a7c083405ead0644a155e74b9659634f69ba10c79ff236f5352c83d", "parts": 8, "peak_rss_mb": 2779.171875}
+START 07-dialogue-turn0 0 1
+{"id": "07-dialogue-turn0", "part": 0, "text": "Wait, did you say the backup completed, or the backup was merely scheduled?", "tts_s": 14.74154580999948, "duration": 4.32, "first_audio_s": 0.937773603000096, "possible_cap_reached": false}
+{"model": "breeze", "id": "07-dialogue-turn0", "tts_s": 14.74154580999948, "duration": 4.32, "file": "breeze/07-dialogue-turn0.wav", "sha256": "182a7cd2de49f2cf7e5c6386f3e9bc5eebb819194830e31250abe6e782157df4", "parts": 1, "peak_rss_mb": 2779.171875}
+START 07-dialogue-turn1 0 1
+{"id": "07-dialogue-turn1", "part": 0, "text": "It was scheduled. Sorry, I mean the dry run completed; the real backup has not started.", "tts_s": 17.232282393999412, "duration": 5.92, "first_audio_s": 1.029499759999453, "possible_cap_reached": false}
+{"model": "breeze", "id": "07-dialogue-turn1", "tts_s": 17.232282393999412, "duration": 5.92, "file": "breeze/07-dialogue-turn1.wav", "sha256": "56ff85dfd48b32040664197662066e35bc7ac2d0b124ed5e3622a0acdf74a935", "parts": 1, "peak_rss_mb": 2779.171875}
+START 07-dialogue-turn2 0 1
+{"id": "07-dialogue-turn2", "part": 0, "text": "So the report should say pending, not successful. And what happened to the duplicate request?", "tts_s": 15.258055922000494, "duration": 5.28, "first_audio_s": 1.2377768390006167, "possible_cap_reached": false}
+{"model": "breeze", "id": "07-dialogue-turn2", "tts_s": 15.258055922000494, "duration": 5.28, "file": "breeze/07-dialogue-turn2.wav", "sha256": "ad610a0a9e0d9c6272728384b898510bf91c0429e2e1a5269319f2b0018007b5", "parts": 1, "peak_rss_mb": 2779.171875}
+START 07-dialogue-turn3 0 1
+{"id": "07-dialogue-turn3", "part": 0, "text": "Um, the server recognized the same request identifier and returned its original response, without creating another record.", "tts_s": 17.337762539000323, "duration": 6.32, "first_audio_s": 0.9522888629999215, "possible_cap_reached": false}
+{"model": "breeze", "id": "07-dialogue-turn3", "tts_s": 17.337762539000323, "duration": 6.32, "file": "breeze/07-dialogue-turn3.wav", "sha256": "cc5ce9b4d43cefbe1dbdf71db2c4a837a626aad2bedd6d5c43fff8cc1a844aea", "parts": 1, "peak_rss_mb": 2779.171875}
+START 07-dialogue-turn4 0 1
+{"id": "07-dialogue-turn4", "part": 0, "text": "Right. One record, one charge, zero duplicate entries. Please double-check that the timestamp is in UTC.", "tts_s": 22.36127641799976, "duration": 8.16, "first_audio_s": 0.9840912179997758, "possible_cap_reached": false}
+{"model": "breeze", "id": "07-dialogue-turn4", "tts_s": 22.36127641799976, "duration": 8.16, "file": "breeze/07-dialogue-turn4.wav", "sha256": "82ba17725710486e79b6b82246e4e4a3397e4f8fe9a19a6891e7e81804af693f", "parts": 1, "peak_rss_mb": 2779.171875}
+START 07-dialogue-turn5 0 1
+{"id": "07-dialogue-turn5", "part": 0, "text": "Confirmed. I will send the corrected report after the verification finishes.", "tts_s": 12.717052316999798, "duration": 4.24, "first_audio_s": 1.0867574369995054, "possible_cap_reached": false}
+{"model": "breeze", "id": "07-dialogue-turn5", "tts_s": 12.717052316999798, "duration": 4.24, "file": "breeze/07-dialogue-turn5.wav", "sha256": "70115a4acaf2adccdb63771880ec9f1c6a123057a249fcb979aa4941675172b5", "parts": 1, "peak_rss_mb": 2779.171875}
+START zh-numbers 0 1
+{"id": "zh-numbers", "part": 0, "text": "我有五百元。三本笔记本每本六十元，两支铅笔每支十五元。一共二百一十元，还剩二百九十元。", "tts_s": 28.100231250000434, "duration": 9.2, "first_audio_s": 1.1670577030008644, "possible_cap_reached": false}
+{"model": "breeze", "id": "zh-numbers", "tts_s": 28.100231250000434, "duration": 9.2, "file": "breeze/zh-numbers.wav", "sha256": "3c33c56a93aefcd655f5f11fcb711f7719a27a9d063ae342c83d8dc9819852a4", "parts": 1, "peak_rss_mb": 2779.171875}

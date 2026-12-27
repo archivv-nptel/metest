@@ -1,0 +1,250 @@
+[
+  {
+    "id": "quick-en",
+    "group": "quick-en",
+    "lang": "en",
+    "category": "Exact decimal (raw)",
+    "text": "The tolerance is 0.003 millimeters.",
+    "gender": "f"
+  },
+  {
+    "id": "zh-intro",
+    "group": "zh-intro",
+    "lang": "zh",
+    "category": "Native language factual talk",
+    "text": "你好，我叫小明。我喜欢学习科学。今天我们来讨论植物如何通过光合作用制造自己的食物。",
+    "gender": "f"
+  },
+  {
+    "id": "hi-intro",
+    "group": "hi-intro",
+    "lang": "hi",
+    "category": "Native language factual talk",
+    "text": "नमस्ते। मेरा नाम आरव है और मुझे विज्ञान पढ़ना बहुत पसंद है। आज हम प्रकाश संश्लेषण के बारे में बात करेंगे।",
+    "gender": "f"
+  },
+  {
+    "id": "bn-intro",
+    "group": "bn-intro",
+    "lang": "bn",
+    "category": "Native language factual talk",
+    "text": "নমস্কার। আমার নাম মীরা, আমি আজ গ্রন্থাগারে এসেছি। বিজ্ঞান নিয়ে একটি বই এবং বাংলায় লেখা একটি গল্প খুঁজছি।",
+    "gender": "f"
+  },
+  {
+    "id": "spelled-en",
+    "group": "spelled-en",
+    "lang": "en",
+    "category": "Exact decimal (spelled)",
+    "text": "The tolerance is zero point zero zero three millimeters, not zero point zero three millimeters.",
+    "gender": "f"
+  },
+  {
+    "id": "01-horror-story",
+    "group": "01-horror-story",
+    "lang": "en",
+    "category": "Suspenseful horror narration",
+    "text": "The last train had left Blackthorn Station, but Nora could still hear footsteps beneath the platform. She checked the clock. Eleven fifty-nine. The second hand refused to move. A dusty telephone rang inside the locked ticket office. When she lifted the receiver, a familiar voice whispered, Nora, please don't turn around. She recognized the voice immediately. It was her own. Outside, the fog thickened until the tracks disappeared. Then every light went out except the one above the stairs. Something dragged its fingernails slowly across the glass. Nora took a deep breath and called for help. The telephone answered before she had finished speaking. There is nobody here but you.",
+    "gender": "f"
+  },
+  {
+    "id": "02-horror-character",
+    "group": "02-horror-character",
+    "lang": "en",
+    "category": "Designed sinister character voice",
+    "text": "Listen carefully, little traveler. You heard three knocks, but there were only two doors. The third knock came from somewhere that has no door at all. Don't mistake the echo for an invitation. If the lantern flickers twice, leave the silver key beside the broken clock. And whatever you do, don't answer when the empty room asks you a question.",
+    "gender": "m"
+  },
+  {
+    "id": "03-technical-explanation",
+    "group": "03-technical-explanation",
+    "lang": "en",
+    "category": "Software and AI engineering explanation",
+    "text": "A transformer does not process every token independently. Self-attention computes interactions between query and key vectors, then combines the corresponding value vectors. A causal mask prevents the model from consulting future tokens. During autoregressive generation, the key value cache stores earlier projections so they do not need to be recomputed. Quantization reduces memory bandwidth by representing weights with fewer bits, but it may introduce numerical error. On a CPU, throughput depends on vector instruction support, memory locality, thread scheduling, and the shape of the matrix multiplication. A benchmark should distinguish time to first token, steady state throughput, and end to end latency. An impressive average can conceal a disastrous ninety-ninth percentile. Always measure warm and cold runs separately.",
+    "gender": "m"
+  },
+  {
+    "id": "04-science-explanation",
+    "group": "04-science-explanation",
+    "lang": "en",
+    "category": "Scientific terminology and explanation",
+    "text": "Mitochondria convert chemical energy through a sequence of reactions called oxidative phosphorylation. Electrons move through protein complexes in the inner mitochondrial membrane, establishing a proton gradient. ATP synthase harnesses that electrochemical gradient to produce adenosine triphosphate. In a completely different field, astronomers use spectroscopy to identify the chemical composition of distant stars. A redshift can arise from relative motion or the expansion of space. Absorption lines reveal the presence of elements such as sodium, calcium, and hydrogen. These observations are interpreted using statistical models, calibrated instruments, and carefully estimated uncertainty. A correlation between two measurements is not, by itself, proof of causation.",
+    "gender": "f"
+  },
+  {
+    "id": "05-numbers-structured",
+    "group": "05-numbers-structured",
+    "lang": "en",
+    "category": "Numbers, dates, amounts, units, acronyms and an address",
+    "text": "The fictional invoice number is QX-4072-B. On December 24, 2026, at 7:35 p.m., the balance was $1,286.47, not $1,268.74. The tolerance is 0.003 millimeters, the temperature is minus 12.5 degrees Celsius, and the frequency is 2.4 gigahertz. The increase from 3.2% to 3.8% is 0.6 percentage points. Send the sample report to qa-team@example.com. The CPU has 8 cores, the RAM is 32 GB, and the file is 64.5 MB.",
+    "gender": "m"
+  },
+  {
+    "id": "06-names-and-homophones",
+    "group": "06-names-and-homophones",
+    "lang": "en",
+    "category": "Rare names, proper nouns, tongue twisters and homophones",
+    "text": "Saoirse O'Connor and Nguyen Thi Minh exchanged notes with Xochitl Ramirez in Reykjavik. Their colleague, Wojciech Kowalski, traveled from Wroclaw to Ljubljana via Zurich. The courier said that the principal had followed the principle, and that the stationary cabinet held the stationery. She could hear the choir from here. The weather forecast was whether or not the rain would arrive by night. Six slick swans swam swiftly past seven slippery stones. An entrepreneurial archaeologist documented a particularly peculiar paleontological discovery. The handwritten label said either aisle four or I'll wait for you.",
+    "gender": "f"
+  },
+  {
+    "id": "07-dialogue-turn0",
+    "group": "07-dialogue",
+    "lang": "en",
+    "category": "Alternating US female and male speakers, interruptions and corrections",
+    "text": "Wait, did you say the backup completed, or the backup was merely scheduled?",
+    "gender": "f"
+  },
+  {
+    "id": "07-dialogue-turn1",
+    "group": "07-dialogue",
+    "lang": "en",
+    "category": "Alternating US female and male speakers, interruptions and corrections",
+    "text": "It was scheduled. Sorry, I mean the dry run completed; the real backup has not started.",
+    "gender": "m"
+  },
+  {
+    "id": "07-dialogue-turn2",
+    "group": "07-dialogue",
+    "lang": "en",
+    "category": "Alternating US female and male speakers, interruptions and corrections",
+    "text": "So the report should say pending, not successful. And what happened to the duplicate request?",
+    "gender": "f"
+  },
+  {
+    "id": "07-dialogue-turn3",
+    "group": "07-dialogue",
+    "lang": "en",
+    "category": "Alternating US female and male speakers, interruptions and corrections",
+    "text": "Um, the server recognized the same request identifier and returned its original response, without creating another record.",
+    "gender": "m"
+  },
+  {
+    "id": "07-dialogue-turn4",
+    "group": "07-dialogue",
+    "lang": "en",
+    "category": "Alternating US female and male speakers, interruptions and corrections",
+    "text": "Right. One record, one charge, zero duplicate entries. Please double-check that the timestamp is in UTC.",
+    "gender": "f"
+  },
+  {
+    "id": "07-dialogue-turn5",
+    "group": "07-dialogue",
+    "lang": "en",
+    "category": "Alternating US female and male speakers, interruptions and corrections",
+    "text": "Confirmed. I will send the corrected report after the verification finishes.",
+    "gender": "m"
+  },
+  {
+    "id": "hi-numbers",
+    "group": "hi-numbers",
+    "lang": "hi",
+    "category": "Native language factual talk",
+    "text": "मेरे पास पाँच सौ रुपये हैं। तीन किताबें साठ रुपये की और दो पेंसिल पंद्रह रुपये की हैं। कुल दो सौ दस रुपये हुए, और दो सौ नब्बे रुपये बचे।",
+    "gender": "f"
+  },
+  {
+    "id": "bn-numbers",
+    "group": "bn-numbers",
+    "lang": "bn",
+    "category": "Native language factual talk",
+    "text": "গ্রন্থাগার সকাল নয়টা থেকে বিকেল চারটা পর্যন্ত খোলা থাকে। নিয়মিত টিকিট আশি টাকা, আর ছাত্রদের টিকিট পঞ্চাশ টাকা। তফাত ত্রিশ টাকা।",
+    "gender": "f"
+  },
+  {
+    "id": "zh-numbers",
+    "group": "zh-numbers",
+    "lang": "zh",
+    "category": "Native language factual talk",
+    "text": "我有五百元。三本笔记本每本六十元，两支铅笔每支十五元。一共二百一十元，还剩二百九十元。",
+    "gender": "f"
+  },
+  {
+    "id": "de-science",
+    "group": "de-science",
+    "lang": "de",
+    "category": "Native language factual talk",
+    "text": "Guten Morgen. Mein Name ist Anna. Pflanzen nutzen Sonnenlicht, Wasser und Kohlendioxid, um Zucker herzustellen. Das nennt man Photosynthese.",
+    "gender": "f"
+  },
+  {
+    "id": "es-science",
+    "group": "es-science",
+    "lang": "es",
+    "category": "Native language factual talk",
+    "text": "Buenos días. Me llamo Ana. Las plantas usan la luz del sol, el agua y el dióxido de carbono para producir azúcar mediante la fotosíntesis.",
+    "gender": "f"
+  },
+  {
+    "id": "fr-science",
+    "group": "fr-science",
+    "lang": "fr",
+    "category": "Native language factual talk",
+    "text": "Bonjour. Je m’appelle Camille. Les plantes utilisent la lumière du soleil, l’eau et le dioxyde de carbone pour fabriquer du sucre par photosynthèse.",
+    "gender": "f"
+  },
+  {
+    "id": "ja-science",
+    "group": "ja-science",
+    "lang": "ja",
+    "category": "Native language factual talk",
+    "text": "こんにちは。私は美咲です。植物は太陽の光と水、二酸化炭素を使って糖を作ります。この働きを光合成といいます。",
+    "gender": "f"
+  },
+  {
+    "id": "ko-science",
+    "group": "ko-science",
+    "lang": "ko",
+    "category": "Native language factual talk",
+    "text": "안녕하세요. 제 이름은 지민입니다. 식물은 햇빛과 물, 이산화탄소를 이용해 당을 만듭니다. 이를 광합성이라고 합니다.",
+    "gender": "f"
+  },
+  {
+    "id": "ru-science",
+    "group": "ru-science",
+    "lang": "ru",
+    "category": "Native language factual talk",
+    "text": "Здравствуйте. Меня зовут Анна. Растения используют солнечный свет, воду и углекислый газ для получения сахара в процессе фотосинтеза.",
+    "gender": "f"
+  },
+  {
+    "id": "pt-science",
+    "group": "pt-science",
+    "lang": "pt",
+    "category": "Native language factual talk",
+    "text": "Bom dia. Meu nome é Ana. As plantas usam a luz do sol, a água e o dióxido de carbono para produzir açúcar pela fotossíntese.",
+    "gender": "f"
+  },
+  {
+    "id": "it-science",
+    "group": "it-science",
+    "lang": "it",
+    "category": "Native language factual talk",
+    "text": "Buongiorno. Mi chiamo Anna. Le piante usano la luce del sole, l’acqua e l’anidride carbonica per produrre zucchero attraverso la fotosintesi.",
+    "gender": "f"
+  },
+  {
+    "id": "10-long-horror-explainer",
+    "group": "10-long-horror-explainer",
+    "lang": "en",
+    "category": "Long original narrative blending horror and scientific explanation",
+    "text": "At twenty minutes past midnight, the research station received a signal that wasn't supposed to exist. The observatory had been abandoned for nearly forty years. Its receiver was disconnected, its generator was empty, and the nearest road had collapsed in the winter flood. Yet the signal returned every seventeen seconds, precisely on schedule. Doctor Elena Voss asked her assistant to compare the waveform against the previous night's recordings. At first, the pattern resembled ordinary radio interference. Then they noticed a narrow spectral peak near eleven kilohertz. It was too stable to be accidental. Elena explained that a Fourier transform separates a time domain signal into frequency components, much as a prism separates white light into a spectrum. A repeating impulse creates a distinctive sequence of harmonics. If the phase changes, the peaks can shift even when the underlying source remains constant. But this signal had another feature: its amplitude increased whenever someone spoke inside the control room. They switched off the microphones and repeated the experiment. Nothing changed. They isolated the battery, removed the antenna cable, and watched the spectrum analyzer. The peak was still there. A careful scientist would investigate measurement artifacts, faulty shielding, and electromagnetic coupling before proposing an extraordinary explanation. Elena checked the calibration reference. Her assistant checked the equipment inventory. Neither found anything unusual. Suddenly the monitor displayed a timestamp dated forty years earlier. A message appeared beneath it, written in plain English. Please do not repeat the experiment. Elena stared at her assistant. Had he typed that message? He shook his head. The clock reached twelve forty-three, then jumped backward by one minute. All the instruments remained operational, except the thermometer, which reported a temperature below absolute zero. That reading was physically impossible under the stated conditions. The obvious conclusion was that the instrument had failed. But when Elena opened the laboratory door, the corridor on the other side was not the corridor she remembered. It was the station as it had looked forty years ago, on the night it was abandoned.",
+    "gender": "m"
+  },
+  {
+    "id": "omni-precision-32",
+    "group": "omni-precision-32",
+    "lang": "en",
+    "category": "Omni step-32 paired precision",
+    "text": "The tolerance is 0.003 millimeters.",
+    "gender": "f"
+  },
+  {
+    "id": "omni-clone-en",
+    "group": "omni-clone-en",
+    "lang": "en",
+    "category": "Omni clone synthetic voice control",
+    "text": "The tolerance is 0.003 millimeters.",
+    "gender": "f"
+  }
+]

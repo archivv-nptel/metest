@@ -1,0 +1,29 @@
+{
+  "id": "de-120s",
+  "status": "ok",
+  "model": "hibiki-zero-3b-pytorch-bf16",
+  "input_seconds": 120,
+  "source_lang": "de",
+  "target": "en",
+  "source_sha256": "31efbe26480d6b8a3484444c636939c0cfe0df3630a6afe599394395e6f64c3f",
+  "source_reference": "am späten sonntag kündigte der präsident der vereinigten staaten donald trump in einer durch den pressesekretär verlesenen erklärung an dass die us-truppen syrien verlassen würden die stadt ist auch der ausgangspunkt für die besteigung des vulkans nyiragongo sowie für einige der billigsten berggorilla-trackingtouren in afrika am späten sonntag kündigte der präsident der vereinigten staaten donald trump in einer durch den pressesekretär verlesenen erklärung an dass die us-truppen syrien verlassen würden die stadt ist auch der ausgangspunkt für die besteigung des vulkans nyiragongo sowie für einige der billigsten berggorilla-trackingtouren in afrika am späten sonntag kündigte der präsident der vereinigten staaten donald trump in einer durch den pressesekretär verlesenen erklärung an dass die us-truppen syrien verlassen würden die stadt ist auch der ausgangspunkt für die besteigung des vulkans nyiragongo sowie für einige der billigsten berggorilla-trackingtouren in afrika am späten sonntag kündigte der präsident der vereinigten staaten donald trump in einer durch den pressesekretär verlesenen erklärung an dass die us-truppen syrien verlassen würden",
+  "output_file": "de-120s-to-en.wav",
+  "output_sha256": "46296cfaa817c60b269c46fe5d02467d104d7ddaee8ef247f6978963112c7c06",
+  "output_seconds": 116.88,
+  "translation_text": "Late Sunday, the President of the United States, Donald Trump, announced in a statement read by the press secretary that the U.S. troops would leave Syria. The city is also the starting point. For the ascent of the volcano Nihara Gongo. As for some of the cheapest mountain gorilla trekking tours in Africa, late Sunday, President Donald Trump announced in a statement read by the press secretary that the U.S. troops would leave Syria. The city is also the starting point for the ascent of the volcano Nihara Gongo. It is a city that has always been a source of interest, especially for the peoples, etc. The president of the United States, Donald Trump, recently announced that the government, Pharirises, and Dr. Quixote, would leave Sweden. On late Sunday, the president of the United States, Donald Trump, announced in a statement read by the press secretary that the U.S. troops would leave Syria. The city is also the starting point for the ascent of the volcano Niharagongo, as well as some of the cheapest mountain gorilla trekking tours in Africa, on the following Sunday, President Donald Trump announced in a statement of, President U.S. also.s. A statement read. the authorities would move.",
+  "encode_seconds": 5.30275968999922,
+  "generation_seconds": 518.8813361649991,
+  "decode_seconds": 6.106917479002732,
+  "total_seconds": 530.3329919690004,
+  "first_generated_token": {
+    "compute_seconds": 2.4451896310019947,
+    "source_consumed_s": 0.08
+  },
+  "first_nonpad_text_token": {
+    "compute_seconds": 13.661317723999673,
+    "source_consumed_s": 2.08
+  },
+  "natural_eos": true,
+  "peak_rss_mib": 7264.09375,
+  "mode": "offline, batch source encoding; first token compute not live first audio"
+}

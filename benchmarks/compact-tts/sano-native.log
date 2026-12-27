@@ -1,0 +1,89 @@
+{"model": "sano-native", "stage": "voice-load", "voice": "hi-pratham-nano", "seconds": 0.020912114000111615}
+{"model": "sano-native", "stage": "tts", "status": "ok", "lang": "hi", "id": "hi-intro", "duration": 7.8693333333333335, "elapsed": 0.17581668200000422, "file": "sano-native-hi-intro.wav", "sha256": "a6e05072f1200b72b7ec1846792a91722b55f8303f653828040743be8ca2ea14", "peak_rss_mib": 134.29296875, "peak": 0.6780084371566772}
+{"model": "sano-native", "stage": "tts", "status": "ok", "lang": "hi", "id": "hi-numbers", "duration": 9.448, "elapsed": 0.05457994900007179, "file": "sano-native-hi-numbers.wav", "sha256": "82ba7d8484f5742f9ad96ed4a0cb025d87ccebb124ba4caa064b5e5e5408fccb", "peak_rss_mib": 134.29296875, "peak": 0.7666876316070557}
+{"model": "sano-native", "stage": "voice-load", "voice": "bn-google-nano", "seconds": 0.0014660090000688797}
+{"model": "sano-native", "stage": "tts", "status": "ok", "lang": "bn", "id": "bn-intro", "duration": 9.48, "elapsed": 0.06290396100007456, "file": "sano-native-bn-intro.wav", "sha256": "63c9a6d4a7b39240fc2c06b1c08faad3ed314ab493e7d3eef1f54a66694531ff", "peak_rss_mib": 134.29296875, "peak": 0.8865569233894348}
+{"model": "sano-native", "stage": "tts", "status": "ok", "lang": "bn", "id": "bn-numbers", "duration": 10.877333333333333, "elapsed": 0.054998495999825536, "file": "sano-native-bn-numbers.wav", "sha256": "d83e45fa0efb02194c51b98649f12c0106c7908bc93f2991f0f58d1bbaa94a96", "peak_rss_mib": 134.29296875, "peak": 0.9706953167915344}
+{"model": "sano-native", "stage": "voice-load", "voice": "zh-xiaoya-nano", "seconds": 0.016176919999907113}
+{"model": "sano-native", "stage": "tts", "lang": "zh", "status": "error", "id": "zh-intro", "error": "FrontendError('this voice uses Piper\\'s Chinese phonemizer; install the optional extra with `pip install \"sanotts[piper]\"` (piper-tts, GPL-3.0-or-later)')"}
+Traceback (most recent call last):
+  File "/tmp/compact-tts/pkgs/sanotts/piper_front.py", line 148, in sentences
+    from piper.phonemize_chinese import ChinesePhonemizer
+  File "/tmp/compact-tts/pkgs/piper/__init__.py", line 53, in create_module
+    module = importlib.import_module(self._real_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/piper_tts/phonemize_chinese.py", line 16, in <module>
+    from unicode_rbnf import RbnfEngine
+ModuleNotFoundError: No module named 'unicode_rbnf'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 91, in <module>
+    st=time.perf_counter();a,sr,v=synth(turn['text'],('f' if model in ('sano-heart','sano-nano') and len(parts)==1 else turn['voice']),lang);a=np.asarray(a,np.float32).reshape(-1);assert len(a)>0 and np.isfinite(a).all(), 'empty or nonfinite audio';assert sr==24000
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 55, in synth
+    a,sr=piece(c);audio.extend(a)
+         ^^^^^^^^
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 47, in piece
+    r=obj.synthesize(t);return [r.audio],r.sample_rate
+      ^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/engine.py", line 366, in synthesize
+    audio = np.concatenate(list(self._piper_stream(text, duration_length_scale, NANO_FIRST_CHUNK_FRAMES, 128)))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/engine.py", line 360, in _piper_stream
+    for ids in self._piper_front.sentences(text):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/piper_front.py", line 150, in sentences
+    raise FrontendError(f"this voice uses Piper's Chinese phonemizer; {PIPER_INSTALL_HINT}") from exc
+sanotts.frontend.FrontendError: this voice uses Piper's Chinese phonemizer; install the optional extra with `pip install "sanotts[piper]"` (piper-tts, GPL-3.0-or-later)
+{"model": "sano-native", "stage": "tts", "lang": "zh", "status": "error", "id": "zh-numbers", "error": "FrontendError('this voice uses Piper\\'s Chinese phonemizer; install the optional extra with `pip install \"sanotts[piper]\"` (piper-tts, GPL-3.0-or-later)')"}
+Traceback (most recent call last):
+  File "/tmp/compact-tts/pkgs/sanotts/piper_front.py", line 148, in sentences
+    from piper.phonemize_chinese import ChinesePhonemizer
+  File "/tmp/compact-tts/pkgs/piper/__init__.py", line 53, in create_module
+    module = importlib.import_module(self._real_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/piper_tts/phonemize_chinese.py", line 16, in <module>
+    from unicode_rbnf import RbnfEngine
+ModuleNotFoundError: No module named 'unicode_rbnf'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 91, in <module>
+    st=time.perf_counter();a,sr,v=synth(turn['text'],('f' if model in ('sano-heart','sano-nano') and len(parts)==1 else turn['voice']),lang);a=np.asarray(a,np.float32).reshape(-1);assert len(a)>0 and np.isfinite(a).all(), 'empty or nonfinite audio';assert sr==24000
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 55, in synth
+    a,sr=piece(c);audio.extend(a)
+         ^^^^^^^^
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 47, in piece
+    r=obj.synthesize(t);return [r.audio],r.sample_rate
+      ^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/engine.py", line 366, in synthesize
+    audio = np.concatenate(list(self._piper_stream(text, duration_length_scale, NANO_FIRST_CHUNK_FRAMES, 128)))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/engine.py", line 360, in _piper_stream
+    for ids in self._piper_front.sentences(text):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/pkgs/sanotts/piper_front.py", line 150, in sentences
+    raise FrontendError(f"this voice uses Piper's Chinese phonemizer; {PIPER_INSTALL_HINT}") from exc
+sanotts.frontend.FrontendError: this voice uses Piper's Chinese phonemizer; install the optional extra with `pip install "sanotts[piper]"` (piper-tts, GPL-3.0-or-later)
+{"model": "sano-native", "stage": "voice-load", "voice": "zh-xiaoya-nano", "seconds": 0.03376350200005618}
+{"model": "sano-native", "stage": "tts", "status": "ok", "lang": "zh", "id": "zh-intro", "duration": 10.056, "elapsed": 0.40925702899994576, "file": "sano-native-zh-intro.wav", "sha256": "ed6032b1de4e5bc37ded8b84b8776521f21caf660fa915d638ddfc0d5adb0bd9", "peak_rss_mib": 135.7890625, "peak": 0.5246424674987793}
+{"model": "sano-native", "stage": "tts", "status": "ok", "lang": "zh", "id": "zh-numbers", "duration": 11.037333333333333, "elapsed": 0.06054787300013231, "file": "sano-native-zh-numbers.wav", "sha256": "8b75774447110b0b16b3ddcf7d131fa6cad361f111e6cd198f6be1287a0cba1f", "peak_rss_mib": 135.7890625, "peak": 0.45369434356689453}
+START sano-native quick-hi
+{"model": "sano-native", "stage": "voice-load", "voice": "hi-pratham-nano", "seconds": 0.022528407999971023}
+{"model": "sano-native", "stage": "tts", "status": "ok", "lang": "hi", "id": "quick-hi", "duration": 2.176, "elapsed": 0.2018434569999954, "file": "sano-native-quick-hi.wav", "sha256": "1c446f43a3981f90dcf301b511f1619792a8aaf1327328ca75258043fff90e91", "peak_rss_mib": 134.4375, "peak": 0.5582863688468933}
+START sano-native quick-bn
+{"model": "sano-native", "stage": "voice-load", "voice": "bn-google-nano", "seconds": 0.0015403170000354294}
+{"model": "sano-native", "stage": "tts", "status": "ok", "lang": "bn", "id": "quick-bn", "duration": 2.3466666666666667, "elapsed": 0.023714362999953664, "file": "sano-native-quick-bn.wav", "sha256": "33a302f4e685335b6b5e7a8fb46cd5f115adbca8be8160ff59c647387e1540ce", "peak_rss_mib": 134.4375, "peak": 0.8574541211128235}
+START sano-native quick-zh
+{"model": "sano-native", "stage": "voice-load", "voice": "zh-xiaoya-nano", "seconds": 0.028195427999889944}
+{"model": "sano-native", "stage": "tts", "status": "ok", "lang": "zh", "id": "quick-zh", "duration": 2.2826666666666666, "elapsed": 0.15694900099992992, "file": "sano-native-quick-zh.wav", "sha256": "4824b56bb4b3f4412626f39411d9b73f60de1fe1f643b895552fab89d51d1c76", "peak_rss_mib": 134.4375, "peak": 0.5246424674987793}

@@ -1,0 +1,1129 @@
+[
+  {
+    "name": "conversation-01-support-base-native.wav",
+    "seconds": 17.373333333333335,
+    "sample_rate": 24000,
+    "bytes": 833964,
+    "sha256": "07b9a612697cd1de04d3129f31c6231f8508caedbf522bc960b859741474f310"
+  },
+  {
+    "name": "conversation-01-support-lfm-native.wav",
+    "seconds": 22.333333333333332,
+    "sample_rate": 24000,
+    "bytes": 1072044,
+    "sha256": "babfcb10bd600d82a171591d2cecab30e762222dcd91ec1c075629b55e6a2903"
+  },
+  {
+    "name": "conversation-01-support-lfm-translated.wav",
+    "seconds": 26.713333333333335,
+    "sample_rate": 24000,
+    "bytes": 1282284,
+    "sha256": "d9dd47977b3a3a1b9490486e73002144764570c8bbbb94686298938290eb9021"
+  },
+  {
+    "name": "conversation-01-support-mythos-native.wav",
+    "seconds": 24.573333333333334,
+    "sample_rate": 24000,
+    "bytes": 1179564,
+    "sha256": "fbf05a732213aafd6e1febb493ccc0f6428e7b618d0eccaf4336057b31d60c3b"
+  },
+  {
+    "name": "conversation-02-precision-base-native.wav",
+    "seconds": 18.173333333333332,
+    "sample_rate": 24000,
+    "bytes": 872364,
+    "sha256": "93c10d374a9d5d4257feb90d3573b9033f864c596697497a47ee149a8053a8a7"
+  },
+  {
+    "name": "conversation-02-precision-lfm-native.wav",
+    "seconds": 18.893333333333334,
+    "sample_rate": 24000,
+    "bytes": 906924,
+    "sha256": "bd752a66e252475b2a3dee478e943920e21c99800989795009fdaf3910f6c9f2"
+  },
+  {
+    "name": "conversation-02-precision-lfm-translated.wav",
+    "seconds": 10.533333333333333,
+    "sample_rate": 24000,
+    "bytes": 505644,
+    "sha256": "6a1cf90c414b33e04dff8d7603a564b94264e8da34d34c7d7bee09a80af147a3"
+  },
+  {
+    "name": "conversation-02-precision-mythos-native.wav",
+    "seconds": 13.053333333333333,
+    "sample_rate": 24000,
+    "bytes": 626604,
+    "sha256": "e2c93ca6bee177fb85fb75c40b3ca47f3b2f9b6dd8ea275f47ddbab64511fda0"
+  },
+  {
+    "name": "conversation-03-horror-base-native.wav",
+    "seconds": 19.373333333333335,
+    "sample_rate": 24000,
+    "bytes": 929964,
+    "sha256": "c070a7166756e961033dee8c4cb9f2a160947385a6609452a2014bf715781a28"
+  },
+  {
+    "name": "conversation-03-horror-lfm-native.wav",
+    "seconds": 22.573333333333334,
+    "sample_rate": 24000,
+    "bytes": 1083564,
+    "sha256": "4ed05ffd9895dbabb5b75d716d94b1ad6831f7b2735a1c4eaa3f1d42269d799f"
+  },
+  {
+    "name": "conversation-03-horror-lfm-translated.wav",
+    "seconds": 21.833333333333332,
+    "sample_rate": 24000,
+    "bytes": 1048044,
+    "sha256": "4f53daf225ac92025cbb9ec5a3f59c9bbce5af1499b2e2d2f1bb6437b0469db3"
+  },
+  {
+    "name": "conversation-03-horror-mythos-native.wav",
+    "seconds": 16.733333333333334,
+    "sample_rate": 24000,
+    "bytes": 803244,
+    "sha256": "518b677bb7bd80bd7b23a83a9939b8296ced830b6f4e363944d8180a2d20334f"
+  },
+  {
+    "name": "conversation-04-reasoning-base-native.wav",
+    "seconds": 11.293333333333333,
+    "sample_rate": 24000,
+    "bytes": 542124,
+    "sha256": "9a9f074428945f570b84d75216034d4ce773e36663bfff3fa28be6815cf6bba7"
+  },
+  {
+    "name": "conversation-04-reasoning-lfm-native.wav",
+    "seconds": 16.173333333333332,
+    "sample_rate": 24000,
+    "bytes": 776364,
+    "sha256": "f8ec687a1f3743698c9aa2d34e18a48b0550922c7cde3fa08cf967d5c534a953"
+  },
+  {
+    "name": "conversation-04-reasoning-lfm-translated.wav",
+    "seconds": 13.213333333333333,
+    "sample_rate": 24000,
+    "bytes": 634284,
+    "sha256": "193136312790a2e9e4fb9e1ec187a43756378730905160b891848854ad6fff47"
+  },
+  {
+    "name": "conversation-04-reasoning-mythos-native.wav",
+    "seconds": 16.973333333333333,
+    "sample_rate": 24000,
+    "bytes": 814764,
+    "sha256": "f9ccb306c26f62933aeedf3118d414cbec28ea04096e39130960afd93c859916"
+  },
+  {
+    "name": "conversation-05-noisy-call-base-native.wav",
+    "seconds": 10.653333333333334,
+    "sample_rate": 24000,
+    "bytes": 511404,
+    "sha256": "ba12c0717b14950e38d70a9666f386a12d9247777e3ea689b6f21b88b8c9ef00"
+  },
+  {
+    "name": "conversation-05-noisy-call-lfm-native.wav",
+    "seconds": 12.813333333333333,
+    "sample_rate": 24000,
+    "bytes": 615084,
+    "sha256": "2a9e882fe06d73c94092a0d7887ede71a6b0c39c78cac8125651363b76c2bb7b"
+  },
+  {
+    "name": "conversation-05-noisy-call-lfm-translated.wav",
+    "seconds": 13.413333333333334,
+    "sample_rate": 24000,
+    "bytes": 643884,
+    "sha256": "4975d85ae43aef93ab3fba18f85c12fb574bcf4a2a025b1612f31c3afb828788"
+  },
+  {
+    "name": "conversation-05-noisy-call-mythos-native.wav",
+    "seconds": 11.213333333333333,
+    "sample_rate": 24000,
+    "bytes": 538284,
+    "sha256": "2d1b7f5cf21dddacfb04711c04b7058500fe86b6fa60f803b82ea3baaeee9b56"
+  },
+  {
+    "name": "conversation-06-memory-base-native.wav",
+    "seconds": 17.72,
+    "sample_rate": 24000,
+    "bytes": 850604,
+    "sha256": "a2b4eb5dbee1f5c5dc023edc54a990b82fb593670fc8f6f0015cbe1b8f1a2a52"
+  },
+  {
+    "name": "conversation-06-memory-lfm-native.wav",
+    "seconds": 19.88,
+    "sample_rate": 24000,
+    "bytes": 954284,
+    "sha256": "3f5817cac204bc60d86d4f94285b07f577ec350c9b297f4dbca814ce6ea8e13c"
+  },
+  {
+    "name": "conversation-06-memory-lfm-translated.wav",
+    "seconds": 21.5,
+    "sample_rate": 24000,
+    "bytes": 1032044,
+    "sha256": "22da9a78b67cd21d929d62dc03289aea36a92d25e94587c67788ed15fa855de7"
+  },
+  {
+    "name": "conversation-06-memory-mythos-native.wav",
+    "seconds": 16.44,
+    "sample_rate": 24000,
+    "bytes": 789164,
+    "sha256": "13e86f014c7e8d894ecfe7bb3c5aa2537278798242b9022d0d519d93c6bc14cb"
+  },
+  {
+    "name": "conversation-07-hindi-base-english-relay.wav",
+    "seconds": 10.373333333333333,
+    "sample_rate": 24000,
+    "bytes": 497964,
+    "sha256": "a66cec48b34e473169fc7e7728560a012dab9b051a1c116982b731229685a574"
+  },
+  {
+    "name": "conversation-07-hindi-base-native.wav",
+    "seconds": 12.493333333333334,
+    "sample_rate": 24000,
+    "bytes": 599724,
+    "sha256": "8b5308a53ddf4a8418a567932874cca3124eda661298ef1e62a92286e0f14e73"
+  },
+  {
+    "name": "conversation-07-hindi-lfm-english-relay.wav",
+    "seconds": 12.293333333333333,
+    "sample_rate": 24000,
+    "bytes": 590124,
+    "sha256": "557b7b192415f1c16c7856929c82ad36f72f27b6a791686b9696bb081ca6bafd"
+  },
+  {
+    "name": "conversation-07-hindi-lfm-native-relay.wav",
+    "seconds": 13.913333333333334,
+    "sample_rate": 24000,
+    "bytes": 667884,
+    "sha256": "8f1f5717af99ed84a22af7ca2b50c565630c049a15746b2e066a780832f42fc0"
+  },
+  {
+    "name": "conversation-07-hindi-lfm-native.wav",
+    "seconds": 23.613333333333333,
+    "sample_rate": 24000,
+    "bytes": 1133484,
+    "sha256": "12c748b64bbd426299597327eac78ebf5d81c66e5956fc9c7fb40f18c9033cf9"
+  },
+  {
+    "name": "conversation-07-hindi-mythos-english-relay.wav",
+    "seconds": 10.373333333333333,
+    "sample_rate": 24000,
+    "bytes": 497964,
+    "sha256": "2a1a36b84732c341a507327911e252a5929981078fbb8e1956317cdb6158a540"
+  },
+  {
+    "name": "conversation-07-hindi-mythos-native.wav",
+    "seconds": 21.773333333333333,
+    "sample_rate": 24000,
+    "bytes": 1045164,
+    "sha256": "b60e6925cb9ea3b48d6b7094652bd1b979ddb9b729caa9a247b084dac8e585bb"
+  },
+  {
+    "name": "conversation-08-bengali-base-english-relay.wav",
+    "seconds": 7.413333333333333,
+    "sample_rate": 24000,
+    "bytes": 355884,
+    "sha256": "587c6202286cd4bea320aa8deb871e3089884fb3787da14ea7454fed4f14c7ec"
+  },
+  {
+    "name": "conversation-08-bengali-base-native.wav",
+    "seconds": 19.085333333333335,
+    "sample_rate": 24000,
+    "bytes": 916140,
+    "sha256": "cfe0bbee604fa995ff3afd4c41a545451110279075c081e4f47ec91ad0d4090a"
+  },
+  {
+    "name": "conversation-08-bengali-lfm-english-relay.wav",
+    "seconds": 13.093333333333334,
+    "sample_rate": 24000,
+    "bytes": 628524,
+    "sha256": "b2932ac1129ee49fc3c69848555fe226f0981a9c53fae476e8baf9f0e496aa00"
+  },
+  {
+    "name": "conversation-08-bengali-lfm-native-relay.wav",
+    "seconds": 21.313333333333333,
+    "sample_rate": 24000,
+    "bytes": 1023084,
+    "sha256": "9a878503d64613fc7a51a650bd4516e9bcb5139e5a0b0b27ba8cf473432c39c1"
+  },
+  {
+    "name": "conversation-08-bengali-lfm-native.wav",
+    "seconds": 24.685333333333332,
+    "sample_rate": 24000,
+    "bytes": 1184940,
+    "sha256": "27de30d21def4a44861414b3b0e4afaac9f6995c3f2cf77b1422330a1a4e58ba"
+  },
+  {
+    "name": "conversation-08-bengali-mythos-english-relay.wav",
+    "seconds": 7.413333333333333,
+    "sample_rate": 24000,
+    "bytes": 355884,
+    "sha256": "1c0221cad8a8f8765369d43910afc5f11107090b35482c2de6ac945fc7de4a83"
+  },
+  {
+    "name": "conversation-08-bengali-mythos-native.wav",
+    "seconds": 21.709333333333333,
+    "sample_rate": 24000,
+    "bytes": 1042092,
+    "sha256": "68d070c276085de279f480dea8026fb02f1ed8c07a75a12d6b6cdc043a249c57"
+  },
+  {
+    "name": "conversation-09-spanish-base-english-relay.wav",
+    "seconds": 10.613333333333333,
+    "sample_rate": 24000,
+    "bytes": 509484,
+    "sha256": "ff1f1d48d042c6145bbb205f6c35d73dc4d42839874a320df8f8b86034d2ffc6"
+  },
+  {
+    "name": "conversation-09-spanish-base-native.wav",
+    "seconds": 21.901333333333334,
+    "sample_rate": 24000,
+    "bytes": 1051308,
+    "sha256": "3e46e10f0fec64c40cc154d46da97564f91a5c811f6b009f7cafd2d832d71ac0"
+  },
+  {
+    "name": "conversation-09-spanish-lfm-english-relay.wav",
+    "seconds": 13.733333333333333,
+    "sample_rate": 24000,
+    "bytes": 659244,
+    "sha256": "f08970c8aae69fb9c84d579a48fb6ba116e48750668bfaa4f2168d0a718b2e4d"
+  },
+  {
+    "name": "conversation-09-spanish-lfm-native-relay.wav",
+    "seconds": 15.301333333333334,
+    "sample_rate": 24000,
+    "bytes": 734508,
+    "sha256": "8aeb642a6875f8c1b72062da1b5232fbc550e6b420076c65792fcce50c84c233"
+  },
+  {
+    "name": "conversation-09-spanish-lfm-native.wav",
+    "seconds": 22.941333333333333,
+    "sample_rate": 24000,
+    "bytes": 1101228,
+    "sha256": "137baf3122102e461c58a0518608f48ce01cd2cc0c798e31b4bd8b890a943077"
+  },
+  {
+    "name": "conversation-09-spanish-mythos-english-relay.wav",
+    "seconds": 9.973333333333333,
+    "sample_rate": 24000,
+    "bytes": 478764,
+    "sha256": "0291b1dec5b996718c4e91826d18b1842177226ffc476d691a26abc6d6bc107d"
+  },
+  {
+    "name": "conversation-09-spanish-mythos-native.wav",
+    "seconds": 31.117333333333335,
+    "sample_rate": 24000,
+    "bytes": 1493676,
+    "sha256": "8c98764ff37f8be06f59e7e7a3bffed84ec421d4de3cb5f225f9b2fbc2a4b0cf"
+  },
+  {
+    "name": "conversation-10-french-base-english-relay.wav",
+    "seconds": 13.613333333333333,
+    "sample_rate": 24000,
+    "bytes": 653484,
+    "sha256": "ea0d8a97a7a54ae9cfd0cad6b5f190d175cc0352f1efb9ff19f1eb18041b909a"
+  },
+  {
+    "name": "conversation-10-french-base-native.wav",
+    "seconds": 14.301333333333334,
+    "sample_rate": 24000,
+    "bytes": 686508,
+    "sha256": "c4e1ca3e245bb992f820478b3f64a62230d324fe7002a7df60b2110ac57a15e5"
+  },
+  {
+    "name": "conversation-10-french-lfm-english-relay.wav",
+    "seconds": 19.213333333333335,
+    "sample_rate": 24000,
+    "bytes": 922284,
+    "sha256": "53c752ee63bed3084b379cfdc932ecc81cf920d1d4625a796ec9b8a8ee9f1f96"
+  },
+  {
+    "name": "conversation-10-french-lfm-native-relay.wav",
+    "seconds": 17.417333333333332,
+    "sample_rate": 24000,
+    "bytes": 836076,
+    "sha256": "010fedd638e357b9a19315c19fe5dd22bede8132981e4eb6e0aee676403af2ce"
+  },
+  {
+    "name": "conversation-10-french-lfm-native.wav",
+    "seconds": 22.829333333333334,
+    "sample_rate": 24000,
+    "bytes": 1095852,
+    "sha256": "110f0329c6e68e54520fa2b506549740a44d639e2a82d4ef19c391ce1749411d"
+  },
+  {
+    "name": "conversation-10-french-mythos-english-relay.wav",
+    "seconds": 13.613333333333333,
+    "sample_rate": 24000,
+    "bytes": 653484,
+    "sha256": "728dc748291a78286d316ac7bc758542dcaa59706278d679672ed584d6b50e06"
+  },
+  {
+    "name": "conversation-10-french-mythos-native.wav",
+    "seconds": 24.397333333333332,
+    "sample_rate": 24000,
+    "bytes": 1171116,
+    "sha256": "9bdf1bc82e48cbe4b574553939f5d284ed907546a2ab453cdf65a7e176bc8485"
+  },
+  {
+    "name": "input-01-support-t1.wav",
+    "seconds": 6.16,
+    "sample_rate": 16000,
+    "bytes": 197164,
+    "sha256": "2cbb5b9cb36ea12eddf426588ed50c17236d7da087304a62ef2890df1a149c8d"
+  },
+  {
+    "name": "input-02-precision-t1.wav",
+    "seconds": 7.92,
+    "sample_rate": 16000,
+    "bytes": 253484,
+    "sha256": "bf005b7b8b34cdc97f128d3834b6ad025ae800fed6cb61df8731eaa9a26a0da7"
+  },
+  {
+    "name": "input-03-horror-t1.wav",
+    "seconds": 9.44,
+    "sample_rate": 16000,
+    "bytes": 302124,
+    "sha256": "350782329932cf16386a9333955fd674106743b2c3c2a21a83d3008bffd3427c"
+  },
+  {
+    "name": "input-04-reasoning-t1.wav",
+    "seconds": 7.68,
+    "sample_rate": 16000,
+    "bytes": 245804,
+    "sha256": "ca5baacc80859971aa607a1654b5cfd9d0ba4be525c2f9332abbd3d9cbeeb13d"
+  },
+  {
+    "name": "input-05-noisy-call-t1.wav",
+    "seconds": 6.96,
+    "sample_rate": 16000,
+    "bytes": 222764,
+    "sha256": "10867783d4d37f5111bf105515e5f9090d9981c018cdbaf29e0aadf453746fac"
+  },
+  {
+    "name": "input-06-memory-t1.wav",
+    "seconds": 5.12,
+    "sample_rate": 16000,
+    "bytes": 163884,
+    "sha256": "5c6906f7dc509eef02dd244ec0bddf601a35bbc5596ad29f15f9773553eba88b"
+  },
+  {
+    "name": "input-06-memory-t2.wav",
+    "seconds": 2.72,
+    "sample_rate": 16000,
+    "bytes": 87084,
+    "sha256": "7b05e54bc1f7c09c8b7e7dd5867f8921ef80db0810d415d272b0af843acdae97"
+  },
+  {
+    "name": "input-07-hindi-t1.wav",
+    "seconds": 7.68,
+    "sample_rate": 16000,
+    "bytes": 245804,
+    "sha256": "1053de66083a558b3cc84fda94142aa691db0fc65e9d20f90bbad2e4df57099d"
+  },
+  {
+    "name": "input-08-bengali-t1.wav",
+    "seconds": 10.32,
+    "sample_rate": 16000,
+    "bytes": 330284,
+    "sha256": "a9a62ed94d87ac432141deaa6e5b0bf42225132d90b6f670f42c9833fdd407fd"
+  },
+  {
+    "name": "input-09-spanish-t1.wav",
+    "seconds": 8.128,
+    "sample_rate": 16000,
+    "bytes": 260140,
+    "sha256": "f1d8263542d4691dfb33011a9211eb93ea94253b2464511958a9e5db62071505"
+  },
+  {
+    "name": "input-10-french-t1.wav",
+    "seconds": 9.744,
+    "sample_rate": 16000,
+    "bytes": 311852,
+    "sha256": "04993259cbf9431670ad286053ed792501388214543dc3ab1f858ee025965d29"
+  },
+  {
+    "name": "reply-tts-mms-ben-08-bengali-t1-base-actual.wav",
+    "seconds": 8.432,
+    "sample_rate": 16000,
+    "bytes": 269868,
+    "sha256": "4477d53316916aef6556f20457e874773b4b8ee7634d677c9de657d18965b5fc"
+  },
+  {
+    "name": "reply-tts-mms-ben-08-bengali-t1-lfm-actual.wav",
+    "seconds": 14.032,
+    "sample_rate": 16000,
+    "bytes": 449068,
+    "sha256": "ad925154cea8e436392135442ba7095fb59499ec120816f8aed33c0cad7b8760"
+  },
+  {
+    "name": "reply-tts-mms-ben-08-bengali-t1-mythos-actual.wav",
+    "seconds": 11.056,
+    "sample_rate": 16000,
+    "bytes": 353836,
+    "sha256": "7a1c4729487124f09abf44950267c669db92e5c9740f37140a202c73eb8c93bf"
+  },
+  {
+    "name": "reply-tts-mms-fra-10-french-t1-base-actual.wav",
+    "seconds": 4.224,
+    "sample_rate": 16000,
+    "bytes": 135212,
+    "sha256": "575fe6e6adac75ee8a5752af39201db519052147847508f5572bf50f0281c437"
+  },
+  {
+    "name": "reply-tts-mms-fra-10-french-t1-lfm-actual.wav",
+    "seconds": 12.752,
+    "sample_rate": 16000,
+    "bytes": 408108,
+    "sha256": "3638b1f31446b3a51d7edfebf0c6bff5b7225bf74167c75a28e3847d272398e2"
+  },
+  {
+    "name": "reply-tts-mms-fra-10-french-t1-mythos-actual.wav",
+    "seconds": 14.32,
+    "sample_rate": 16000,
+    "bytes": 458284,
+    "sha256": "9d12258abc28eeb22dadb8c864abe87b83833884bdc84d12ab3f7d4a429aea30"
+  },
+  {
+    "name": "reply-tts-mms-spa-09-spanish-t1-base-actual.wav",
+    "seconds": 13.44,
+    "sample_rate": 16000,
+    "bytes": 430124,
+    "sha256": "827732c723e1934729eeabc9548c106fa9101f541815ba37a893a58539010bd5"
+  },
+  {
+    "name": "reply-tts-mms-spa-09-spanish-t1-lfm-actual.wav",
+    "seconds": 14.48,
+    "sample_rate": 16000,
+    "bytes": 463404,
+    "sha256": "1854f4b68269bdf2e8d1a831720faab90b01dad71b186a73bab04657a3429596"
+  },
+  {
+    "name": "reply-tts-mms-spa-09-spanish-t1-mythos-actual.wav",
+    "seconds": 22.656,
+    "sample_rate": 16000,
+    "bytes": 725036,
+    "sha256": "adaa3f49f014da4a51852831fc54aa5b4ec32d2431cc3be9df1117a7285e288f"
+  },
+  {
+    "name": "reply-tts-phonon40-01-support-t1-base-actual.wav",
+    "seconds": 10.88,
+    "sample_rate": 24000,
+    "bytes": 522284,
+    "sha256": "d247e36f17d5be73ac1c80302bfdd8f519943c2d52ad1c6398401ad567b57d24"
+  },
+  {
+    "name": "reply-tts-phonon40-01-support-t1-lfm-actual.wav",
+    "seconds": 15.84,
+    "sample_rate": 24000,
+    "bytes": 760364,
+    "sha256": "228b5213e7f3685da96842f422fa92708bf35de74e87ba9123158becec68c1c3"
+  },
+  {
+    "name": "reply-tts-phonon40-01-support-t1-mythos-actual.wav",
+    "seconds": 18.08,
+    "sample_rate": 24000,
+    "bytes": 867884,
+    "sha256": "6b89c79f54f42a4ecab792809d08d9839c5953324b04daad53ed7bc4687b2633"
+  },
+  {
+    "name": "reply-tts-phonon40-02-precision-t1-base-actual.wav",
+    "seconds": 9.92,
+    "sample_rate": 24000,
+    "bytes": 476204,
+    "sha256": "df5a0ac33e8a90bac7709b10b6014504d23819d1d5cfcb03061eda23e920129e"
+  },
+  {
+    "name": "reply-tts-phonon40-02-precision-t1-lfm-actual.wav",
+    "seconds": 10.64,
+    "sample_rate": 24000,
+    "bytes": 510764,
+    "sha256": "14b93b5f61aead1c7ac643ae426cc197da3b4599ceb212dcba65250d4e9dc917"
+  },
+  {
+    "name": "reply-tts-phonon40-02-precision-t1-mythos-actual.wav",
+    "seconds": 4.8,
+    "sample_rate": 24000,
+    "bytes": 230444,
+    "sha256": "a0c6d98823f53955d8db8f460c7533cc417690d5600ee32ea3c1e921867e0cff"
+  },
+  {
+    "name": "reply-tts-phonon40-03-horror-t1-base-actual.wav",
+    "seconds": 9.6,
+    "sample_rate": 24000,
+    "bytes": 460844,
+    "sha256": "d7e993cb1ea4f30657df151c80b789225c749be827befbc2f144a288ed2f5207"
+  },
+  {
+    "name": "reply-tts-phonon40-03-horror-t1-lfm-actual.wav",
+    "seconds": 12.8,
+    "sample_rate": 24000,
+    "bytes": 614444,
+    "sha256": "bb399838c9b7df7b59559734cbed89c6afd110ee62a77027018273de06043ddd"
+  },
+  {
+    "name": "reply-tts-phonon40-03-horror-t1-mythos-actual.wav",
+    "seconds": 6.96,
+    "sample_rate": 24000,
+    "bytes": 334124,
+    "sha256": "bce842185f3dc3aa8ddf0c43a51ec6f132d9c0edf35436a63718550a258a6bda"
+  },
+  {
+    "name": "reply-tts-phonon40-04-reasoning-t1-base-actual.wav",
+    "seconds": 3.28,
+    "sample_rate": 24000,
+    "bytes": 157484,
+    "sha256": "7bd3a764dda784cb86ff1577f70ad77602a2824626f402d6a4f94aafa252e06d"
+  },
+  {
+    "name": "reply-tts-phonon40-04-reasoning-t1-lfm-actual.wav",
+    "seconds": 8.16,
+    "sample_rate": 24000,
+    "bytes": 391724,
+    "sha256": "883b0d00212efe2305edf968a522c85a2a41100b2ff436aeb7e2dccb9ab38b3e"
+  },
+  {
+    "name": "reply-tts-phonon40-04-reasoning-t1-mythos-actual.wav",
+    "seconds": 8.96,
+    "sample_rate": 24000,
+    "bytes": 430124,
+    "sha256": "0c750ffa5c2f95e7e90f7cf8e69f09119712ed5249621dd079d8f9ea60d5cd4e"
+  },
+  {
+    "name": "reply-tts-phonon40-05-noisy-call-t1-base-actual.wav",
+    "seconds": 3.36,
+    "sample_rate": 24000,
+    "bytes": 161324,
+    "sha256": "6fe496949b2af02427a8238d06d8b9077d1b4df273fc5b5d464b0fcdad961347"
+  },
+  {
+    "name": "reply-tts-phonon40-05-noisy-call-t1-lfm-actual.wav",
+    "seconds": 5.52,
+    "sample_rate": 24000,
+    "bytes": 265004,
+    "sha256": "0a76684e4752e1c16870252302dc3b1125148ecef5d47bef9ba1d124f2296d43"
+  },
+  {
+    "name": "reply-tts-phonon40-05-noisy-call-t1-mythos-actual.wav",
+    "seconds": 3.92,
+    "sample_rate": 24000,
+    "bytes": 188204,
+    "sha256": "2547edd59fb903fd28bd0d1ac563996ef77dba02b0d00f3d31762ee36b2f0d86"
+  },
+  {
+    "name": "reply-tts-phonon40-06-memory-t1-base-actual.wav",
+    "seconds": 4.48,
+    "sample_rate": 24000,
+    "bytes": 215084,
+    "sha256": "e07ec009a9fa5f04542b7492a0db9f028adc468c335cf88a9edfefb451a205ea"
+  },
+  {
+    "name": "reply-tts-phonon40-06-memory-t1-lfm-actual.wav",
+    "seconds": 6.56,
+    "sample_rate": 24000,
+    "bytes": 314924,
+    "sha256": "4b2cfd8e97d15a51f8e5bd218398f812d2d3424da6c70d49ac0face03ab76ff6"
+  },
+  {
+    "name": "reply-tts-phonon40-06-memory-t1-mythos-actual.wav",
+    "seconds": 4.4,
+    "sample_rate": 24000,
+    "bytes": 211244,
+    "sha256": "0c695c61ae05361f3b2e150513512c9cbef21f7919d25f6f0eb411c0314c25c0"
+  },
+  {
+    "name": "reply-tts-phonon40-06-memory-t2-base-actual.wav",
+    "seconds": 4.4,
+    "sample_rate": 24000,
+    "bytes": 211244,
+    "sha256": "35aead9db85c5b3faf02a891c378aad3874e72412100f1ce0dad49786037a5c2"
+  },
+  {
+    "name": "reply-tts-phonon40-06-memory-t2-lfm-actual.wav",
+    "seconds": 4.48,
+    "sample_rate": 24000,
+    "bytes": 215084,
+    "sha256": "d23c6f6977a369f453dbd1317f28a445f88049e7001b7d028d7bfa9b268a62fd"
+  },
+  {
+    "name": "reply-tts-phonon40-06-memory-t2-mythos-actual.wav",
+    "seconds": 3.2,
+    "sample_rate": 24000,
+    "bytes": 153644,
+    "sha256": "d09f8799c28eb5fc89cd6a11369f00af81f77d23ca3d766aa9010e450febd440"
+  },
+  {
+    "name": "reply-tts-phonon40-07-hindi-t1-base-relay.wav",
+    "seconds": 3.44,
+    "sample_rate": 24000,
+    "bytes": 165164,
+    "sha256": "e9fccc1f428440dc802a88f93f6bdd41c0b66f23c2b344b31034a5352f138b0d"
+  },
+  {
+    "name": "reply-tts-phonon40-07-hindi-t1-lfm-relay.wav",
+    "seconds": 5.36,
+    "sample_rate": 24000,
+    "bytes": 257324,
+    "sha256": "f65a2685f19d2a1513f973a71461cb1affa676ca0c5847151a36d22afe2735f9"
+  },
+  {
+    "name": "reply-tts-phonon40-07-hindi-t1-mythos-relay.wav",
+    "seconds": 3.44,
+    "sample_rate": 24000,
+    "bytes": 165164,
+    "sha256": "c32fef26f54859b7e952175fe11e17f30cab09ca1a1e463fdd83351b429a5d41"
+  },
+  {
+    "name": "reply-tts-phonon40-08-bengali-t1-base-relay.wav",
+    "seconds": 1.84,
+    "sample_rate": 24000,
+    "bytes": 88364,
+    "sha256": "38fcb6edee72aef7f85f927c18653c6646a65b95676e8c130b9fa38f9a9da7db"
+  },
+  {
+    "name": "reply-tts-phonon40-08-bengali-t1-lfm-relay.wav",
+    "seconds": 7.52,
+    "sample_rate": 24000,
+    "bytes": 361004,
+    "sha256": "58622f458cd19e18de8cffbc9646ed075f1a6f2a19f731c7c5c786bc6ae2cd76"
+  },
+  {
+    "name": "reply-tts-phonon40-08-bengali-t1-mythos-relay.wav",
+    "seconds": 1.84,
+    "sample_rate": 24000,
+    "bytes": 88364,
+    "sha256": "a87ed09a3664ae6332fd6f9be04a17fd87e02ed2c4128ccdcb15618ad720e108"
+  },
+  {
+    "name": "reply-tts-phonon40-09-spanish-t1-base-relay.wav",
+    "seconds": 5.28,
+    "sample_rate": 24000,
+    "bytes": 253484,
+    "sha256": "03558a4d63e8f6e03f51422ef2b2cca98f64b0f476d9673b0bfc2b2cce14d76a"
+  },
+  {
+    "name": "reply-tts-phonon40-09-spanish-t1-lfm-relay.wav",
+    "seconds": 8.4,
+    "sample_rate": 24000,
+    "bytes": 403244,
+    "sha256": "61c44b75d5c5228e7d81ba0ce58e1ce2df77a1fbd3c6f9d374b502342e194db5"
+  },
+  {
+    "name": "reply-tts-phonon40-09-spanish-t1-mythos-relay.wav",
+    "seconds": 4.64,
+    "sample_rate": 24000,
+    "bytes": 222764,
+    "sha256": "53d7b3e5e7e7cb15361e78f5609fd4fc02b0b82b973063b5d1e81e3ea7af4ada"
+  },
+  {
+    "name": "reply-tts-phonon40-10-french-t1-base-relay.wav",
+    "seconds": 5.76,
+    "sample_rate": 24000,
+    "bytes": 276524,
+    "sha256": "f233a7dd2a02bbec9afef3096ddb64d26b7c0e05bf83ea0574036cee9bdf5079"
+  },
+  {
+    "name": "reply-tts-phonon40-10-french-t1-lfm-relay.wav",
+    "seconds": 11.36,
+    "sample_rate": 24000,
+    "bytes": 545324,
+    "sha256": "de1038b2594b42b52fa512fc14fa2113355c2a0bd7073189007d94dd886bf746"
+  },
+  {
+    "name": "reply-tts-phonon40-10-french-t1-mythos-relay.wav",
+    "seconds": 5.76,
+    "sample_rate": 24000,
+    "bytes": 276524,
+    "sha256": "5ee6351c74e36d6e808b9569a4fa1d9b40ad1bddd41bc78af0faaaa4e02fe3e7"
+  },
+  {
+    "name": "reply-tts-phonon40hi-07-hindi-t1-base-actual.wav",
+    "seconds": 4.48,
+    "sample_rate": 24000,
+    "bytes": 215084,
+    "sha256": "425e59e6c8d871abf3b8c6b956251f83b74e0b596b747e37e7a3f3b53c4c779b"
+  },
+  {
+    "name": "reply-tts-phonon40hi-07-hindi-t1-lfm-actual.wav",
+    "seconds": 15.6,
+    "sample_rate": 24000,
+    "bytes": 748844,
+    "sha256": "732e89781f5e802a69862b298355390f8c65fced14eacc0acf6af42320fd52d9"
+  },
+  {
+    "name": "reply-tts-phonon40hi-07-hindi-t1-mythos-actual.wav",
+    "seconds": 13.76,
+    "sample_rate": 24000,
+    "bytes": 660524,
+    "sha256": "db969f1d9e6a8eee0bbf7623a23d1651d3770afb6acd278758d0f6db785427bf"
+  },
+  {
+    "name": "translation-relay-reply-07-hindi-t1-lfm-hin.wav",
+    "seconds": 5.9,
+    "sample_rate": 16000,
+    "bytes": 188844,
+    "sha256": "65567ad789cb072254ad2b136c3f81da3f8cf0a555351ead218bebf658646fb8"
+  },
+  {
+    "name": "translation-relay-reply-08-bengali-t1-lfm-ben.wav",
+    "seconds": 10.66,
+    "sample_rate": 16000,
+    "bytes": 341164,
+    "sha256": "80ffb427eda5ab9e748bfc215d3c41f3cd957e5e06f10696add33229cec68ebf"
+  },
+  {
+    "name": "translation-relay-reply-09-spanish-t1-lfm-spa.wav",
+    "seconds": 6.84,
+    "sample_rate": 16000,
+    "bytes": 218924,
+    "sha256": "f6f6e0e260573b2e559a666497339973c1b5866c62f3246e77ec4bf1b02ac2b2"
+  },
+  {
+    "name": "translation-relay-reply-10-french-t1-lfm-fra.wav",
+    "seconds": 7.34,
+    "sample_rate": 16000,
+    "bytes": 234924,
+    "sha256": "3ebc6ef1ae606ca017a91f7e02293927d4cbd767d47ab3e94ef2109bfe94922c"
+  },
+  {
+    "name": "translation-reply-01-support-t1-lfm-hin.wav",
+    "seconds": 19.62,
+    "sample_rate": 16000,
+    "bytes": 627884,
+    "sha256": "7daafab69771ad55910177d0a0c483c592da48fb2cdf6428ac2dd01a54240183"
+  },
+  {
+    "name": "translation-reply-02-precision-t1-lfm-ben.wav",
+    "seconds": 4.5,
+    "sample_rate": 16000,
+    "bytes": 144044,
+    "sha256": "1516722ff9938799775a51279dda3e5b4477157b9a1075a66c84f45859798d3e"
+  },
+  {
+    "name": "translation-reply-03-horror-t1-lfm-hin.wav",
+    "seconds": 10.88,
+    "sample_rate": 16000,
+    "bytes": 348204,
+    "sha256": "31ccfaf30b40df495c8709100f41e5f5a97948d1e05766e0d3b066b2f20ca5c2"
+  },
+  {
+    "name": "translation-reply-04-reasoning-t1-lfm-ben.wav",
+    "seconds": 5.42,
+    "sample_rate": 16000,
+    "bytes": 173484,
+    "sha256": "8cdbdc07d5d63884eff054c671c520e9cfbb6734b6ba18c6c842acee9d60be97"
+  },
+  {
+    "name": "translation-reply-05-noisy-call-t1-lfm-hin.wav",
+    "seconds": 5.5,
+    "sample_rate": 16000,
+    "bytes": 176044,
+    "sha256": "e7587bdf72f063af90ce5ba07d481ca0e0ca3c6a9c14514322ee72219cc07fb2"
+  },
+  {
+    "name": "translation-reply-06-memory-t1-lfm-ben.wav",
+    "seconds": 6.16,
+    "sample_rate": 16000,
+    "bytes": 197164,
+    "sha256": "8f3f8f8eeab7e1326032f3f8f85bef579844bd063a75ab5f5cc5fdecdcbad9b4"
+  },
+  {
+    "name": "translation-reply-06-memory-t2-lfm-ben.wav",
+    "seconds": 5.68,
+    "sample_rate": 16000,
+    "bytes": 181804,
+    "sha256": "d12739607bda731c8aa56b4beaef38342edca061be4b956222da54678a6c333f"
+  },
+  {
+    "name": "translation-s2st-01-support-t1-direct-hin.wav",
+    "seconds": 6.76,
+    "sample_rate": 16000,
+    "bytes": 216364,
+    "sha256": "a348595d41801fc7f085b83295e9862e950d15a10158ca9cdd17f57fa3825c2d"
+  },
+  {
+    "name": "translation-s2st-02-precision-t1-direct-ben.wav",
+    "seconds": 5.7,
+    "sample_rate": 16000,
+    "bytes": 182444,
+    "sha256": "493e7b0619229e8657d238b497ece02456103428b4c838fb862afc9e3d9e0af0"
+  },
+  {
+    "name": "translation-s2st-03-horror-t1-direct-hin.wav",
+    "seconds": 10.62,
+    "sample_rate": 16000,
+    "bytes": 339884,
+    "sha256": "a6fc096393b99619db41448c7f753eec3667e5d1cb68b179501b4edd23b2c3ac"
+  },
+  {
+    "name": "translation-s2st-04-reasoning-t1-direct-ben.wav",
+    "seconds": 7.46,
+    "sample_rate": 16000,
+    "bytes": 238764,
+    "sha256": "72b3ee18ef362c0df110abe7cadf214e0607aebcd8809aaba0a8ab90a358b8f5"
+  },
+  {
+    "name": "translation-s2st-05-noisy-call-t1-direct-hin.wav",
+    "seconds": 7.58,
+    "sample_rate": 16000,
+    "bytes": 242604,
+    "sha256": "cde9c8534e06bcc5e66bb538e69482892e0a1f7724852d97cc3982d231519d8f"
+  },
+  {
+    "name": "translation-s2st-06-memory-t1-direct-ben.wav",
+    "seconds": 6.1,
+    "sample_rate": 16000,
+    "bytes": 195244,
+    "sha256": "15064bbf595c12ad7cede9be0240eefb699209f6c3a4758f127b8f75fa5b9fc0"
+  },
+  {
+    "name": "translation-s2st-06-memory-t2-direct-ben.wav",
+    "seconds": 2.56,
+    "sample_rate": 16000,
+    "bytes": 81964,
+    "sha256": "f083d8b70e2b379782f712f2e9b37ecf10c98d483ef08da8bee97469410516c1"
+  },
+  {
+    "name": "translation-s2st-07-hindi-t1-direct-eng.wav",
+    "seconds": 6.6,
+    "sample_rate": 16000,
+    "bytes": 211244,
+    "sha256": "a02629fc7f9e18ce3749f2efbb88ef901ddf633eba1fc14e9d34dd1ce9ef43d3"
+  },
+  {
+    "name": "translation-s2st-08-bengali-t1-direct-eng.wav",
+    "seconds": 5.24,
+    "sample_rate": 16000,
+    "bytes": 167724,
+    "sha256": "c7f654223649bb263b6031e2db62d9c02c597b85e107f514c1765fe81841c10f"
+  },
+  {
+    "name": "translation-s2st-09-spanish-t1-direct-eng.wav",
+    "seconds": 5.0,
+    "sample_rate": 16000,
+    "bytes": 160044,
+    "sha256": "9cac225b2236d53ace0ef1975359f6a71c19ed86636bef9799a56c55e45f308e"
+  },
+  {
+    "name": "translation-s2st-10-french-t1-direct-eng.wav",
+    "seconds": 7.52,
+    "sample_rate": 16000,
+    "bytes": 240684,
+    "sha256": "01498800fa6f89a153d8354cf984a373276260f1ce1e2ce13948e24a0261be1e"
+  },
+  {
+    "name": "tts-breeze-q4_k-01-support-t1.wav",
+    "seconds": 6.56,
+    "sample_rate": 24000,
+    "bytes": 314924,
+    "sha256": "bc8ef4bd24f2bef0acdabcc39dcc04b90be931e51835e6cc9a757f9eb611b9a8"
+  },
+  {
+    "name": "tts-breeze-q4_k-02-precision-short.wav",
+    "seconds": 2.16,
+    "sample_rate": 24000,
+    "bytes": 103724,
+    "sha256": "efe22bf355f29d22364e1572c1faa82daa916483fd92c1e5cd26176ab5a36be7"
+  },
+  {
+    "name": "tts-breeze-q4_k-03-horror-short.wav",
+    "seconds": 2.32,
+    "sample_rate": 24000,
+    "bytes": 111404,
+    "sha256": "b16a51fa10cd4f37565bff8f10e8506849e3ae2e534a9b8b1b4ac18ff3370599"
+  },
+  {
+    "name": "tts-breeze-q4_k-11-mandarin-probe-t1.wav",
+    "seconds": 2.8,
+    "sample_rate": 24000,
+    "bytes": 134444,
+    "sha256": "75dcd26e6956c9cc73d4081f7239aa61119edfb973090e814a9a7e7982de24c7"
+  },
+  {
+    "name": "tts-flite-01-support-t1.wav",
+    "seconds": 6.405,
+    "sample_rate": 16000,
+    "bytes": 205004,
+    "sha256": "3439da79178abad896894763122a4bbda4346becd4e33e247d2486e6dd5c8cfb"
+  },
+  {
+    "name": "tts-flite-02-precision-t1.wav",
+    "seconds": 8.715,
+    "sample_rate": 16000,
+    "bytes": 278924,
+    "sha256": "7dd2a7f5db0bac45c320a80df5e7664fcf1ba8510842877e8eaf23e9f4f42a8d"
+  },
+  {
+    "name": "tts-flite-03-horror-t1.wav",
+    "seconds": 10.06,
+    "sample_rate": 16000,
+    "bytes": 321964,
+    "sha256": "46b2a51eb63d91cd734899e6cdb532933e524489493518527c46191cdd1408c9"
+  },
+  {
+    "name": "tts-flite-04-reasoning-t1.wav",
+    "seconds": 7.85,
+    "sample_rate": 16000,
+    "bytes": 251244,
+    "sha256": "0029d8aa3a4d5cf09e71dc3d1c5ba8b68453451fbfdfc796a98038434e4e3b87"
+  },
+  {
+    "name": "tts-flite-05-noisy-call-t1.wav",
+    "seconds": 7.54,
+    "sample_rate": 16000,
+    "bytes": 241324,
+    "sha256": "46ee52b81f3afdab209eda7d9155a7cf2ed1cf6079bf4b8b1e5ead007adc272f"
+  },
+  {
+    "name": "tts-flite-06-memory-t1.wav",
+    "seconds": 5.745,
+    "sample_rate": 16000,
+    "bytes": 183884,
+    "sha256": "2faf18e80564a64c28ab8422d0e9a0e6a7906aad8fef4062307ae1b54e79c613"
+  },
+  {
+    "name": "tts-flite-06-memory-t2.wav",
+    "seconds": 2.855,
+    "sample_rate": 16000,
+    "bytes": 91404,
+    "sha256": "5a857a497cea662cd66a2717562ce7f58e43647615dda3d805e7be96acca607d"
+  },
+  {
+    "name": "tts-mms-ben-08-bengali-t1.wav",
+    "seconds": 10.32,
+    "sample_rate": 16000,
+    "bytes": 330284,
+    "sha256": "a9a62ed94d87ac432141deaa6e5b0bf42225132d90b6f670f42c9833fdd407fd"
+  },
+  {
+    "name": "tts-mms-fra-10-french-t1.wav",
+    "seconds": 9.744,
+    "sample_rate": 16000,
+    "bytes": 311852,
+    "sha256": "04993259cbf9431670ad286053ed792501388214543dc3ab1f858ee025965d29"
+  },
+  {
+    "name": "tts-mms-hin-07-hindi-t1.wav",
+    "seconds": 9.904,
+    "sample_rate": 16000,
+    "bytes": 316972,
+    "sha256": "820186f1bb6ceb3c54bd4a8b33a6f08e1fd91df5774568e8bb9351917de39466"
+  },
+  {
+    "name": "tts-mms-spa-09-spanish-t1.wav",
+    "seconds": 8.128,
+    "sample_rate": 16000,
+    "bytes": 260140,
+    "sha256": "f1d8263542d4691dfb33011a9211eb93ea94253b2464511958a9e5db62071505"
+  },
+  {
+    "name": "tts-phonon31-01-support-t1.wav",
+    "seconds": 6.08,
+    "sample_rate": 24000,
+    "bytes": 291884,
+    "sha256": "f9746da41488b5784d80f221f790c3461621019cb259fe8929cfea1e6a15c2e6"
+  },
+  {
+    "name": "tts-phonon31-02-precision-t1.wav",
+    "seconds": 7.92,
+    "sample_rate": 24000,
+    "bytes": 380204,
+    "sha256": "f043abcd8c325333004725c900cd434e5ef55d82aac2469c9b21bb972a1c1c3d"
+  },
+  {
+    "name": "tts-phonon31-03-horror-t1.wav",
+    "seconds": 9.52,
+    "sample_rate": 24000,
+    "bytes": 457004,
+    "sha256": "502be9885d03f9491206a18f9cad555313299fa451861c3c243c268b623b7dd8"
+  },
+  {
+    "name": "tts-phonon31-04-reasoning-t1.wav",
+    "seconds": 7.68,
+    "sample_rate": 24000,
+    "bytes": 368684,
+    "sha256": "dbd9766682a198d0b7896cf6cdbf51d4e39c653de71273c82496791e9fef4185"
+  },
+  {
+    "name": "tts-phonon31-05-noisy-call-t1.wav",
+    "seconds": 6.72,
+    "sample_rate": 24000,
+    "bytes": 322604,
+    "sha256": "a14009666ea4cdb4ef8932a73d16c1481f85723a343b55640d4b490c95d08bf4"
+  },
+  {
+    "name": "tts-phonon31-06-memory-t1.wav",
+    "seconds": 5.12,
+    "sample_rate": 24000,
+    "bytes": 245804,
+    "sha256": "809facf54dac18b2f78db4b700edc72487cc087f0c2013f0488bc07f70bba2af"
+  },
+  {
+    "name": "tts-phonon31-06-memory-t2.wav",
+    "seconds": 2.72,
+    "sample_rate": 24000,
+    "bytes": 130604,
+    "sha256": "286f7ab9c6347f1e5e63a4e4e805af4c2951d9ba35b2b71b3eba7fd67a0fe46d"
+  },
+  {
+    "name": "tts-phonon40-01-support-t1.wav",
+    "seconds": 6.16,
+    "sample_rate": 24000,
+    "bytes": 295724,
+    "sha256": "28b37e6f7d20467b01d584eef27746d5ae1a7ae251ad9097bbd940dc32168408"
+  },
+  {
+    "name": "tts-phonon40-02-precision-t1.wav",
+    "seconds": 7.92,
+    "sample_rate": 24000,
+    "bytes": 380204,
+    "sha256": "68d5008325f938771cd8e366136dcd9e5f3ea406dcf2fcc8698b32df7064aafb"
+  },
+  {
+    "name": "tts-phonon40-03-horror-t1.wav",
+    "seconds": 9.44,
+    "sample_rate": 24000,
+    "bytes": 453164,
+    "sha256": "bfbae92c0afab9b9785f42f322722d7b9d707e7c41c8bc062d84deb9f3c727e4"
+  },
+  {
+    "name": "tts-phonon40-04-reasoning-t1.wav",
+    "seconds": 7.68,
+    "sample_rate": 24000,
+    "bytes": 368684,
+    "sha256": "178d008a8452b767f133da991b91bb8fd02e0515ec9796ad2c7f0a4081dff710"
+  },
+  {
+    "name": "tts-phonon40-05-noisy-call-t1.wav",
+    "seconds": 6.96,
+    "sample_rate": 24000,
+    "bytes": 334124,
+    "sha256": "3e289e044221ad088be48099a51f288a193222edd538ca785d961a6061cc20b1"
+  },
+  {
+    "name": "tts-phonon40-06-memory-t1.wav",
+    "seconds": 5.12,
+    "sample_rate": 24000,
+    "bytes": 245804,
+    "sha256": "ebf0273f3ed7bb54a8a1ae067750f56c75cec0404eb200d4e2de3f6a63633d09"
+  },
+  {
+    "name": "tts-phonon40-06-memory-t2.wav",
+    "seconds": 2.72,
+    "sample_rate": 24000,
+    "bytes": 130604,
+    "sha256": "b8065993949e4cae5693da6eb6a8c747dc6c0b3fbed260a10d4785bbabe7e5a5"
+  },
+  {
+    "name": "tts-phonon40-normalized-02-precision-t1.wav",
+    "seconds": 10.4,
+    "sample_rate": 24000,
+    "bytes": 499244,
+    "sha256": "ee9bb375b6d538f0c5ac15c4e4010eec3210fb47a93b0878764673d8064bc6fc"
+  },
+  {
+    "name": "tts-phonon40hi-07-hindi-t1.wav",
+    "seconds": 7.68,
+    "sample_rate": 24000,
+    "bytes": 368684,
+    "sha256": "c465a1d099b33315db75dbefb9f753c1c725d627a6bf7601d598431a0a2c55cf"
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "en-dialogue-1",
+    "source_lang": "eng",
+    "role": "teacher",
+    "reference": "Good morning, Ravi. Can you meet me at the library at seven fifteen?",
+    "audio": "en-dialogue-1.wav",
+    "seconds": 4.56,
+    "tts_seconds": 1.8651604840000005,
+    "sha256": "8af8aaad3e899213f7bb5284ee758d313187d499b169cc8425fcc0bae6c4accd"
+  },
+  {
+    "id": "en-dialogue-2",
+    "source_lang": "eng",
+    "role": "student",
+    "reference": "Yes, I will bring three books. Please wait near the main entrance.",
+    "audio": "en-dialogue-2.wav",
+    "seconds": 3.76,
+    "tts_seconds": 1.3180417460000058,
+    "sha256": "6e7894bb9d531e279063436003f1b1902a1f7130b92ed2d40d99ef070300d777"
+  },
+  {
+    "id": "hin-native-1",
+    "source_lang": "hin",
+    "role": "user",
+    "reference": "नमस्ते, मेरा नाम आरव है और मेरा पसंदीदा रंग नीला है।",
+    "audio": "hin-native-1.wav",
+    "seconds": 4.0,
+    "sha256": "24f19471da30c1feed7ae7c88f6b1d3d70c909de959f3466502f19875df1dd48"
+  },
+  {
+    "id": "hin-native-2",
+    "source_lang": "hin",
+    "role": "user",
+    "reference": "समझाइए कि बारिश कैसे होती है।",
+    "audio": "hin-native-2.wav",
+    "seconds": 2.24,
+    "sha256": "ec3c5fcb4fefc6ec4de2a56558018c58ddcf0320bd77dc6039157d5a3664f82f"
+  },
+  {
+    "id": "hin-native-3",
+    "source_lang": "hin",
+    "role": "user",
+    "reference": "मेरा नाम और पसंदीदा रंग क्या था?",
+    "audio": "hin-native-3.wav",
+    "seconds": 2.32,
+    "sha256": "f612dd3f7fef943b7fe47c0a8cfbad6ff4cec98b87b41ea7bb4ef4ed3de2a75e"
+  },
+  {
+    "id": "ben-native-1",
+    "source_lang": "ben",
+    "role": "user",
+    "reference": "নমস্কার, আমার নাম আরিফ আর আমার প্রিয় রং নীল।",
+    "audio": "ben-native-1.wav",
+    "seconds": 4.656,
+    "sha256": "5a4e7fc693189f01c4250b7b259f3abf0e30ea0e91d5f442f016bc828802d44b"
+  },
+  {
+    "id": "ben-native-2",
+    "source_lang": "ben",
+    "role": "user",
+    "reference": "বৃষ্টি কীভাবে হয় সহজ করে বুঝিয়ে বলুন।",
+    "audio": "ben-native-2.wav",
+    "seconds": 4.352,
+    "sha256": "17f2d00a28dfb511d00ed337bfeb1993c557c1112f45db51c38eb97b951f948f"
+  },
+  {
+    "id": "ben-native-3",
+    "source_lang": "ben",
+    "role": "user",
+    "reference": "আমার নাম আর প্রিয় রং কী ছিল?",
+    "audio": "ben-native-3.wav",
+    "seconds": 2.864,
+    "sha256": "bcea916d7b1d7b91cf45a97bcc4a138e8aa67ee4d623400ad5c66acfb659b366"
+  }
+]

@@ -1,0 +1,90 @@
+{
+  "id": "01-english-hindi-science",
+  "natural_seconds": 143.02,
+  "tempo_factor": 1.1918333333333335,
+  "exact_seconds": 120.0,
+  "size": 3840078,
+  "sha256": "1539942252c90746c955dceffc58978ea92faabdbe8156d793bd438feb624906",
+  "timeline": [
+    {
+      "id": "01-english-hindi-science-1-source",
+      "start": 0.0,
+      "end": 6.779471402601033
+    },
+    {
+      "id": "01-english-hindi-science-1-direct",
+      "start": 7.115088798769402,
+      "end": 14.414767165431405
+    },
+    {
+      "id": "01-english-hindi-science-1-reply-en",
+      "start": 14.750384561599773,
+      "end": 25.758635155922246
+    },
+    {
+      "id": "01-english-hindi-science-1-reply-hi",
+      "start": 26.094252552090612,
+      "end": 37.87442315760033
+    },
+    {
+      "id": "01-english-hindi-science-2-source",
+      "start": 38.2100405537687,
+      "end": 45.39225283177178
+    },
+    {
+      "id": "01-english-hindi-science-2-direct",
+      "start": 45.727870227940144,
+      "end": 53.24569990211158
+    },
+    {
+      "id": "01-english-hindi-science-2-reply-en",
+      "start": 53.58131729827995,
+      "end": 59.75667738777792
+    },
+    {
+      "id": "01-english-hindi-science-2-reply-hi-fallback",
+      "start": 60.09229478394629,
+      "end": 63.83442875122359
+    },
+    {
+      "id": "01-english-hindi-science-3-source",
+      "start": 64.17004614739197,
+      "end": 69.20430708991749
+    },
+    {
+      "id": "01-english-hindi-science-3-direct",
+      "start": 69.53992448608585,
+      "end": 76.73891763389734
+    },
+    {
+      "id": "01-english-hindi-science-3-reply-en",
+      "start": 77.07453503006572,
+      "end": 84.05537687036777
+    },
+    {
+      "id": "01-english-hindi-science-3-reply-hi",
+      "start": 84.39099426653614,
+      "end": 92.61362047266115
+    },
+    {
+      "id": "01-english-hindi-science-4-source",
+      "start": 92.94923786882953,
+      "end": 99.12459795832748
+    },
+    {
+      "id": "01-english-hindi-science-4-direct",
+      "start": 99.46021535449586,
+      "end": 107.64927982100404
+    },
+    {
+      "id": "01-english-hindi-science-4-reply-en",
+      "start": 107.9848972171724,
+      "end": 114.16025730667037
+    },
+    {
+      "id": "01-english-hindi-science-4-reply-hi",
+      "start": 114.49587470283875,
+      "end": 119.99999999999999
+    }
+  ]
+}

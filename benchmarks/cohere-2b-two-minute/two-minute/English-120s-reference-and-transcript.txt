@@ -1,0 +1,25 @@
+COHERE TRANSCRIBE 2 (2B) - EXACT ENGLISH TEST
+Model revision: e7a14c47621a0b2f905fe22e42f601ac0e218201
+Input: English-120s-exact-input.wav; 120.00 seconds, mono 16 kHz PCM16.
+Source: two publisher FLEURS clips; not TTS. A = 10.02 sec, B = 25.68 sec.
+Sequence: A B A B A B A, then 2.88 seconds silence.
+Fixture IDs: en_us-1671__row_000110, en_us-1852__row_000300
+SHA256: e2619f1ebb7d37cc296ee33acbb6caaae392e722f1f716feea25bafd60b94193
+Runtime: BF16; CPU 8 inference threads, verbatim and explicit en, greedy, 4 chunks.
+Preprocessing: 1.240827s
+Generation: 100.672526s
+Total including decode: 101.914454s (excludes loading)
+WER: 15/210 = 7.142857%
+Peak RSS: 4739.22 MiB
+
+CLIP A REFERENCE (publisher)
+congress began funding the obscenity initiative in fiscal 2005 and specified that the fbi must devote 10 agents to adult pornography
+
+CLIP B REFERENCE (publisher)
+appropriate use of blogs can empower students to become more analytical and critical; through actively responding to internet materials students can define their positions in the context of others' writings as well as outline their own perspectives on particular issues oravec 2002
+
+FULL REFERENCE (verbatim stored)
+congress began funding the obscenity initiative in fiscal 2005 and specified that the fbi must devote 10 agents to adult pornography appropriate use of blogs can empower students to become more analytical and critical; through actively responding to internet materials students can define their positions in the context of others' writings as well as outline their own perspectives on particular issues oravec 2002 congress began funding the obscenity initiative in fiscal 2005 and specified that the fbi must devote 10 agents to adult pornography appropriate use of blogs can empower students to become more analytical and critical; through actively responding to internet materials students can define their positions in the context of others' writings as well as outline their own perspectives on particular issues oravec 2002 congress began funding the obscenity initiative in fiscal 2005 and specified that the fbi must devote 10 agents to adult pornography appropriate use of blogs can empower students to become more analytical and critical; through actively responding to internet materials students can define their positions in the context of others' writings as well as outline their own perspectives on particular issues oravec 2002 congress began funding the obscenity initiative in fiscal 2005 and specified that the fbi must devote 10 agents to adult pornography
+
+FULL MODEL OUTPUT (verbatim stored)
+Congress began funding the Obscenity Initiative in fiscal 2005 and specified that the FBI must devote 10 agents to adult pornography. Appropriate use of blogs can empower students to become more analytical and critical. Through actively responding to Internet materials, students can define their positions in the context of others, writing as well outline with their perspectives on particular issues. Proactive 2002. Congress began funding the Obscenity Initiative in fiscal 2005 and specified that the FBI must devote 10 agents to adult pornography. Appropriate use of blogs can empower students to become more analytical and critical. Through actively responding to internet materials, students can define their positions in the context of others. Writing as well outline With their perspectives on particular issues, Proactive 2002. Congress began funding the Obscenity Initiative in fiscal 2005 and specified that the FBI must devote 10 agents to adult pornography. Appropriate use of blogs can empower students to become more analytical and critical. Through actively responding to internet materials. Students can define their positions in the context of Others writing as well outline with their perspectives on particular issues. Octave 2002. Congress began funding the Obscenity Initiative in fiscal 2005 and specified that the FBI must devote 10 agents to adult pornography.

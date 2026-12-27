@@ -1,0 +1,273 @@
+{
+  "_id": "6b1fd62c89586e26318c45d1",
+  "id": "tencent/LIVoice-Simul-4B",
+  "private": false,
+  "pipeline_tag": "audio-to-audio",
+  "tags": [
+    "onnx",
+    "safetensors",
+    "streaming_si",
+    "simultaneous-translation",
+    "speech-to-speech-translation",
+    "streaming",
+    "audio-to-audio",
+    "multilingual",
+    "zh",
+    "en",
+    "ja",
+    "ko",
+    "arxiv:2612.26159",
+    "base_model:Qwen/Qwen3-0.6B",
+    "base_model:quantized:Qwen/Qwen3-0.6B",
+    "license:apache-2.0",
+    "region:us"
+  ],
+  "downloads": 371,
+  "likes": 31,
+  "modelId": "tencent/LIVoice-Simul-4B",
+  "author": "tencent",
+  "sha": "a132ea1882f9787da1471b8dc01e9df801d59fed",
+  "lastModified": "2026-12-17T09:22:49.000Z",
+  "gated": "auto",
+  "disabled": false,
+  "model-index": null,
+  "config": {
+    "architectures": [
+      "StreamingSIForConditionalGeneration"
+    ],
+    "model_type": "streaming_si",
+    "tokenizer_config": {
+      "bos_token": "<|im_start|>",
+      "eos_token": "<|im_end|>",
+      "unk_token": null,
+      "pad_token": "<|endoftext|>"
+    },
+    "chat_template_jinja": "{%- set image_count = namespace(value=0) %}\n{%- set video_count = namespace(value=0) %}\n{%- macro render_content(content, do_vision_count, is_system_content=false) %}\n    {%- if content is string %}\n        {{- content }}\n    {%- elif content is iterable and content is not mapping %}\n        {%- for item in content %}\n            {%- if 'image' in item or 'image_url' in item or item.type == 'image' %}\n                {%- if is_system_content %}\n                    {{- raise_exception('System message cannot contain images.') }}\n                {%- endif %}\n                {%- if do_vision_count %}\n                    {%- set image_count.value = image_count.value + 1 %}\n                {%- endif %}\n                {%- if add_vision_id %}\n                    {{- 'Picture ' ~ image_count.value ~ ': ' }}\n                {%- endif %}\n                {{- '<|vision_start|><|image_pad|><|vision_end|>' }}\n            {%- elif 'video' in item or item.type == 'video' %}\n                {%- if is_system_content %}\n                    {{- raise_exception('System message cannot contain videos.') }}\n                {%- endif %}\n                {%- if do_vision_count %}\n                    {%- set video_count.value = video_count.value + 1 %}\n                {%- endif %}\n                {%- if add_vision_id %}\n                    {{- 'Video ' ~ video_count.value ~ ': ' }}\n                {%- endif %}\n                {{- '<|vision_start|><|video_pad|><|vision_end|>' }}\n            {%- elif 'text' in item %}\n                {{- item.text }}\n            {%- else %}\n                {{- raise_exception('Unexpected item type in content.') }}\n            {%- endif %}\n        {%- endfor %}\n    {%- elif content is none or content is undefined %}\n        {{- '' }}\n    {%- else %}\n        {{- raise_exception('Unexpected content type.') }}\n    {%- endif %}\n{%- endmacro %}\n{%- if not messages %}\n    {{- raise_exception('No messages provided.') }}\n{%- endif %}\n{%- if tools and tools is iterable and tools is not mapping %}\n    {{- '<|im_start|>system\\n' }}\n    {{- \"# Tools\\n\\nYou have access to the following functions:\\n\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\" }}\n    {{- '\\n\\nIf you choose to call a function ONLY reply in the following format with NO suffix:\\n\\n<tool_call>\\n<function=example_function_name>\\n<parameter=example_parameter_1>\\nvalue_1\\n</parameter>\\n<parameter=example_parameter_2>\\nThis is the value for the second parameter\\nthat can span\\nmultiple lines\\n</parameter>\\n</function>\\n</tool_call>\\n\\n<IMPORTANT>\\nReminder:\\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\\n- Required parameters MUST be specified\\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\\n</IMPORTANT>' }}\n    {%- if messages[0].role == 'system' %}\n        {%- set content = render_content(messages[0].content, false, true)|trim %}\n        {%- if content %}\n            {{- '\\n\\n' + content }}\n        {%- endif %}\n    {%- endif %}\n    {{- '<|im_end|>\\n' }}\n{%- else %}\n    {%- if messages[0].role == 'system' %}\n        {%- set content = render_content(messages[0].content, false, true)|trim %}\n        {{- '<|im_start|>system\\n' + content + '<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- set ns = namespace(multi_step_tool=true, last_query_index=messages|length - 1) %}\n{%- for message in messages[::-1] %}\n    {%- set index = (messages|length - 1) - loop.index0 %}\n    {%- if ns.multi_step_tool and message.role == \"user\" %}\n        {%- set content = render_content(message.content, false)|trim %}\n        {%- if not(content.startswith('<tool_response>') and content.endswith('</tool_response>')) %}\n            {%- set ns.multi_step_tool = false %}\n            {%- set ns.last_query_index = index %}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if ns.multi_step_tool %}\n    {{- raise_exception('No user query found in messages.') }}\n{%- endif %}\n{%- for message in messages %}\n    {%- set content = render_content(message.content, true)|trim %}\n    {%- if message.role == \"system\" %}\n        {%- if not loop.first %}\n            {{- raise_exception('System message must be at the beginning.') }}\n        {%- endif %}\n    {%- elif message.role == \"user\" %}\n        {{- '<|im_start|>' + message.role + '\\n' + content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {%- set reasoning_content = '' %}\n        {%- if message.reasoning_content is string %}\n            {%- set reasoning_content = message.reasoning_content %}\n        {%- else %}\n            {%- if '</think>' in content %}\n                {%- set reasoning_content = content.split('</think>')[0].rstrip('\\n').split('<think>')[-1].lstrip('\\n') %}\n                {%- set content = content.split('</think>')[-1].lstrip('\\n') %}\n            {%- endif %}\n        {%- endif %}\n        {%- set reasoning_content = reasoning_content|trim %}\n        {%- if loop.index0 > ns.last_query_index %}\n            {{- '<|im_start|>' + message.role + '\\n<think>\\n' + reasoning_content + '\\n</think>\\n\\n' + content }}\n        {%- else %}\n            {{- '<|im_start|>' + message.role + '\\n' + content }}\n        {%- endif %}\n        {%- if message.tool_calls and message.tool_calls is iterable and message.tool_calls is not mapping %}\n            {%- for tool_call in message.tool_calls %}\n                {%- if tool_call.function is defined %}\n                    {%- set tool_call = tool_call.function %}\n                {%- endif %}\n                {%- if loop.first %}\n                    {%- if content|trim %}\n                        {{- '\\n\\n<tool_call>\\n<function=' + tool_call.name + '>\\n' }}\n                    {%- else %}\n                        {{- '<tool_call>\\n<function=' + tool_call.name + '>\\n' }}\n                    {%- endif %}\n                {%- else %}\n                    {{- '\\n<tool_call>\\n<function=' + tool_call.name + '>\\n' }}\n                {%- endif %}\n                {%- if tool_call.arguments is defined %}\n                    {%- for args_name, args_value in tool_call.arguments|items %}\n                        {{- '<parameter=' + args_name + '>\\n' }}\n                        {%- set args_value = args_value | tojson | safe if args_value is mapping or (args_value is sequence and args_value is not string) else args_value | string %}\n                        {{- args_value }}\n                        {{- '\\n</parameter>\\n' }}\n                    {%- endfor %}\n                {%- endif %}\n                {{- '</function>\\n</tool_call>' }}\n            {%- endfor %}\n        {%- endif %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if loop.previtem and loop.previtem.role != \"tool\" %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- content }}\n        {{- '\\n</tool_response>' }}\n        {%- if not loop.last and loop.nextitem.role != \"tool\" %}\n            {{- '<|im_end|>\\n' }}\n        {%- elif loop.last %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- else %}\n        {{- raise_exception('Unexpected message role.') }}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n    {%- if enable_thinking is defined and enable_thinking is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- else %}\n        {{- '<think>\\n' }}\n    {%- endif %}\n{%- endif %}"
+  },
+  "cardData": {
+    "language": [
+      "zh",
+      "en",
+      "ja",
+      "ko"
+    ],
+    "license": "apache-2.0",
+    "base_model": [
+      "Qwen/Qwen3.5-4B",
+      "Qwen/Qwen3-0.6B",
+      "mistralai/Voxtral-Mini-4B-Realtime-2602"
+    ],
+    "tags": [
+      "simultaneous-translation",
+      "speech-to-speech-translation",
+      "streaming",
+      "audio-to-audio",
+      "multilingual"
+    ],
+    "extra_gated_eu_disallowed": true
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "daeb6da20247c45dcdd04935e3159dde79eacf6f",
+      "size": 1773
+    },
+    {
+      "rfilename": "LICENSE",
+      "blobId": "caa24e9cbc6ef5a5726e564dd5ecede251aeb860",
+      "size": 11892
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "482913dc3a294771e6f853fb1e2d626f4a175e12",
+      "size": 12050
+    },
+    {
+      "rfilename": "README_ZH.md",
+      "blobId": "dda5a18f6fc85059d1e1dd68b4bdd59ebbb9441f",
+      "size": 10347
+    },
+    {
+      "rfilename": "added_tokens.json",
+      "blobId": "827777edb87170763df020f78ec8c021604fe13a",
+      "size": 1836
+    },
+    {
+      "rfilename": "assets/eval/fig1-fleurs-overview.png",
+      "blobId": "8ee4fe1b8303b81bdc625bff6aed2ebf09ee7472",
+      "size": 186451,
+      "lfs": {
+        "sha256": "d29c479b126074deb3fb245ba9495f011eb69e6fb5ef392d3c10bf12916a53d7",
+        "size": 186451,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "assets/eval/fig4-fleurs-by-direction.png",
+      "blobId": "17993a4c227e1c10a2b1fb0b1c4dd26f5b9c6010",
+      "size": 196962,
+      "lfs": {
+        "sha256": "840fd74a945a1b835e9f93c3aa14ca131893ca587b63c31ed9039a954413ffc7",
+        "size": 196962,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "assets/livoice-logo.png",
+      "blobId": "784bc83f009cee346bde9bccc155b9d1a6284314",
+      "size": 1493636,
+      "lfs": {
+        "sha256": "053f8310c9c7b23c8f4458cc0d3bb0168f3973857fe8f6c588aded93fbb040f3",
+        "size": 1493636,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "chat_template.jinja",
+      "blobId": "a585dec894e63da457d9440ec6aa7caa16d20860",
+      "size": 7756
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "7705d831c8e0c628d7ec2fef4c79a601085c7875",
+      "size": 4328
+    },
+    {
+      "rfilename": "generation_config.json",
+      "blobId": "f0886702b4c2a171b3e39e1fedd3992a591ab3e5",
+      "size": 147
+    },
+    {
+      "rfilename": "merges.txt",
+      "blobId": "f08945b961d2ec392da209998b51d931f1194f4c",
+      "size": 3353273
+    },
+    {
+      "rfilename": "model-00001-of-00003.safetensors",
+      "blobId": "05383e3668f3afc18a63f773fc1a03707b29e18b",
+      "size": 4954615352,
+      "lfs": {
+        "sha256": "433902efe3058ade9a3ff23d4cde70432b158895920a98af10aca00bca9ae795",
+        "size": 4954615352,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "model-00002-of-00003.safetensors",
+      "blobId": "e0eed5330fce49056b66b5d50a66e17ca2a3cba2",
+      "size": 4419889176,
+      "lfs": {
+        "sha256": "5be32c804f7c8faf468cfb8e0a24cc08559f730487ed12a82b37d2ee2fc05302",
+        "size": 4419889176,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "model-00003-of-00003.safetensors",
+      "blobId": "40442cff15182a5afd76a63bbe191778cdac7045",
+      "size": 3262575432,
+      "lfs": {
+        "sha256": "f08e33ea5ee12d53b8311b6df85c2ea56fa7c99f871be37a52f232ac7d9b5ed8",
+        "size": 3262575432,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "model.safetensors.index.json",
+      "blobId": "812fac22044fb76ab0cea0596b963abc876a1b8a",
+      "size": 112077
+    },
+    {
+      "rfilename": "special_tokens_map.json",
+      "blobId": "dfc6ed00ae5134639a8fd72d6b6f09f25d54864c",
+      "size": 6512
+    },
+    {
+      "rfilename": "speech_decoder/campplus.onnx",
+      "blobId": "7b08523b2e28e437cfb1a0312723a5ab0bac287e",
+      "size": 28303423,
+      "lfs": {
+        "sha256": "a6ac6a63997761ae2997373e2ee1c47040854b4b759ea41ec48e4e42df0f4d73",
+        "size": 28303423,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "speech_decoder/cosyvoice3.yaml",
+      "blobId": "2eda7e5007d99f6b17fbe7bd751cf54e3cde29ea",
+      "size": 6934
+    },
+    {
+      "rfilename": "speech_decoder/flow.pt",
+      "blobId": "074b96e9cfbf3e511067528bde8e76a308f94904",
+      "size": 1329116148,
+      "lfs": {
+        "sha256": "a6fab32a7825e5b0bc855ddd948f8db9370b0a786fbc249caa4595e95b608e4b",
+        "size": 1329116148,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "speech_decoder/hift.pt",
+      "blobId": "c5088ac4f7db1314a4efe06ca60e9f47ea2a1900",
+      "size": 83202622,
+      "lfs": {
+        "sha256": "b279d7641eb97ae55b3b540cfba4f953c26492a2df758328a89a4d007ab87a65",
+        "size": 83202622,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "speech_decoder/manifest.json",
+      "blobId": "030ac999ebbbc1ef6b3c08829918591691466c37",
+      "size": 192
+    },
+    {
+      "rfilename": "speech_decoder/speech_tokenizer_v3.onnx",
+      "blobId": "91daac1b6f0bbcb54b8885dc7a1cbf054de22f94",
+      "size": 969451503,
+      "lfs": {
+        "sha256": "23236a74175dbdda47afc66dbadd5bcb41303c467a57c261cb8539ad9db9208d",
+        "size": 969451503,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "blobId": "80802d742f2e04979ea0a0661b8c84e51249548b",
+      "size": 19996469,
+      "lfs": {
+        "sha256": "c8564cac950be34efa92ef317d5484f760bf0688384ef35e785636125d10bf5e",
+        "size": 19996469,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "tokenizer_config.json",
+      "blobId": "18a3baa4bf7a90b6aa34e9e2a8a834368665c1a5",
+      "size": 14840
+    },
+    {
+      "rfilename": "vocab.json",
+      "blobId": "b94df23d650b0c60a2264d9de779cb3b7fb8570c",
+      "size": 5234494
+    },
+    {
+      "rfilename": "voxtral_processor_config.json",
+      "blobId": "1963e8cefa1ee00d3a689af43d77d5d4fd8e07e6",
+      "size": 138
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2026-12-14T11:42:36.000Z",
+  "safetensors": {
+    "parameters": {
+      "BF16": 6318465280
+    },
+    "total": 6318465280,
+    "totalFileSize": 12637192037
+  },
+  "usedStorage": 15069027174,
+  "hashAlgorithm": "sha1",
+  "storageVersion": 1
+}

@@ -1,0 +1,90 @@
+{
+  "id": "03-hindi-bengali-shop",
+  "natural_seconds": 134.0,
+  "tempo_factor": 1.1166666666666667,
+  "exact_seconds": 120.0,
+  "size": 3840078,
+  "sha256": "22e4a056938394a4112c3e2c23b09bb5b25c3d312db6f10f14964d3e6cee5f0b",
+  "timeline": [
+    {
+      "id": "03-hindi-bengali-shop-1-source",
+      "start": 0.0,
+      "end": 8.740298507462686
+    },
+    {
+      "id": "03-hindi-bengali-shop-1-direct",
+      "start": 9.098507462686568,
+      "end": 15.814925373134328
+    },
+    {
+      "id": "03-hindi-bengali-shop-1-reply-bn",
+      "start": 16.173134328358206,
+      "end": 28.04776119402985
+    },
+    {
+      "id": "03-hindi-bengali-shop-1-reply-hi-fallback",
+      "start": 28.40597014925373,
+      "end": 44.13134328358209
+    },
+    {
+      "id": "03-hindi-bengali-shop-2-source",
+      "start": 44.48955223880597,
+      "end": 52.15522388059701
+    },
+    {
+      "id": "03-hindi-bengali-shop-2-direct",
+      "start": 52.51343283582089,
+      "end": 59.1044776119403
+    },
+    {
+      "id": "03-hindi-bengali-shop-2-reply-bn",
+      "start": 59.462686567164184,
+      "end": 64.15522388059702
+    },
+    {
+      "id": "03-hindi-bengali-shop-2-reply-hi-fallback",
+      "start": 64.5134328358209,
+      "end": 67.36119402985075
+    },
+    {
+      "id": "03-hindi-bengali-shop-3-source",
+      "start": 67.71940298507462,
+      "end": 75.45671641791046
+    },
+    {
+      "id": "03-hindi-bengali-shop-3-pivot-bn",
+      "start": 75.81492537313433,
+      "end": 83.1044776119403
+    },
+    {
+      "id": "03-hindi-bengali-shop-3-reply-bn",
+      "start": 83.46268656716418,
+      "end": 88.4597014925373
+    },
+    {
+      "id": "03-hindi-bengali-shop-3-reply-hi-fallback",
+      "start": 88.8179104477612,
+      "end": 91.93432835820894
+    },
+    {
+      "id": "03-hindi-bengali-shop-4-source",
+      "start": 92.29253731343283,
+      "end": 100.38805970149252
+    },
+    {
+      "id": "03-hindi-bengali-shop-4-pivot-bn-fallback",
+      "start": 100.74626865671641,
+      "end": 107.64179104477611
+    },
+    {
+      "id": "03-hindi-bengali-shop-4-reply-bn",
+      "start": 107.99999999999999,
+      "end": 113.92835820895522
+    },
+    {
+      "id": "03-hindi-bengali-shop-4-reply-hi-fallback",
+      "start": 114.2865671641791,
+      "end": 120.0
+    }
+  ]
+}

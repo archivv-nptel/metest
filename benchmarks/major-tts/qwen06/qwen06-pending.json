@@ -1,0 +1,199 @@
+{
+  "requests": [
+    {
+      "id": "07-dialogue-turn0",
+      "text": "Wait, did you say the backup completed, or the backup was merely scheduled?",
+      "language": "en",
+      "seed": 42,
+      "voice_ref": "<WORKSPACE>/major-tts-evidence/references/f.wav",
+      "reference_text": "Wait, did you say the backup completed, or the backup was merely scheduled?",
+      "do_sample": true,
+      "max_tokens": 512,
+      "options": {
+        "text_chunk_size": 240
+      }
+    },
+    {
+      "id": "07-dialogue-turn1",
+      "text": "It was scheduled. Sorry, I mean the dry run completed; the real backup has not started.",
+      "language": "en",
+      "seed": 42,
+      "voice_ref": "<WORKSPACE>/major-tts-evidence/references/m.wav",
+      "reference_text": "It was scheduled. Sorry, I mean the dry run completed; the real backup has not started.",
+      "do_sample": true,
+      "max_tokens": 512,
+      "options": {
+        "text_chunk_size": 240
+      }
+    },
+    {
+      "id": "07-dialogue-turn2",
+      "text": "So the report should say pending, not successful. And what happened to the duplicate request?",
+      "language": "en",
+      "seed": 42,
+      "voice_ref": "<WORKSPACE>/major-tts-evidence/references/f.wav",
+      "reference_text": "Wait, did you say the backup completed, or the backup was merely scheduled?",
+      "do_sample": true,
+      "max_tokens": 512,
+      "options": {
+        "text_chunk_size": 240
+      }
+    },
+    {
+      "id": "07-dialogue-turn3",
+      "text": "Um, the server recognized the same request identifier and returned its original response, without creating another record.",
+      "language": "en",
+      "seed": 42,
+      "voice_ref": "<WORKSPACE>/major-tts-evidence/references/m.wav",
+      "reference_text": "It was scheduled. Sorry, I mean the dry run completed; the real backup has not started.",
+      "do_sample": true,
+      "max_tokens": 512,
+      "options": {
+        "text_chunk_size": 240
+      }
+    },
+    {
+      "id": "07-dialogue-turn4",
+      "text": "Right. One record, one charge, zero duplicate entries. Please double-check that the timestamp is in UTC.",
+      "language": "en",
+      "seed": 42,
+      "voice_ref": "<WORKSPACE>/major-tts-evidence/references/f.wav",
+      "reference_text": "Wait, did you say the backup completed, or the backup was merely scheduled?",
+      "do_sample": true,
+      "max_tokens": 512,
+      "options": {
+        "text_chunk_size": 240
+      }
+    },
+    {
+      "id": "07-dialogue-turn5",
+      "text": "Confirmed. I will send the corrected report after the verification finishes.",
+      "language": "en",
+      "seed": 42,
+      "voice_ref": "<WORKSPACE>/major-tts-evidence/references/m.wav",
+      "reference_text": "It was scheduled. Sorry, I mean the dry run completed; the real backup has not started.",
+      "do_sample": true,
+      "max_tokens": 512,
+      "options": {
+        "text_chunk_size": 240
+      }
+    },
+    {
+      "id": "zh-numbers",
+      "text": "我有五百元。三本笔记本每本六十元，两支铅笔每支十五元。一共二百一十元，还剩二百九十元。",
+      "language": "zh",
+      "seed": 42,
+      "voice_ref": "<WORKSPACE>/major-tts-evidence/references/f.wav",
+      "reference_text": "Wait, did you say the backup completed, or the backup was merely scheduled?",
+      "do_sample": true,
+      "max_tokens": 512,
+      "options": {
+        "text_chunk_size": 240
+      }
+    },
+    {
+      "id": "de-science",
+      "text": "Guten Morgen. Mein Name ist Anna. Pflanzen nutzen Sonnenlicht, Wasser und Kohlendioxid, um Zucker herzustellen. Das nennt man Photosynthese.",
+      "language": "de",
+      "seed": 42,
+      "voice_ref": "<WORKSPACE>/major-tts-evidence/references/f.wav",
+      "reference_text": "Wait, did you say the backup completed, or the backup was merely scheduled?",
+      "do_sample": true,
+      "max_tokens": 512,
+      "options": {
+        "text_chunk_size": 240
+      }
+    },
+    {
+      "id": "es-science",
+      "text": "Buenos días. Me llamo Ana. Las plantas usan la luz del sol, el agua y el dióxido de carbono para producir azúcar mediante la fotosíntesis.",
+      "language": "es",
+      "seed": 42,
+      "voice_ref": "<WORKSPACE>/major-tts-evidence/references/f.wav",
+      "reference_text": "Wait, did you say the backup completed, or the backup was merely scheduled?",
+      "do_sample": true,
+      "max_tokens": 512,
+      "options": {
+        "text_chunk_size": 240
+      }
+    },
+    {
+      "id": "fr-science",
+      "text": "Bonjour. Je m’appelle Camille. Les plantes utilisent la lumière du soleil, l’eau et le dioxyde de carbone pour fabriquer du sucre par photosynthèse.",
+      "language": "fr",
+      "seed": 42,
+      "voice_ref": "<WORKSPACE>/major-tts-evidence/references/f.wav",
+      "reference_text": "Wait, did you say the backup completed, or the backup was merely scheduled?",
+      "do_sample": true,
+      "max_tokens": 512,
+      "options": {
+        "text_chunk_size": 240
+      }
+    },
+    {
+      "id": "ja-science",
+      "text": "こんにちは。私は美咲です。植物は太陽の光と水、二酸化炭素を使って糖を作ります。この働きを光合成といいます。",
+      "language": "ja",
+      "seed": 42,
+      "voice_ref": "<WORKSPACE>/major-tts-evidence/references/f.wav",
+      "reference_text": "Wait, did you say the backup completed, or the backup was merely scheduled?",
+      "do_sample": true,
+      "max_tokens": 512,
+      "options": {
+        "text_chunk_size": 240
+      }
+    },
+    {
+      "id": "ko-science",
+      "text": "안녕하세요. 제 이름은 지민입니다. 식물은 햇빛과 물, 이산화탄소를 이용해 당을 만듭니다. 이를 광합성이라고 합니다.",
+      "language": "ko",
+      "seed": 42,
+      "voice_ref": "<WORKSPACE>/major-tts-evidence/references/f.wav",
+      "reference_text": "Wait, did you say the backup completed, or the backup was merely scheduled?",
+      "do_sample": true,
+      "max_tokens": 512,
+      "options": {
+        "text_chunk_size": 240
+      }
+    },
+    {
+      "id": "ru-science",
+      "text": "Здравствуйте. Меня зовут Анна. Растения используют солнечный свет, воду и углекислый газ для получения сахара в процессе фотосинтеза.",
+      "language": "ru",
+      "seed": 42,
+      "voice_ref": "<WORKSPACE>/major-tts-evidence/references/f.wav",
+      "reference_text": "Wait, did you say the backup completed, or the backup was merely scheduled?",
+      "do_sample": true,
+      "max_tokens": 512,
+      "options": {
+        "text_chunk_size": 240
+      }
+    },
+    {
+      "id": "pt-science",
+      "text": "Bom dia. Meu nome é Ana. As plantas usam a luz do sol, a água e o dióxido de carbono para produzir açúcar pela fotossíntese.",
+      "language": "pt",
+      "seed": 42,
+      "voice_ref": "<WORKSPACE>/major-tts-evidence/references/f.wav",
+      "reference_text": "Wait, did you say the backup completed, or the backup was merely scheduled?",
+      "do_sample": true,
+      "max_tokens": 512,
+      "options": {
+        "text_chunk_size": 240
+      }
+    },
+    {
+      "id": "it-science",
+      "text": "Buongiorno. Mi chiamo Anna. Le piante usano la luce del sole, l’acqua e l’anidride carbonica per produrre zucchero attraverso la fotosintesi.",
+      "language": "it",
+      "seed": 42,
+      "voice_ref": "<WORKSPACE>/major-tts-evidence/references/f.wav",
+      "reference_text": "Wait, did you say the backup completed, or the backup was merely scheduled?",
+      "do_sample": true,
+      "max_tokens": 512,
+      "options": {
+        "text_chunk_size": 240
+      }
+    }
+  ]
+}

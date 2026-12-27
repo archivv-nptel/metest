@@ -1,0 +1,36 @@
+model-00001-of-00002.safetensors source_bytes 268435456 / 4999031040 seconds 42.7
+model-00002-of-00002.safetensors source_bytes 268435456 / 4237967636 seconds 44.4
+model-00001-of-00002.safetensors source_bytes 536870912 / 4999031040 seconds 81.6
+model-00002-of-00002.safetensors source_bytes 536870912 / 4237967636 seconds 82.1
+model-00002-of-00002.safetensors source_bytes 805306368 / 4237967636 seconds 119.9
+model-00001-of-00002.safetensors source_bytes 805306368 / 4999031040 seconds 120.7
+model-00002-of-00002.safetensors source_bytes 1073741824 / 4237967636 seconds 157.5
+model-00001-of-00002.safetensors source_bytes 1073741824 / 4999031040 seconds 159.8
+model-00002-of-00002.safetensors source_bytes 1342177280 / 4237967636 seconds 195.7
+model-00001-of-00002.safetensors source_bytes 1342177280 / 4999031040 seconds 198.9
+model-00002-of-00002.safetensors source_bytes 1610612736 / 4237967636 seconds 233.5
+model-00001-of-00002.safetensors source_bytes 1610612736 / 4999031040 seconds 237.8
+model-00002-of-00002.safetensors source_bytes 1879048192 / 4237967636 seconds 271.2
+model-00001-of-00002.safetensors source_bytes 1879048192 / 4999031040 seconds 276.9
+model-00002-of-00002.safetensors source_bytes 2147483648 / 4237967636 seconds 309.0
+model-00001-of-00002.safetensors source_bytes 2147483648 / 4999031040 seconds 315.8
+model-00002-of-00002.safetensors source_bytes 2415919104 / 4237967636 seconds 348.1
+model-00001-of-00002.safetensors source_bytes 2415919104 / 4999031040 seconds 355.5
+model-00002-of-00002.safetensors source_bytes 2684354560 / 4237967636 seconds 385.5
+model-00001-of-00002.safetensors source_bytes 2684354560 / 4999031040 seconds 394.5
+model-00002-of-00002.safetensors source_bytes 2952790016 / 4237967636 seconds 423.2
+model-00001-of-00002.safetensors source_bytes 2952790016 / 4999031040 seconds 433.6
+model-00002-of-00002.safetensors source_bytes 3221225472 / 4237967636 seconds 460.6
+model-00001-of-00002.safetensors source_bytes 3221225472 / 4999031040 seconds 472.9
+model-00002-of-00002.safetensors source_bytes 3489660928 / 4237967636 seconds 498.3
+model-00001-of-00002.safetensors source_bytes 3489660928 / 4999031040 seconds 511.8
+model-00002-of-00002.safetensors source_bytes 3758096384 / 4237967636 seconds 535.9
+model-00001-of-00002.safetensors source_bytes 3758096384 / 4999031040 seconds 550.7
+model-00002-of-00002.safetensors source_bytes 4026531840 / 4237967636 seconds 573.5
+model-00001-of-00002.safetensors source_bytes 4026531840 / 4999031040 seconds 591.5
+VERIFIED {"name": "model-00002-of-00002.safetensors", "source_bytes": 4238114628, "source_sha256": "9536dc05892a6ca8410bcfea763dde422e2430c3cc1f3acd26c55182c8989017", "converted_bytes": 2119131506, "converted_sha256": "9c93f7d9c0dc4b74dc035a1b13d2ae2369919e939ae9f21f4a6bcf4bc3aea0a3", "tensor_count": 1199, "seconds": 602.8547604379999, "conversion": "F32 -> BF16 round-to-nearest-even"}
+model-00001-of-00002.safetensors source_bytes 4294967296 / 4999031040 seconds 631.9
+model-00001-of-00002.safetensors source_bytes 4563402752 / 4999031040 seconds 671.0
+model-00001-of-00002.safetensors source_bytes 4831838208 / 4999031040 seconds 710.2
+VERIFIED {"name": "model-00001-of-00002.safetensors", "source_bytes": 4999163080, "source_sha256": "85cab984fbc111f8713827c440499453b9e66f262862866eeed8725c302ba2ac", "converted_bytes": 2499647968, "converted_sha256": "00fd152ae3b271135c41ffaaabe6f07c587ad484ed53b64ec2149d5af43f62d2", "tensor_count": 1033, "seconds": 734.4722187890002, "conversion": "F32 -> BF16 round-to-nearest-even"}
+BOTH VERIFIED [{"name": "model-00001-of-00002.safetensors", "source_bytes": 4999163080, "source_sha256": "85cab984fbc111f8713827c440499453b9e66f262862866eeed8725c302ba2ac", "converted_bytes": 2499647968, "converted_sha256": "00fd152ae3b271135c41ffaaabe6f07c587ad484ed53b64ec2149d5af43f62d2", "tensor_count": 1033, "seconds": 734.4722187890002, "conversion": "F32 -> BF16 round-to-nearest-even"}, {"name": "model-00002-of-00002.safetensors", "source_bytes": 4238114628, "source_sha256": "9536dc05892a6ca8410bcfea763dde422e2430c3cc1f3acd26c55182c8989017", "converted_bytes": 2119131506, "converted_sha256": "9c93f7d9c0dc4b74dc035a1b13d2ae2369919e939ae9f21f4a6bcf4bc3aea0a3", "tensor_count": 1199, "seconds": 602.8547604379999, "conversion": "F32 -> BF16 round-to-nearest-even"}]

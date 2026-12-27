@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "<WORKSPACE>/asr-benchmark/complex-english/generate.py", line 13, in <module>
+    start=time.perf_counter(); tts=ptts.TTS(str(D/'phonon-model'),device='cpu',lang='en',quant='q8_0',voice_catalog=str(D/'voices'),seed=42,temperature=0.3)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+NotImplementedError: no tokenizer available: no `tokenizer.json` was found beside the checkpoint, and none was passed to SynthBuilder::tokenizer or SynthBuilder::tokenizer_file.
+TTS_LOAD_SECONDS 0.11662769200006551
+TTS_START 01-horror-story
+{"id": "01-horror-story", "category": "Suspenseful horror narration", "voice": "Maeve", "status": "ok", "audio": "01-horror-story.wav", "seconds": 41.68, "tts_seconds": 10.42957721599987, "sha256": "4bed753c3fd59968d5852b747345532a394a7021fd993c5ea922f1bc058a0e9c", "sample_rate": 24000, "peak_rss_mib": 311.11328125}
+TTS_START 02-horror-character
+{"id": "02-horror-character", "category": "Designed sinister character voice", "voice": "The Thing Under the Stairs", "status": "ok", "audio": "02-horror-character.wav", "seconds": 24.32, "tts_seconds": 6.822486614999889, "sha256": "2763b64952fcaace29c5ea259da3b9f7eca111c19e296c874dca12e4f1878d70", "sample_rate": 24000, "peak_rss_mib": 333.66796875}
+TTS_START 03-technical-explanation
+{"id": "03-technical-explanation", "category": "Software and AI engineering explanation", "voice": "Easton", "status": "ok", "audio": "03-technical-explanation.wav", "seconds": 47.2, "tts_seconds": 14.167857868000056, "sha256": "ee2db452eec6ecb1c8154402b0b049d0485915ea0d24488e51e4c1dc64808a4c", "sample_rate": 24000, "peak_rss_mib": 333.66796875}
+TTS_START 04-science-explanation
+{"id": "04-science-explanation", "category": "Scientific terminology and explanation", "voice": "Zoey", "status": "ok", "audio": "04-science-explanation.wav", "seconds": 48.08, "tts_seconds": 16.001751586999944, "sha256": "3328f325095a50bc6265ad9936640b98214785a86f491e933451582b6e5f6c2b", "sample_rate": 24000, "peak_rss_mib": 334.4375}
+TTS_START 05-numbers-structured
+{"id": "05-numbers-structured", "category": "Numbers, dates, amounts, units, acronyms and an address", "voice": "Easton", "status": "ok", "audio": "05-numbers-structured.wav", "seconds": 40.56, "tts_seconds": 15.043051581999862, "sha256": "3be9c32f207f32f15e8fd4f98c228300b08079349c5841b3b54c9b81ab41587d", "sample_rate": 24000, "peak_rss_mib": 334.4375}
+TTS_START 06-names-and-homophones
+{"id": "06-names-and-homophones", "category": "Rare names, proper nouns, tongue twisters and homophones", "voice": "Maeve", "status": "ok", "audio": "06-names-and-homophones.wav", "seconds": 38.64, "tts_seconds": 18.020973781000066, "sha256": "5f0ce0e05bd8c04916526be75b668cd62f816177064c9426bde26244ff7eb7e3", "sample_rate": 24000, "peak_rss_mib": 334.4375}
+TTS_START 07-dialogue
+{"id": "07-dialogue", "category": "Alternating US female and male speakers, interruptions and corrections", "status": "ok", "audio": "07-dialogue.wav", "seconds": 35.3, "tts_seconds": 16.114167447, "sha256": "35725edae45e7819c64baa7c2ef2914e2ebbeed5e8b7bd4fbb7faf35780492d6", "sample_rate": 24000, "peak_rss_mib": 364.640625}
+{"id": "08-fast-technical", "category": "Same explanation at 1.45x speech speed", "status": "ok", "source": "03-technical-explanation", "audio": "08-fast-technical.wav", "seconds": 32.55466666666667, "tts_seconds": null, "sha256": "093e4dc9fd86270e43399dbb89db2054e395e7ebb6a8ad8a51f14076b25b4545", "sample_rate": 24000}
+{"id": "09-telephone-numbers", "category": "Telephone-band speech, 8 kHz", "status": "ok", "source": "05-numbers-structured", "audio": "09-telephone-numbers.wav", "seconds": 40.56, "tts_seconds": null, "sha256": "6ae5724dda2db190172ca3830ef0915bf8a19ed80e9972f3d231c093eda6a54c", "sample_rate": 8000}
+TTS_COMPLETE
+TTS_LOAD_SECONDS 0.6585986770001
+TTS_START 10-long-horror-explainer
+{"id": "10-long-horror-explainer", "category": "Long original narrative blending horror and scientific explanation", "voice": "Easton", "status": "ok", "audio": "10-long-horror-explainer.wav", "seconds": 120.4, "tts_seconds": 46.037581659000125, "sha256": "d87af1dcd10213e5e32cf7af696814c4452690cc1b5145b9063d57d120e55403", "sample_rate": 24000, "peak_rss_mib": 337.63671875}
+TTS_COMPLETE

@@ -1,0 +1,28 @@
+Using Python 3.12.16 environment at: <WORKSPACE>/asr-benchmark/.venv
+Resolved 6 packages in 36.88s
+   Building llama-cpp-python==0.3.38
+error: Failed to build `llama-cpp-python==0.3.38`
+  cause: The build backend returned an error
+  cause: Call to `scikit_build_core.build.build_wheel` failed (exit status: 1)
+
+         [stdout]
+         *** scikit-build-core 1.2.1 using CMake 4.5.1 (wheel)
+         *** Configuring CMake...
+         loading initial cache file /tmp/tmpuyim77bs/build/CMakeInit.txt
+         -- Configuring incomplete, errors occurred!
+
+         [stderr]
+         CMake Error at <WORKSPACE>/s2s-studio/.uv-cache/builds-v0/.tmpa1MVJc/lib/python3.12/site-packages/cmake/data/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:48 (message):
+           Could not find the compiler specified in the environment variable CC:
+
+           clang.
+         Call Stack (most recent call first):
+           CMakeLists.txt:3 (project)
+
+
+         CMake Error: CMAKE_C_COMPILER not set, after EnableLanguage
+         CMake Error: CMAKE_CXX_COMPILER not set, after EnableLanguage
+
+         *** CMake configuration failed
+
+hint: Build failures usually indicate a problem with the package or the build environment

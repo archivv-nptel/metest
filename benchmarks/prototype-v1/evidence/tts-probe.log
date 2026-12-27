@@ -1,0 +1,10 @@
+load 0.5824167190003209 rate 24000
+audio API <class 'ptts.AudioStream'> ['close', 'sample_rate']
+first 0.7483061699995233 <class 'numpy.ndarray'> float32 (1920,)
+done 3.0285373179995076 peak 270588
+audio API <class 'ptts.AudioStream'> ['close', 'sample_rate']
+first 0.21309781499985547 <class 'numpy.ndarray'> float32 (1920,)
+done 2.959547284999644 peak 270588
+audio API <class 'ptts.AudioStream'> ['close', 'sample_rate']
+first 0.2058270369998354 <class 'numpy.ndarray'> float32 (1920,)
+done 1.9325490080000236 peak 273536

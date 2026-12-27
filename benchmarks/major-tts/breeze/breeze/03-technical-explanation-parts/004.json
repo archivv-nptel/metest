@@ -1,0 +1,1 @@
+{"id": "03-technical-explanation", "part": 4, "text": "Quantization reduces memory bandwidth by representing weights with fewer bits, but it may introduce numerical error.", "tts_s": 19.416336260999742, "duration": 6.96, "first_audio_s": 0.9765944649998346, "possible_cap_reached": false}

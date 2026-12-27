@@ -1,0 +1,104 @@
+{
+  "_id": "67a47dc89a4fb11b11de1b83",
+  "id": "kyutai/hibiki-2b-pytorch-bf16",
+  "private": false,
+  "pipeline_tag": "translation",
+  "library_name": "hibiki",
+  "tags": [
+    "hibiki",
+    "speech",
+    "translation",
+    "streaming",
+    "fr",
+    "en",
+    "arxiv:2502.03382",
+    "arxiv:2410.00037",
+    "license:cc-by-4.0",
+    "region:us"
+  ],
+  "downloads": 441,
+  "likes": 64,
+  "modelId": "kyutai/hibiki-2b-pytorch-bf16",
+  "author": "kyutai",
+  "sha": "bd71144c96f26040612f6414716f5f48ee4fce69",
+  "lastModified": "2025-05-28T18:02:34.000Z",
+  "gated": false,
+  "disabled": false,
+  "widgetData": [
+    {
+      "text": "Mon nom est Wolfgang et je vis \u00e0 Berlin"
+    }
+  ],
+  "model-index": null,
+  "config": {
+    "model_type": "hibiki"
+  },
+  "cardData": {
+    "license": "cc-by-4.0",
+    "language": [
+      "fr",
+      "en"
+    ],
+    "library_name": "hibiki",
+    "tags": [
+      "speech",
+      "translation",
+      "streaming"
+    ],
+    "metrics": [
+      "bleu"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "2105b8975be8d046d96f0a40558f4ad02f325d5c",
+      "size": 4909
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "e0ad9c66f003317feb927f5b273361ca7d2bf78d",
+      "size": 1880
+    },
+    {
+      "rfilename": "hibiki-pytorch-ccef4858@200.safetensors",
+      "blobId": "a1f6cf83e90f4cfa83a294d468e5820c2a12ebc6",
+      "size": 5574762720,
+      "lfs": {
+        "sha256": "0847a768f01f3e78c42ddb779e7aa9c610b7bab71306a71d62d98a7d9cff3bdb",
+        "size": 5574762720,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "mimi-pytorch-e351c8d8@125.safetensors",
+      "blobId": "c8d5e4cd18a5c1ce05bb89d81144a46cf1b9076c",
+      "size": 384644900,
+      "lfs": {
+        "sha256": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+        "size": 384644900,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "tokenizer_spm_48k_multi6_2.model",
+      "blobId": "e3d3dac8d55cf70915d8a4b1915becbdb89b828a",
+      "size": 857314,
+      "lfs": {
+        "sha256": "c22110fb855aa049e17346ea2e88355bdd664f06cbfd09948380ab5e85b39697",
+        "size": 857314,
+        "pointerSize": 131
+      }
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2025-02-06T09:15:52.000Z",
+  "usedStorage": 11535027654,
+  "hashAlgorithm": "sha1",
+  "storageVersion": 1
+}

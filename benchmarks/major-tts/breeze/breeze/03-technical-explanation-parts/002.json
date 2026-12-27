@@ -1,0 +1,1 @@
+{"id": "03-technical-explanation", "part": 2, "text": "A causal mask prevents the model from consulting future tokens.", "tts_s": 10.771333165000215, "duration": 3.84, "first_audio_s": 0.7388273360002131, "possible_cap_reached": false}

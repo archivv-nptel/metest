@@ -1,0 +1,466 @@
+{
+  "id": "n4ze3m/tiny-voca",
+  "sha": "5fe06641d0afecb3c04bc9faca2cf64d9b2b1600",
+  "gated": false,
+  "items": [
+    {
+      "type": "directory",
+      "oid": "60b3dec6d44290dde64c957aba60242f0b072910",
+      "size": 0,
+      "path": "gguf",
+      "lastCommit": {
+        "id": "1e73262226dbf4ef02e9df277e81aaa1db5ce16c",
+        "title": "Add the single file for the plain JavaScript version",
+        "date": "2026-11-18T13:48:01.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "c3664f7e2821b44adf3782ebef9e0da0536be213",
+      "size": 0,
+      "path": "onnx",
+      "lastCommit": {
+        "id": "5131e959f6da837cb855b02694341efbdba6fdf0",
+        "title": "tiny-voca: weights, ONNX export, phonemizer data and samples",
+        "date": "2026-11-14T15:46:41.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "7acdfeaa7ef6af951566aaf9ef54e84a068f1bd0",
+      "size": 0,
+      "path": "phonemizer",
+      "lastCommit": {
+        "id": "5131e959f6da837cb855b02694341efbdba6fdf0",
+        "title": "tiny-voca: weights, ONNX export, phonemizer data and samples",
+        "date": "2026-11-14T15:46:41.000Z"
+      }
+    },
+    {
+      "type": "directory",
+      "oid": "a52a50889ef3374b0886bdcacf7ca462c0f860d7",
+      "size": 0,
+      "path": "samples",
+      "lastCommit": {
+        "id": "5131e959f6da837cb855b02694341efbdba6fdf0",
+        "title": "tiny-voca: weights, ONNX export, phonemizer data and samples",
+        "date": "2026-11-14T15:46:41.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "c3dfc8a45aa937b2b6a6d27ce00272a998223a9b",
+      "size": 2245,
+      "path": ".gitattributes",
+      "lastCommit": {
+        "id": "1e73262226dbf4ef02e9df277e81aaa1db5ce16c",
+        "title": "Add the single file for the plain JavaScript version",
+        "date": "2026-11-18T13:48:01.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "size": 11358,
+      "path": "LICENSE",
+      "lastCommit": {
+        "id": "5131e959f6da837cb855b02694341efbdba6fdf0",
+        "title": "tiny-voca: weights, ONNX export, phonemizer data and samples",
+        "date": "2026-11-14T15:46:41.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "c79d6918a62248d5954e6f60757faea014cebc48",
+      "size": 11595,
+      "path": "README.md",
+      "lastCommit": {
+        "id": "5fe06641d0afecb3c04bc9faca2cf64d9b2b1600",
+        "title": "Update the leaderboard snapshot to 20 November 2026",
+        "date": "2026-11-20T16:00:45.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "d3310a0e695f2aa1e1f52d11785b5de6ffc2c56b",
+      "size": 2129,
+      "path": "config.json",
+      "lastCommit": {
+        "id": "5131e959f6da837cb855b02694341efbdba6fdf0",
+        "title": "tiny-voca: weights, ONNX export, phonemizer data and samples",
+        "date": "2026-11-14T15:46:41.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "1d6beea512ea8dc4b9f2bbafa6c20a4170c9fb71",
+      "size": 67156,
+      "path": "cost.png",
+      "lastCommit": {
+        "id": "04c8be09620b3ba28be753207264d09683ab2b18",
+        "title": "Add the cost chart",
+        "date": "2026-11-15T07:19:26.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "a478448a01da4909b83eaa4850446b171591c8d8",
+      "size": 14917248,
+      "lfs": {
+        "oid": "8e77b50ce771d16990adc46765d0d602813c9031e6b734ff0efa1a6d2340bf39",
+        "size": 14917248,
+        "pointerSize": 133
+      },
+      "xetHash": "8c1cc8543fbf19c6596133523ae20a8aab3b4f20637098e6bfcec16f55753df8",
+      "path": "gguf/tiny-voca-f16.gguf",
+      "lastCommit": {
+        "id": "eac048b7a4392584725af9792460a0211fa1cac7",
+        "title": "Add quantized GGUF files: f16, q8_0 and q4_0",
+        "date": "2026-11-16T10:10:21.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "c8d23140d67131d8d6fd0ff2c46a03c3f837f97e",
+      "size": 7988384,
+      "lfs": {
+        "oid": "8436ad1c9b57c3533c925588a1b3563f906079a89c081ac0bec9f31ad6e28653",
+        "size": 7988384,
+        "pointerSize": 132
+      },
+      "xetHash": "e0a488e7619a5ba17fff66bc38aa592f23779bda6c1de393b7e54732ce4f8914",
+      "path": "gguf/tiny-voca-js.gguf",
+      "lastCommit": {
+        "id": "1e73262226dbf4ef02e9df277e81aaa1db5ce16c",
+        "title": "Add the single file for the plain JavaScript version",
+        "date": "2026-11-18T13:48:01.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "a2afae3f8cd3a598550aa268b9ecb4839c739924",
+      "size": 23568000,
+      "lfs": {
+        "oid": "6940a20162d7e6a31141ad42aaa552b4fdb5182edeff9402e5ffaf66adfd72a0",
+        "size": 23568000,
+        "pointerSize": 133
+      },
+      "xetHash": "20d909004896ca30e47ce7e0133bf8a06dcbd4b4e70891da49c0db182754df91",
+      "path": "gguf/tiny-voca-orig.gguf",
+      "lastCommit": {
+        "id": "14e01be9919ad8884d8dd5bdd27b0fbea0e07fb1",
+        "title": "Add gguf/tiny-voca-orig.gguf for audio.cpp",
+        "date": "2026-11-16T10:04:43.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "145b7856f1bbbd42454edec84ed49a98d2519914",
+      "size": 8699520,
+      "lfs": {
+        "oid": "09b882eda0e80464f8ef03cef145d07cf3a7bbe33e0a0f3c25bb68268151c1c0",
+        "size": 8699520,
+        "pointerSize": 132
+      },
+      "xetHash": "ef95a592012139dc377f0ecc6922febc372be3f80502edc504f9b5d8862a588e",
+      "path": "gguf/tiny-voca-q4_0.gguf",
+      "lastCommit": {
+        "id": "eac048b7a4392584725af9792460a0211fa1cac7",
+        "title": "Add quantized GGUF files: f16, q8_0 and q4_0",
+        "date": "2026-11-16T10:10:21.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "4b67739500910ff213e20edd8fb6c3ef00c64f6d",
+      "size": 10862208,
+      "lfs": {
+        "oid": "d39b614479fe31a0821129058b81c616113b572f8fcd839b93281af95f628bb7",
+        "size": 10862208,
+        "pointerSize": 133
+      },
+      "xetHash": "18d9be578fa62004df522f1451b8ccbccf7ca61d0b59751cb7b38a127574dbbe",
+      "path": "gguf/tiny-voca-q8_0.gguf",
+      "lastCommit": {
+        "id": "eac048b7a4392584725af9792460a0211fa1cac7",
+        "title": "Add quantized GGUF files: f16, q8_0 and q4_0",
+        "date": "2026-11-16T10:10:21.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "d4b3158137997dc1e975db8ad7df2f427717c76d",
+      "size": 21386372,
+      "lfs": {
+        "oid": "fe6d918791a15b82e37465981d7f27a070e46b46635e5a3482fc8dff87a1ae46",
+        "size": 21386372,
+        "pointerSize": 133
+      },
+      "xetHash": "1577d732df8158043a6b06cd2349a53d68866b31d10bec842b09bb7b5b2ba434",
+      "path": "onnx/model.onnx",
+      "lastCommit": {
+        "id": "5131e959f6da837cb855b02694341efbdba6fdf0",
+        "title": "tiny-voca: weights, ONNX export, phonemizer data and samples",
+        "date": "2026-11-14T15:46:41.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "81a0ae8ec00962d2ccce9f93c1dcb17d3cb57abb",
+      "size": 1754,
+      "path": "phonemizer/LICENSE.cmudict",
+      "lastCommit": {
+        "id": "5131e959f6da837cb855b02694341efbdba6fdf0",
+        "title": "tiny-voca: weights, ONNX export, phonemizer data and samples",
+        "date": "2026-11-14T15:46:41.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "size": 11358,
+      "path": "phonemizer/LICENSE.homograph-data",
+      "lastCommit": {
+        "id": "5131e959f6da837cb855b02694341efbdba6fdf0",
+        "title": "tiny-voca: weights, ONNX export, phonemizer data and samples",
+        "date": "2026-11-14T15:46:41.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "4941a5309210141c147a85879d7deec0ee75fc13",
+      "size": 29729,
+      "path": "phonemizer/align.json",
+      "lastCommit": {
+        "id": "5131e959f6da837cb855b02694341efbdba6fdf0",
+        "title": "tiny-voca: weights, ONNX export, phonemizer data and samples",
+        "date": "2026-11-14T15:46:41.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "f1e7091ec5ca04792ad74244967f9958681811fc",
+      "size": 834,
+      "path": "phonemizer/g2p.json",
+      "lastCommit": {
+        "id": "5131e959f6da837cb855b02694341efbdba6fdf0",
+        "title": "tiny-voca: weights, ONNX export, phonemizer data and samples",
+        "date": "2026-11-14T15:46:41.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "5ffbe93441deb8e62c6f540a62d2fa5b51253eb1",
+      "size": 1840104,
+      "lfs": {
+        "oid": "eb3fd519ff00e72d850928d2fccb968adc36134bca2f3bda09de7e794c2ed01b",
+        "size": 1840104,
+        "pointerSize": 132
+      },
+      "xetHash": "4a305ac478bf0c0cd01cdf08a83f1dcc137079142c04b71fb42e510721563df0",
+      "path": "phonemizer/g2p.npz",
+      "lastCommit": {
+        "id": "5131e959f6da837cb855b02694341efbdba6fdf0",
+        "title": "tiny-voca: weights, ONNX export, phonemizer data and samples",
+        "date": "2026-11-14T15:46:41.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "d0256964d85f70ace2cb2410747b5e0881d30497",
+      "size": 51956,
+      "path": "phonemizer/homographs.json",
+      "lastCommit": {
+        "id": "5131e959f6da837cb855b02694341efbdba6fdf0",
+        "title": "tiny-voca: weights, ONNX export, phonemizer data and samples",
+        "date": "2026-11-14T15:46:41.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "a2f4e6e860705908bea9aebde74b7f1391e5a6cb",
+      "size": 245,
+      "path": "phonemizer/lexicon.json",
+      "lastCommit": {
+        "id": "5131e959f6da837cb855b02694341efbdba6fdf0",
+        "title": "tiny-voca: weights, ONNX export, phonemizer data and samples",
+        "date": "2026-11-14T15:46:41.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "7d74d35e416140428fcab093aa37a43b0279548d",
+      "size": 3454357,
+      "path": "phonemizer/lexicon.tsv",
+      "lastCommit": {
+        "id": "5131e959f6da837cb855b02694341efbdba6fdf0",
+        "title": "tiny-voca: weights, ONNX export, phonemizer data and samples",
+        "date": "2026-11-14T15:46:41.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "7b07edcf81748c9a7659f70b1427ef9d4faff767",
+      "size": 213,
+      "path": "phonemizer/sources.json",
+      "lastCommit": {
+        "id": "5131e959f6da837cb855b02694341efbdba6fdf0",
+        "title": "tiny-voca: weights, ONNX export, phonemizer data and samples",
+        "date": "2026-11-14T15:46:41.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "b65f6929a4124f61270992d210cbc53050da8d1f",
+      "size": 276012,
+      "lfs": {
+        "oid": "447dfb3d028b59d2e0459e0603144fd00e277708f0bf36bbcc573956a6a59ba9",
+        "size": 276012,
+        "pointerSize": 131
+      },
+      "xetHash": "70578d12d22eb7718489a4980a6549c9fe978ceaaa7e6a07ee4bb1a1fccb71cf",
+      "path": "samples/F2-1.wav",
+      "lastCommit": {
+        "id": "5131e959f6da837cb855b02694341efbdba6fdf0",
+        "title": "tiny-voca: weights, ONNX export, phonemizer data and samples",
+        "date": "2026-11-14T15:46:41.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "1f8e92b4e3edf0ef01595927eabe4c095a7dd62d",
+      "size": 261164,
+      "lfs": {
+        "oid": "7884318fc71c65eb9ec75cf2f0a7e3df0207a98a8f606480dcb1e04117b111f8",
+        "size": 261164,
+        "pointerSize": 131
+      },
+      "xetHash": "640fe35a43f99e463119e231a287fa53ca17a4c399d2eab376cc13c9bcb7346e",
+      "path": "samples/F2-2.wav",
+      "lastCommit": {
+        "id": "5131e959f6da837cb855b02694341efbdba6fdf0",
+        "title": "tiny-voca: weights, ONNX export, phonemizer data and samples",
+        "date": "2026-11-14T15:46:41.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "5371621eb96e143ed35c2e48732b784376d5df6e",
+      "size": 115756,
+      "lfs": {
+        "oid": "1127c911f92b7034eaa236e908a2d5dcab2a3479e21d8f327abc683b01f95260",
+        "size": 115756,
+        "pointerSize": 131
+      },
+      "xetHash": "a3960ec5c0a3a5b46118db18072ac4a5487f018df5b828abb49575732a67a08d",
+      "path": "samples/F2-3.wav",
+      "lastCommit": {
+        "id": "5131e959f6da837cb855b02694341efbdba6fdf0",
+        "title": "tiny-voca: weights, ONNX export, phonemizer data and samples",
+        "date": "2026-11-14T15:46:41.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "3ef334e01758470999c6dad3c4ebfae909393fb3",
+      "size": 279596,
+      "lfs": {
+        "oid": "1b2b2026ffc6501c96831d590606c25a32605a95c950172a9f3f0a1043b8315c",
+        "size": 279596,
+        "pointerSize": 131
+      },
+      "xetHash": "94a6671abc77503217ab5de33a3358393d7bc0b7964720a51e3c21b5e79ae626",
+      "path": "samples/F2-4.wav",
+      "lastCommit": {
+        "id": "5131e959f6da837cb855b02694341efbdba6fdf0",
+        "title": "tiny-voca: weights, ONNX export, phonemizer data and samples",
+        "date": "2026-11-14T15:46:41.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "af18515feebebb915c6b54b50bc422da867d8578",
+      "size": 271916,
+      "lfs": {
+        "oid": "7f20f32dc3f3e54d54853b86f493407a762fb1816c00ca05981087be95157d1d",
+        "size": 271916,
+        "pointerSize": 131
+      },
+      "xetHash": "422c42a13f7e781dca49e3271ef9e36902857528c2492a6e1e724f33f658c89a",
+      "path": "samples/M2-1.wav",
+      "lastCommit": {
+        "id": "5131e959f6da837cb855b02694341efbdba6fdf0",
+        "title": "tiny-voca: weights, ONNX export, phonemizer data and samples",
+        "date": "2026-11-14T15:46:41.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "9f87448069646d85e0dc4b91a3aaf01b78b2e254",
+      "size": 231468,
+      "lfs": {
+        "oid": "2fc76d44b65538fcec7adf7d0ff1386c8c252f70ef24e2906e596cbf43f2177e",
+        "size": 231468,
+        "pointerSize": 131
+      },
+      "xetHash": "493f517b1144fe99bb37f7123feac3c0de069c38e8dcfc03ad3dea2f06dec532",
+      "path": "samples/M2-2.wav",
+      "lastCommit": {
+        "id": "5131e959f6da837cb855b02694341efbdba6fdf0",
+        "title": "tiny-voca: weights, ONNX export, phonemizer data and samples",
+        "date": "2026-11-14T15:46:41.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "71c22f02625beb497d7af05ac956379581bbfa43",
+      "size": 100396,
+      "lfs": {
+        "oid": "1caa72bb8acffe69d009949412adefd19833eef7658221f3121754748f06592f",
+        "size": 100396,
+        "pointerSize": 131
+      },
+      "xetHash": "610db98535b2b1a7498ed7e14ab6132875022c502640d287719a47cf4ddf4090",
+      "path": "samples/M2-3.wav",
+      "lastCommit": {
+        "id": "5131e959f6da837cb855b02694341efbdba6fdf0",
+        "title": "tiny-voca: weights, ONNX export, phonemizer data and samples",
+        "date": "2026-11-14T15:46:41.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "a860c269e72b174172b908db75b266bcd2424880",
+      "size": 252460,
+      "lfs": {
+        "oid": "adfab175deccd055ba4af52e712b0de235c7d5f3c4af3327c65b1737ea917893",
+        "size": 252460,
+        "pointerSize": 131
+      },
+      "xetHash": "1fb44177b1bc965d7630f26ebb01c38f438bbbe81f4e863ff47f50d08d408d63",
+      "path": "samples/M2-4.wav",
+      "lastCommit": {
+        "id": "5131e959f6da837cb855b02694341efbdba6fdf0",
+        "title": "tiny-voca: weights, ONNX export, phonemizer data and samples",
+        "date": "2026-11-14T15:46:41.000Z"
+      }
+    },
+    {
+      "type": "file",
+      "oid": "3a828a235b934ecf200eb67d4dc7362ae20f8320",
+      "size": 18209221,
+      "lfs": {
+        "oid": "ebb22871524c5732520fb1652e6aefcec708a7452e83bdd00adcf6181db5ef70",
+        "size": 18209221,
+        "pointerSize": 133
+      },
+      "xetHash": "bcf51dd12276ecdfca6b3238eb6deb4734589902c9f7fbf1ca737a4ca242f955",
+      "path": "tiny-voca.pt",
+      "lastCommit": {
+        "id": "5131e959f6da837cb855b02694341efbdba6fdf0",
+        "title": "tiny-voca: weights, ONNX export, phonemizer data and samples",
+        "date": "2026-11-14T15:46:41.000Z"
+      }
+    }
+  ]
+}

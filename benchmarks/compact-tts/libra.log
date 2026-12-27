@@ -1,0 +1,194 @@
+{"model": "libra", "stage": "load", "seconds": 3.6842357069999707, "voices": ["nina", "sofia", "aliya", "omar", "jon", "bob", "maya", "sam"], "languages": ["ar", "bn", "de", "en", "es", "fr", "hi", "id", "it", "ja", "ko", "pa", "pt", "ru", "ur", "zh"]}
+{"model": "libra", "stage": "load", "seconds": 1.6761433179999585, "voices": ["nina", "sofia", "aliya", "omar", "jon", "bob", "maya", "sam"], "languages": ["ar", "bn", "de", "en", "es", "fr", "hi", "id", "it", "ja", "ko", "pa", "pt", "ru", "ur", "zh"], "device": "cpu", "dtype": "torch.bfloat16", "batch_size": 8, "backend": "publisher native torch eager"}
+{"model": "libra", "stage": "load", "seconds": 2.7302517819998684, "voices": ["nina", "sofia", "aliya", "omar", "jon", "bob", "maya", "sam"], "languages": ["ar", "bn", "de", "en", "es", "fr", "hi", "id", "it", "ja", "ko", "pa", "pt", "ru", "ur", "zh"], "device": "cpu", "dtype": "torch.bfloat16", "batch_size": 8, "backend": "publisher native torch eager"}
+START libra quick-en
+{"model": "libra", "stage": "load", "seconds": 2.262349760999996, "voices": ["nina", "sofia", "aliya", "omar", "jon", "bob", "maya", "sam"], "languages": ["ar", "bn", "de", "en", "es", "fr", "hi", "id", "it", "ja", "ko", "pa", "pt", "ru", "ur", "zh"], "device": "cpu", "dtype": "torch.bfloat16", "batch_size": 8, "threads": 1, "backend": "publisher native torch eager"}
+START libra quick-en
+Timeout (0:00:20)!
+Thread 0x00007fa532d49740 (most recent call first):
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 518 in _block
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 544 in _decode_step
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 601 in decode
+  File "<WORKSPACE>/asr-benchmark/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 157 in inference_mode
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 426 in decode
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/api.py", line 190 in synthesize
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 77 in synth
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 107 in <module>
+Timeout (0:00:20)!
+Thread 0x00007fa532d49740 (most recent call first):
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 462 in _causal_conv
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 522 in _block
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 544 in _decode_step
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 601 in decode
+  File "<WORKSPACE>/asr-benchmark/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 157 in inference_mode
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 426 in decode
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/api.py", line 190 in synthesize
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 77 in synth
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 107 in <module>
+{"model": "libra", "stage": "load", "seconds": 2.3111292830001275, "voices": ["nina", "sofia", "aliya", "omar", "jon", "bob", "maya", "sam"], "languages": ["ar", "bn", "de", "en", "es", "fr", "hi", "id", "it", "ja", "ko", "pa", "pt", "ru", "ur", "zh"], "device": "cpu", "dtype": "torch.bfloat16", "batch_size": 8, "threads": 4, "codec_compute": "FP32 promoted from exact FP16 stored values", "backend": "publisher native torch eager"}
+START libra quick-en
+{"model": "libra", "stage": "tts", "lang": "en", "status": "error", "id": "quick-en", "error": "RuntimeError('The size of tensor a (7) must match the size of tensor b (768) at non-singleton dimension 2')"}
+Traceback (most recent call last):
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 115, in <module>
+    st=time.perf_counter();a,sr,v=synth(turn['text'],('f' if model in ('sano-heart','sano-nano') and len(parts)==1 else turn['voice']),lang);a=np.asarray(a,np.float32).reshape(-1);assert len(a)>0 and np.isfinite(a).all(), 'empty or nonfinite audio';assert sr==24000
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 85, in synth
+    v='jon' if voice=='m' else 'nina';a=obj.synthesize(text,voice=v,lang=lang,seed=42);return a,obj.sample_rate,v
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/api.py", line 190, in synthesize
+    parts += [trim_end_blip(end_run_on(self.backend.decode(c), e, self.sample_rate, self.cfg.frame_rate), self.sample_rate), pause]
+                                       ^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 426, in decode
+    return self.decoder.decode(codes)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>/asr-benchmark/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 157, in inference_mode
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 601, in decode
+    y, S = _decode_step(self.params, S, seg[None], *self.aux(s, len(seg)), self.c)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 544, in _decode_step
+    h, pb, rb = _block(h, Bp, r, pb, rb)
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 522, in _block
+    h, hist = _causal_conv(_snake(x2, R["s1"]), R["c1"], hist, d)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 458, in _causal_conv
+    y = F.conv1d(xp.transpose(1, 2), w.permute(0, 2, 1), dilation=dilation).transpose(1, 2) + b
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~
+RuntimeError: The size of tensor a (7) must match the size of tensor b (768) at non-singleton dimension 2
+START libra quick-hi
+{"model": "libra", "stage": "tts", "lang": "hi", "status": "error", "id": "quick-hi", "error": "RuntimeError('The size of tensor a (7) must match the size of tensor b (768) at non-singleton dimension 2')"}
+Traceback (most recent call last):
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 115, in <module>
+    st=time.perf_counter();a,sr,v=synth(turn['text'],('f' if model in ('sano-heart','sano-nano') and len(parts)==1 else turn['voice']),lang);a=np.asarray(a,np.float32).reshape(-1);assert len(a)>0 and np.isfinite(a).all(), 'empty or nonfinite audio';assert sr==24000
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 85, in synth
+    v='jon' if voice=='m' else 'nina';a=obj.synthesize(text,voice=v,lang=lang,seed=42);return a,obj.sample_rate,v
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/api.py", line 190, in synthesize
+    parts += [trim_end_blip(end_run_on(self.backend.decode(c), e, self.sample_rate, self.cfg.frame_rate), self.sample_rate), pause]
+                                       ^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 426, in decode
+    return self.decoder.decode(codes)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>/asr-benchmark/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 157, in inference_mode
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 601, in decode
+    y, S = _decode_step(self.params, S, seg[None], *self.aux(s, len(seg)), self.c)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 544, in _decode_step
+    h, pb, rb = _block(h, Bp, r, pb, rb)
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 522, in _block
+    h, hist = _causal_conv(_snake(x2, R["s1"]), R["c1"], hist, d)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 458, in _causal_conv
+    y = F.conv1d(xp.transpose(1, 2), w.permute(0, 2, 1), dilation=dilation).transpose(1, 2) + b
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~
+RuntimeError: The size of tensor a (7) must match the size of tensor b (768) at non-singleton dimension 2
+START libra quick-bn
+{"model": "libra", "stage": "tts", "lang": "bn", "status": "error", "id": "quick-bn", "error": "RuntimeError('The size of tensor a (7) must match the size of tensor b (768) at non-singleton dimension 2')"}
+Traceback (most recent call last):
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 115, in <module>
+    st=time.perf_counter();a,sr,v=synth(turn['text'],('f' if model in ('sano-heart','sano-nano') and len(parts)==1 else turn['voice']),lang);a=np.asarray(a,np.float32).reshape(-1);assert len(a)>0 and np.isfinite(a).all(), 'empty or nonfinite audio';assert sr==24000
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 85, in synth
+    v='jon' if voice=='m' else 'nina';a=obj.synthesize(text,voice=v,lang=lang,seed=42);return a,obj.sample_rate,v
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/api.py", line 190, in synthesize
+    parts += [trim_end_blip(end_run_on(self.backend.decode(c), e, self.sample_rate, self.cfg.frame_rate), self.sample_rate), pause]
+                                       ^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 426, in decode
+    return self.decoder.decode(codes)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>/asr-benchmark/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 157, in inference_mode
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 601, in decode
+    y, S = _decode_step(self.params, S, seg[None], *self.aux(s, len(seg)), self.c)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 544, in _decode_step
+    h, pb, rb = _block(h, Bp, r, pb, rb)
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 522, in _block
+    h, hist = _causal_conv(_snake(x2, R["s1"]), R["c1"], hist, d)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 458, in _causal_conv
+    y = F.conv1d(xp.transpose(1, 2), w.permute(0, 2, 1), dilation=dilation).transpose(1, 2) + b
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~
+RuntimeError: The size of tensor a (7) must match the size of tensor b (768) at non-singleton dimension 2
+START libra quick-zh
+Timeout (0:00:20)!
+Thread 0x00007efcffd9a740 (most recent call first):
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 95 in _attn_out
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 150 in layer
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 325 in _step
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 411 in generate
+  File "<WORKSPACE>/asr-benchmark/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 157 in inference_mode
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/api.py", line 184 in synthesize
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 85 in synth
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 115 in <module>
+{"model": "libra", "stage": "tts", "lang": "zh", "status": "error", "id": "quick-zh", "error": "RuntimeError('The size of tensor a (7) must match the size of tensor b (768) at non-singleton dimension 2')"}
+Traceback (most recent call last):
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 115, in <module>
+    st=time.perf_counter();a,sr,v=synth(turn['text'],('f' if model in ('sano-heart','sano-nano') and len(parts)==1 else turn['voice']),lang);a=np.asarray(a,np.float32).reshape(-1);assert len(a)>0 and np.isfinite(a).all(), 'empty or nonfinite audio';assert sr==24000
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 85, in synth
+    v='jon' if voice=='m' else 'nina';a=obj.synthesize(text,voice=v,lang=lang,seed=42);return a,obj.sample_rate,v
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/api.py", line 190, in synthesize
+    parts += [trim_end_blip(end_run_on(self.backend.decode(c), e, self.sample_rate, self.cfg.frame_rate), self.sample_rate), pause]
+                                       ^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 426, in decode
+    return self.decoder.decode(codes)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>/asr-benchmark/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 157, in inference_mode
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 601, in decode
+    y, S = _decode_step(self.params, S, seg[None], *self.aux(s, len(seg)), self.c)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 544, in _decode_step
+    h, pb, rb = _block(h, Bp, r, pb, rb)
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 522, in _block
+    h, hist = _causal_conv(_snake(x2, R["s1"]), R["c1"], hist, d)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 458, in _causal_conv
+    y = F.conv1d(xp.transpose(1, 2), w.permute(0, 2, 1), dilation=dilation).transpose(1, 2) + b
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~
+RuntimeError: The size of tensor a (7) must match the size of tensor b (768) at non-singleton dimension 2
+{"model": "libra", "stage": "load", "seconds": 2.8377928959998826, "voices": ["nina", "sofia", "aliya", "omar", "jon", "bob", "maya", "sam"], "languages": ["ar", "bn", "de", "en", "es", "fr", "hi", "id", "it", "ja", "ko", "pa", "pt", "ru", "ur", "zh"], "device": "cpu", "dtype": "torch.bfloat16", "batch_size": 8, "threads": 1, "codec_compute": "FP32 promoted from exact FP16 stored values", "backend": "publisher native torch eager"}
+START libra quick-en
+{"model": "libra", "stage": "tts", "status": "ok", "lang": "en", "id": "quick-en", "duration": 4.32, "elapsed": 17.86589041100001, "file": "libra-quick-en.wav", "sha256": "4625f4abdb32431315002de139e239c8cae31fb71ecf641b2a4b4fbb4a74fe76", "peak_rss_mib": 2202.29296875, "peak": 0.8007384538650513}
+START libra quick-hi
+Timeout (0:00:20)!
+Thread 0x00007ffb3652e740 (most recent call first):
+  File "<WORKSPACE>/asr-benchmark/.venv/lib/python3.12/site-packages/torch/nn/functional.py", line 3059 in rms_norm
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 45 in _rms
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 84 in _attn_in
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 145 in layer
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 325 in _step
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 411 in generate
+  File "<WORKSPACE>/asr-benchmark/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 157 in inference_mode
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/api.py", line 184 in synthesize
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 92 in synth
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 122 in <module>
+{"model": "libra", "stage": "tts", "status": "ok", "lang": "hi", "id": "quick-hi", "duration": 2.88, "elapsed": 10.304175244999897, "file": "libra-quick-hi.wav", "sha256": "ef8b28f4f47d21235c3122f787263bb4684c1d129cfed412b5bef9d6f6924117", "peak_rss_mib": 2229.5625, "peak": 0.7559865713119507}
+START libra quick-bn
+{"model": "libra", "stage": "tts", "status": "ok", "lang": "bn", "id": "quick-bn", "duration": 2.4644583333333334, "elapsed": 7.685365610999952, "file": "libra-quick-bn.wav", "sha256": "9c3dc9be0debb510d3fda9d2a6c80cf2e4a3c030f65f207b9f5a8628670337db", "peak_rss_mib": 2229.5625, "peak": 0.8922555446624756}
+START libra quick-zh
+Timeout (0:00:20)!
+Thread 0x00007ffb3652e740 (most recent call first):
+  File "<WORKSPACE>/asr-benchmark/.venv/lib/python3.12/site-packages/torch/nn/functional.py", line 2498 in silu
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 95 in _attn_out
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 150 in layer
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 325 in _step
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/torch_backend.py", line 411 in generate
+  File "<WORKSPACE>/asr-benchmark/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 157 in inference_mode
+  File "/tmp/compact-tts/src/Libra-TTS-main/libra_tts/api.py", line 184 in synthesize
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 92 in synth
+  File "<WORKSPACE>/compact-tts-evidence/benchmark.py", line 122 in <module>
+{"model": "libra", "stage": "tts", "status": "ok", "lang": "zh", "id": "quick-zh", "duration": 1.84, "elapsed": 5.886028642999918, "file": "libra-quick-zh.wav", "sha256": "3b9487bdeabea979f9a7a64acc4abd94426725239cfb74079d1499431fba3690", "peak_rss_mib": 2229.5625, "peak": 0.6253924369812012}

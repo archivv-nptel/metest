@@ -1,0 +1,26 @@
+llama_cpp 0.3.38
+{"load_ms": 2515.012902000308, "threads": 6}
+{"backend": "bf16", "name": "short", "duration_s": 3.0, "repeat": 0, "ms": 4684.580814000583, "ref": "Good morning.", "hyp": "Good morning.", "wer": 0.0, "peak_rss_mib": 1391.1953125}
+{"backend": "bf16", "name": "short", "duration_s": 3.0, "repeat": 1, "ms": 1916.5827450005963, "ref": "Good morning.", "hyp": "Good morning.", "wer": 0.0, "peak_rss_mib": 1405.0703125}
+{"backend": "bf16", "name": "clean", "duration_s": 6.0, "repeat": 0, "ms": 3323.416420000285, "ref": "The quick brown fox jumps over the lazy dog. This is a speech recognition test.", "hyp": "The quick brown fox jumps over the lazy dog. This is a speech recognition test.", "wer": 0.0, "peak_rss_mib": 1421.203125}
+{"backend": "bf16", "name": "clean", "duration_s": 6.0, "repeat": 1, "ms": 766.4473349996115, "ref": "The quick brown fox jumps over the lazy dog. This is a speech recognition test.", "hyp": "The quick brown fox jumps over the lazy dog. This is a speech recognition test.", "wer": 0.0, "peak_rss_mib": 1421.203125}
+{"backend": "bf16", "name": "technical", "duration_s": 12.0, "repeat": 0, "ms": 1574.4673230001354, "ref": "The Python function returns a JSON object. The server uses HTTPS and a PostgreSQL database.", "hyp": "The Python function returns a JSON object. The server uses HTTPS and a POSTGRESQL database.", "wer": 0.0, "peak_rss_mib": 1457.828125}
+{"backend": "bf16", "name": "technical", "duration_s": 12.0, "repeat": 1, "ms": 2797.317982000095, "ref": "The Python function returns a JSON object. The server uses HTTPS and a PostgreSQL database.", "hyp": "The Python function returns a JSON object. The server uses HTTPS and a POSTGRESQL database.", "wer": 0.0, "peak_rss_mib": 1464.703125}
+{"load_ms": 3783.050140999876, "threads": 6}
+{"backend": "q4-onnx", "name": "short", "duration_s": 3.0, "repeat": 0, "ms": 1115.1133719995414, "ref": "Good morning.", "hyp": "Good morning.", "wer": 0.0, "peak_rss_mib": 977.671875}
+{"backend": "q4-onnx", "name": "short", "duration_s": 3.0, "repeat": 1, "ms": 908.0077270000402, "ref": "Good morning.", "hyp": "Good morning.", "wer": 0.0, "peak_rss_mib": 999.046875}
+{"backend": "q4-onnx", "name": "clean", "duration_s": 6.0, "repeat": 0, "ms": 1322.3738349997802, "ref": "The quick brown fox jumps over the lazy dog. This is a speech recognition test.", "hyp": "The quick brown fox jumps over the lazy dog. This is a speech recognition test.", "wer": 0.0, "peak_rss_mib": 1028.58984375}
+{"backend": "q4-onnx", "name": "clean", "duration_s": 6.0, "repeat": 1, "ms": 1821.951357999751, "ref": "The quick brown fox jumps over the lazy dog. This is a speech recognition test.", "hyp": "The quick brown fox jumps over the lazy dog. This is a speech recognition test.", "wer": 0.0, "peak_rss_mib": 1050.83984375}
+{"backend": "q4-onnx", "name": "technical", "duration_s": 12.0, "repeat": 0, "ms": 4464.19378399969, "ref": "The Python function returns a JSON object. The server uses HTTPS and a PostgreSQL database.", "hyp": "The Python function returns a JSON object. The server uses HTTPS and a POSTGRESQL database.", "wer": 0.0, "peak_rss_mib": 1112.37109375}
+{"backend": "q4-onnx", "name": "technical", "duration_s": 12.0, "repeat": 1, "ms": 4664.88150800069, "ref": "The Python function returns a JSON object. The server uses HTTPS and a PostgreSQL database.", "hyp": "The Python function returns a JSON object. The server uses HTTPS and a POSTGRESQL database.", "wer": 0.0, "peak_rss_mib": 1148.3359375}
+{"llm": "LFM3-1.7B-Q4_K_M", "threads": 4, "history_turns": 4, "TTFT_ms": 4775.867588999972, "generated_tokens": 23, "tokens_s_after_first": 3.7248247095669273, "total_ms": 10682.18579600034, "reply": "You asked me to remember 0.003 mm.</think>You asked me to remember 0.003 mm.", "peak_RSS_GiB": 1.9078559875488281}
+ENGINES LOAD 18.280669298000248
+INPUT 1 2.88
+INPUT 2 5.12
+INPUT 3 4.32
+INPUT 4 3.04
+INPUT 5 3.36
+METRICS {"turn_id": 1, "User_Audio_s": 1.344, "STT_ms": 530.4898620006497, "LLM_TTFT_ms": null, "TTS_First_Chunk_ms": null, "Voice_to_Voice_TTFA_ms": null, "Total_Turn_ms": 1010.8726509997723, "Barge_In_Abort_ms": 274.597573000392, "Peak_RSS_GiB": 2.9611740112304688, "transcript": "", "reply": "", "status": "interrupted"}
+TRANSCRIPT 2 What can you do for me?
+REPLY 2 I can help you with a variety of tasks. I can answer questions, write and edit text, explain concepts, and assist with coding or problem-solving. Just let me know what you need.
+METRICS {"turn_id": 2, "User_Audio_s": 1.44, "STT_ms": 414.51685300035024, "LLM_TTFT_ms": 1125.0872950004123, "TTS_First_Chunk_ms": 978.1381049997435, "Voice_to_Voice_TTFA_ms": 3571.3799359991754, "Total_Turn_ms": 8386.78678999986, "Barge_In_Abort_ms": null, "Peak_RSS_GiB": 3.09539794921875, "transcript": "What can you do for me?", "reply": "I can help you with a variety of tasks. I can answer questions, write and edit text, explain concepts, and assist with coding or problem-solving. Just let me know what you need.", "status": "ok"}

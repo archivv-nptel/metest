@@ -1,0 +1,54 @@
+{
+  "summary": [
+    {
+      "label": "Hindi first pass",
+      "combined_seconds": 123.08,
+      "calls": 8,
+      "audio_seconds": 121.68,
+      "inference_seconds": 105.28621496799951,
+      "output_rtfx": 1.1557068514333353,
+      "source_rtfx": 1.1397503465811984,
+      "peak_rss_mib": 4917.7578125,
+      "asr_scored": 8,
+      "asr_units": 1581,
+      "asr_edits": 160,
+      "cer_percent": 10.120177103099305
+    },
+    {
+      "label": "Bengali first pass (omissions)",
+      "combined_seconds": 108.16,
+      "calls": 8,
+      "audio_seconds": 106.75999999999999,
+      "inference_seconds": 100.85577526099996,
+      "output_rtfx": 1.058541265720488,
+      "source_rtfx": 1.1898178333313842,
+      "peak_rss_mib": 6011.21875,
+      "asr_scored": 8,
+      "asr_units": 1433,
+      "asr_edits": 175,
+      "cer_percent": 12.212142358688068
+    },
+    {
+      "label": "Bengali selected resegmented pass",
+      "combined_seconds": 136.0,
+      "calls": 16,
+      "audio_seconds": 133.0,
+      "inference_seconds": 109.63291916000071,
+      "output_rtfx": 1.2131392743989318,
+      "source_rtfx": 1.094561751337382,
+      "peak_rss_mib": 6011.21875,
+      "asr_scored": 16,
+      "asr_units": 1752,
+      "asr_edits": 232,
+      "cer_percent": 13.242009132420092
+    }
+  ],
+  "source_asr_seconds": 9.071342439000318,
+  "source_strict_wer_percent": 6.461538461538462,
+  "source_words": 325,
+  "source_errors": 21,
+  "all_repair_seconds": 74.78516839900021,
+  "native_calls": 35,
+  "successful_audio_calls": 37,
+  "failed_attempts": 1
+}

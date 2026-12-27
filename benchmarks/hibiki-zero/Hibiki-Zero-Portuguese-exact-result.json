@@ -1,0 +1,29 @@
+{
+  "id": "pt-120s",
+  "status": "ok",
+  "model": "hibiki-zero-3b-pytorch-bf16",
+  "input_seconds": 120,
+  "source_lang": "pt",
+  "target": "en",
+  "source_sha256": "eecfd5e680e88558ec3ff1a567389fbc63ba3c532d5bf0f3cd7be2e27f2b6835",
+  "source_reference": "todos participam na sociedade e usam os sistemas de transporte quase todos também reclamam desses sistemas de transporte viajantes que visitam países com impostos altos às vezes podem economizar uma quantia considerável de dinheiro especialmente em produtos como bebidas alcoólicas e tabaco todos participam na sociedade e usam os sistemas de transporte quase todos também reclamam desses sistemas de transporte viajantes que visitam países com impostos altos às vezes podem economizar uma quantia considerável de dinheiro especialmente em produtos como bebidas alcoólicas e tabaco todos participam na sociedade e usam os sistemas de transporte quase todos também reclamam desses sistemas de transporte viajantes que visitam países com impostos altos às vezes podem economizar uma quantia considerável de dinheiro especialmente em produtos como bebidas alcoólicas e tabaco todos participam na sociedade e usam os sistemas de transporte quase todos também reclamam desses sistemas de transporte",
+  "output_file": "pt-120s-to-en.wav",
+  "output_sha256": "2c5595d8e22f498c8af51f5b5f1935a32d9d0508823f713bec63b4cbd4140312",
+  "output_seconds": 118.4,
+  "translation_text": "Everyone participates in society and uses transportation systems. Almost everyone also complains about these transportation systems. People who visit high tax countries can sometimes save a considerable amount of money, especially on products such as soft drinks, alcoholic. Travelers who visit countries with high taxes can sometimes save a considerable amount of money, especially on products such as alcoholic beverages and tobacco. Everyone participates in society and uses transportation systems. Almost everyone also complains about these transportation systems. Travelers who visit countries with high taxes can sometimes save a considerable amount of money, especially on products such as drinks, alcohol, alcoholics. Travelers who visit countries with high taxes sometimes can save a considerable amount of money, especially on products such as alcoholic beverages and tobacco. Everyone participates in society and uses the transportation systems. Almost everyone also complains about these transportation systems. Travelers who visit countries with high taxes sometimes can save a considerable amount of money, especially on products such as drinks, alcohol, alcoholics. Travelers who visit countries with high taxes sometimes can save a considerable amount of money, especially on products like alcoholic beverages and tobacco. Everyone participates in society and uses transport systems. Almost everyone also complains about transportation systems.",
+  "encode_seconds": 4.877653475999978,
+  "generation_seconds": 537.4789464649984,
+  "decode_seconds": 9.040380775000813,
+  "total_seconds": 551.4433321450015,
+  "first_generated_token": {
+    "compute_seconds": 2.153703788000712,
+    "source_consumed_s": 0.08
+  },
+  "first_nonpad_text_token": {
+    "compute_seconds": 11.602142186999117,
+    "source_consumed_s": 2.16
+  },
+  "natural_eos": true,
+  "peak_rss_mib": 7264.09375,
+  "mode": "offline, batch source encoding; first token compute not live first audio"
+}

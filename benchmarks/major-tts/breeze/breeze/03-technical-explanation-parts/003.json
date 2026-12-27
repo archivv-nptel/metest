@@ -1,0 +1,1 @@
+{"id": "03-technical-explanation", "part": 3, "text": "During autoregressive generation, the key value cache stores earlier projections so they do not need to be recomputed.", "tts_s": 21.428791296999407, "duration": 7.92, "first_audio_s": 1.0171589390001827, "possible_cap_reached": false}

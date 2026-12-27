@@ -1,0 +1,70 @@
+loaded native CPU 1.397290697000244 torch.bfloat16 24000
+START 0 34 At twenty minutes past midnight, the research station received a signal that wasn't supposed to exist.
+{"i": 0, "text": "At twenty minutes past midnight, the research station received a signal that wasn't supposed to exist.", "audio_s": 6.4, "tts_s": 21.761068334999436, "sha256": "98aed00f75b735fde38b58f864167e19bc94ab762f0c263d74def8b82df941d4"}
+START 1 34 The observatory had been abandoned for nearly forty years.
+{"i": 1, "text": "The observatory had been abandoned for nearly forty years.", "audio_s": 3.92, "tts_s": 11.304625871000098, "sha256": "f1bb90299de76d846f3323a26d8951981b98a2b06dd591dbfe683fd9532d639f"}
+START 2 34 Its receiver was disconnected, its generator was empty, and the nearest road had collapsed in the winter flood.
+{"i": 2, "text": "Its receiver was disconnected, its generator was empty, and the nearest road had collapsed in the winter flood.", "audio_s": 7.2, "tts_s": 21.475341575999664, "sha256": "db528968435bbf5764486f6fcaf905f37d11d100b1e3d89d855dd9bbdfb26ed9"}
+START 3 34 Yet the signal returned every seventeen seconds, precisely on schedule.
+{"i": 3, "text": "Yet the signal returned every seventeen seconds, precisely on schedule.", "audio_s": 5.04, "tts_s": 14.391000239000277, "sha256": "e3d34a47a03e17086189b69ae055e56e550fa504e75a30c8e07b1b1660cc6317"}
+START 4 34 Doctor Elena Voss asked her assistant to compare the waveform against the previous night's recordings.
+{"i": 4, "text": "Doctor Elena Voss asked her assistant to compare the waveform against the previous night's recordings.", "audio_s": 6.08, "tts_s": 17.968029831999957, "sha256": "b05116c9c7c977b3e9243b762f56b841f57e3bc3fa0678f3cb78af566dc0e698"}
+START 5 34 At first, the pattern resembled ordinary radio interference.
+{"i": 5, "text": "At first, the pattern resembled ordinary radio interference.", "audio_s": 4.4, "tts_s": 12.776894997999989, "sha256": "49a2161e4c4816d2c2e6bcc093b4515898fbbe141f102cb065a316e1fad5c2ae"}
+START 6 34 Then they noticed a narrow spectral peak near eleven kilohertz.
+{"i": 6, "text": "Then they noticed a narrow spectral peak near eleven kilohertz.", "audio_s": 4.48, "tts_s": 13.47756710900012, "sha256": "27db4c57398287330f7412eca7cc6dde7c5eaac5d2e1dcf5a0137621649bceba"}
+START 7 34 It was too stable to be accidental.
+{"i": 7, "text": "It was too stable to be accidental.", "audio_s": 2.8, "tts_s": 8.354161097000542, "sha256": "c7b84326d46f57b1c8b4d6a18dd66fe0928b5ba7a84754d26760f62008504d30"}
+START 8 34 Elena explained that a Fourier transform separates a time domain signal into frequency components, much as a prism separates white
+{"i": 8, "text": "Elena explained that a Fourier transform separates a time domain signal into frequency components, much as a prism separates white", "audio_s": 8.72, "tts_s": 26.023407878999933, "sha256": "edaf94a5ceba784317133f7f83f834aa24d02d2cf3bf9b0dfdbf0f77a659c424"}
+START 9 34 light into a spectrum.
+{"i": 9, "text": "light into a spectrum.", "audio_s": 1.84, "tts_s": 5.449340191999909, "sha256": "f16338b912cecc3336527a6c976c28b7b8e88a153ee852842ab513e131425827"}
+START 10 34 A repeating impulse creates a distinctive sequence of harmonics.
+{"i": 10, "text": "A repeating impulse creates a distinctive sequence of harmonics.", "audio_s": 4.72, "tts_s": 13.712164978999681, "sha256": "a1ac7c740f5eea066f1bca038aa1894ff74a67a1970622c96ad40ed3986fc615"}
+START 11 34 If the phase changes, the peaks can shift even when the underlying source remains constant.
+{"i": 11, "text": "If the phase changes, the peaks can shift even when the underlying source remains constant.", "audio_s": 6.24, "tts_s": 18.069124895999266, "sha256": "91ed3b70759c60613e325b26e6bb6204970c622e715909712931c3100b8db027"}
+START 12 34 But this signal had another feature: its amplitude increased whenever someone spoke inside the control room.
+{"i": 12, "text": "But this signal had another feature: its amplitude increased whenever someone spoke inside the control room.", "audio_s": 6.96, "tts_s": 20.646512786999665, "sha256": "72997a0ee1c2b6e9ec104d854e7f8a22cec759f88c0e1bc6710b67f308ffa169"}
+START 13 34 They switched off the microphones and repeated the experiment.
+{"i": 13, "text": "They switched off the microphones and repeated the experiment.", "audio_s": 3.92, "tts_s": 11.183784199000002, "sha256": "9b9f10c39da97b4786c9418156ac29aafc3b32f4bcda0e1d75a0d8dd70151cf4"}
+START 14 34 Nothing changed.
+{"i": 14, "text": "Nothing changed.", "audio_s": 1.36, "tts_s": 3.991189401000156, "sha256": "9717b0e179a2d6f9262dcfddfd742928f1bde7fee084674cb95c3c4268c2b36b"}
+START 15 34 They isolated the battery, removed the antenna cable, and watched the spectrum analyzer.
+{"i": 15, "text": "They isolated the battery, removed the antenna cable, and watched the spectrum analyzer.", "audio_s": 5.76, "tts_s": 17.32055933399988, "sha256": "3a3486a7363bce01dd4c766e770e7ca062274beb6f6bfbb3ff6de1fb20a57c9a"}
+START 16 34 The peak was still there.
+{"i": 16, "text": "The peak was still there.", "audio_s": 2.16, "tts_s": 5.952621356000236, "sha256": "23055d8d4c0df94f6cb1902398ab9f5d90fc9210a05d797f8ef9f6d87e764c26"}
+START 17 34 A careful scientist would investigate measurement artifacts, faulty shielding, and electromagnetic coupling before proposing an
+{"i": 17, "text": "A careful scientist would investigate measurement artifacts, faulty shielding, and electromagnetic coupling before proposing an", "audio_s": 8.48, "tts_s": 25.749205326000265, "sha256": "cc8a8534fbd3e726fd193df1c37ec7c9337e87adf8dc852cf3423287199c3fd1"}
+START 18 34 extraordinary explanation.
+{"i": 18, "text": "extraordinary explanation.", "audio_s": 2.16, "tts_s": 6.510644128000422, "sha256": "633c6a58f820eab4309e661e33df27a3a60cd8bd9a4d78773da49977ea26ac19"}
+START 19 34 Elena checked the calibration reference.
+{"i": 19, "text": "Elena checked the calibration reference.", "audio_s": 2.8, "tts_s": 8.358986825999636, "sha256": "6bdefdd059f7fe5327e83c260fb535f512e6416aad33d52a1369fc04184815fb"}
+START 20 34 Her assistant checked the equipment inventory.
+{"i": 20, "text": "Her assistant checked the equipment inventory.", "audio_s": 2.8632916666666666, "tts_s": 8.667317955999351, "sha256": "cd160ecedc433d0ee01aebe17149f6f8c2075786414204878f590ffc072a487a"}
+START 21 34 Neither found anything unusual.
+{"i": 21, "text": "Neither found anything unusual.", "audio_s": 2.8, "tts_s": 7.501280968999708, "sha256": "a6761d6792d9c64df9dff915f905fa9637d201f6ed7d9d90607f7117e1623383"}
+START 22 34 Suddenly the monitor displayed a timestamp dated forty years earlier.
+{"i": 22, "text": "Suddenly the monitor displayed a timestamp dated forty years earlier.", "audio_s": 4.8, "tts_s": 13.790278547000526, "sha256": "3e64bf659fdbd6101612a198db8bac68deb81b92f347831fe155eb6b01218c12"}
+START 23 34 A message appeared beneath it, written in plain English.
+{"i": 23, "text": "A message appeared beneath it, written in plain English.", "audio_s": 4.32, "tts_s": 12.240192410000418, "sha256": "8ebd927d8464b1201f127649d84bc7e165eb2b01f4669a0f8bbdbc3d025d5272"}
+START 24 34 Please do not repeat the experiment.
+{"i": 24, "text": "Please do not repeat the experiment.", "audio_s": 2.72, "tts_s": 7.907859722000467, "sha256": "42dd9def1e59036b312de0ce419cd4efbb06904fadffa4a73ad11b56a7c79616"}
+START 25 34 Elena stared at her assistant.
+{"i": 25, "text": "Elena stared at her assistant.", "audio_s": 2.32, "tts_s": 6.507474302999981, "sha256": "5f6026a77b3b5c34263ef45d1bfab14ab892c4e3b1fcc20a3aaeebd596c82595"}
+START 26 34 Had he typed that message?
+{"i": 26, "text": "Had he typed that message?", "audio_s": 1.84, "tts_s": 4.878590708999582, "sha256": "cfd9d233d6a7e8c9c9decd63fdcca0d5c444267ed27f2294eefd2832dba02e98"}
+START 27 34 He shook his head.
+{"i": 27, "text": "He shook his head.", "audio_s": 1.36, "tts_s": 3.7636235630006922, "sha256": "34b874db013f882bef84cefc1669c0b747b048a615db6f4197b75093ae392f5d"}
+START 28 34 The clock reached twelve forty-three, then jumped backward by one minute.
+{"i": 28, "text": "The clock reached twelve forty-three, then jumped backward by one minute.", "audio_s": 4.8, "tts_s": 13.94025198000054, "sha256": "6b3d374de5a4f5e551cd583c1d151ec421b0760de678c0733c9bc9b2ef6bf9cf"}
+START 29 34 All the instruments remained operational, except the thermometer, which reported a temperature below absolute zero.
+{"i": 29, "text": "All the instruments remained operational, except the thermometer, which reported a temperature below absolute zero.", "audio_s": 7.12, "tts_s": 21.215193678000105, "sha256": "e9705cc50ffa36de518a10127656e671464bb77fdddbd4cbf48e7f8a42ff1b84"}
+START 30 34 That reading was physically impossible under the stated conditions.
+{"i": 30, "text": "That reading was physically impossible under the stated conditions.", "audio_s": 4.48, "tts_s": 12.453550474999247, "sha256": "6ca1ec1daab3fa25b3558975ca4ca84344a2e840c682d512a14c5ef2c8d6fa1d"}
+START 31 34 The obvious conclusion was that the instrument had failed.
+{"i": 31, "text": "The obvious conclusion was that the instrument had failed.", "audio_s": 4.0, "tts_s": 11.354100180000387, "sha256": "daf8ae5c94979b6e01ca9e3e9f24db82b693590632a894fe3366d9464cad546b"}
+START 32 34 But when Elena opened the laboratory door, the corridor on the other side was not the corridor she remembered.
+{"i": 32, "text": "But when Elena opened the laboratory door, the corridor on the other side was not the corridor she remembered.", "audio_s": 6.56, "tts_s": 19.045383505000245, "sha256": "8055565a10a0fa5938a0a27d87ae9a3e68cfe8985bf5fecf9996ed2b7c7c5957"}
+START 33 34 It was the station as it had looked forty years ago, on the night it was abandoned.
+{"i": 33, "text": "It was the station as it had looked forty years ago, on the night it was abandoned.", "audio_s": 5.44, "tts_s": 15.810525523999786, "sha256": "53257ca8b79d99a30744df008a18f62efc1aa35c3ea4827688c574fc5371a380"}
+{"name": "libra", "backend": "native Torch eager CPU, BF16 talker, exact stored FP16 codec promoted FP32 with kernel layout conversion", "source_revision": "b5db690a9158d5e83e5f61b359682842f382c0d5", "audio_s": 154.16329166666668, "tts_s": 443.55185388100017, "load_s": 1.397290697000244, "parts": 34, "sha256": "bfc4de3b246f64e7b87392ee83aa0fb6968543432fe3adedf48f96894a6ea82b", "peak_rss_mib": 3093.51953125, "file": "<WORKSPACE>/major-tts-evidence/previous/libra-long-story.wav"}

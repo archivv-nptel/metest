@@ -1,0 +1,11 @@
+test_clause (test_units.Units.test_clause) ... ok
+test_decimal (test_units.Units.test_decimal) ... ok
+test_long (test_units.Units.test_long) ... ok
+test_tags (test_units.Units.test_tags) ... ok
+test_cancel_no_leak (test_pipeline.PipelineTests.test_cancel_no_leak) ... ok
+test_empty (test_pipeline.PipelineTests.test_empty) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 3.441s
+
+OK

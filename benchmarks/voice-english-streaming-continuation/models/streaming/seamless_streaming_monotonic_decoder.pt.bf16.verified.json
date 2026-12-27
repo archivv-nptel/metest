@@ -1,0 +1,11 @@
+{
+  "name": "seamless_streaming_monotonic_decoder.pt",
+  "source_bytes": 4273639264,
+  "source_sha256": "7797deda337f51f124450857f9aa851e4a869efeb9078aa7c57966f52af6335c",
+  "converted_bytes": 2137021121,
+  "converted_sha256": "58f11e728664eaef3fec90de7ed74274d7c89f1de29eaf37180bf150206beb38",
+  "tensors": 1036,
+  "param_elements_including_aliases": 1330567192,
+  "conversion": "float tensors -> BF16, exact cast; unchanged integer tensors; matching storage views share tensors",
+  "seconds": 11.5616653889997
+}

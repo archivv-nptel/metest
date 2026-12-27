@@ -1,0 +1,144 @@
+ENGINES LOAD 14.70171809600015
+INPUT 1 2.08
+FIXTURE_VAD 1 1
+INPUT 2 4.96
+FIXTURE_VAD 2 1
+INPUT 3 4.32
+FIXTURE_VAD 3 1
+INPUT 4 3.04
+FIXTURE_VAD 4 1
+INPUT 5 3.12
+FIXTURE_VAD 5 1
+TRANSCRIPT 1 Hey, can you tell me what you do?
+REPLY 1 I'm a Liquid Foundation Model, or LFM for short. I was built by Liquid AI and am designed to run efficiently on devices like phones, laptops, and other edge hardware. My goal is to provide helpful responses while keeping things fast and private. What would you like to know more about?
+METRICS {"turn_id": 1, "User_Audio_s": 2.08, "STT_ms": 2081.117230000018, "LLM_TTFT_ms": 2967.1986869998364, "TTS_First_Chunk_ms": 1214.639258000716, "Voice_to_Voice_TTFA_ms": 10180.33589999959, "Total_Turn_ms": 28850.185614999646, "Barge_In_Abort_ms": null, "Peak_RSS_GiB": 3.1542510986328125, "transcript": "Hey, can you tell me what you do?", "reply": "I'm a Liquid Foundation Model, or LFM for short. I was built by Liquid AI and am designed to run efficiently on devices like phones, laptops, and other edge hardware. My goal is to provide helpful responses while keeping things fast and private. What would you like to know more about?", "status": "ok"}
+TRANSCRIPT 2 What does 0.003 millimeters mean, and what is the 99th item?
+REPLY 2 0.003 millimeters is 3 micrometers, which is a very small unit of length used in precision measurements like engineering or microscopy.
+
+As for the "99th item," I don't have access to any specific list or sequence you're referring to. Could you clarify what list or context you mean? For example, are you asking about an item number from a product catalog, a database entry, or something else entirely?
+METRICS {"turn_id": 2, "User_Audio_s": 4.928, "STT_ms": 2557.463901000119, "LLM_TTFT_ms": 2332.963094999286, "TTS_First_Chunk_ms": 440.6196070003716, "Voice_to_Voice_TTFA_ms": 13138.140672999725, "Total_Turn_ms": 31382.85341899973, "Barge_In_Abort_ms": null, "Peak_RSS_GiB": 3.195545196533203, "transcript": "What does 0.003 millimeters mean, and what is the 99th item?", "reply": "0.003 millimeters is 3 micrometers, which is a very small unit of length used in precision measurements like engineering or microscopy.\n\nAs for the \"99th item,\" I don't have access to any specific list or sequence you're referring to. Could you clarify what list or context you mean? For example, are you asking about an item number from a product catalog, a database entry, or something else entirely?", "status": "ok"}
+TRANSCRIPT 3 Tell me a long, scary story about an empty station at midnight.
+METRICS {"turn_id": 3, "User_Audio_s": 4.224, "STT_ms": 3677.5934439992852, "LLM_TTFT_ms": 2067.1903649999877, "TTS_First_Chunk_ms": 547.2524670003622, "Voice_to_Voice_TTFA_ms": 12513.63319199936, "Total_Turn_ms": 14685.398251999686, "Barge_In_Abort_ms": 383.8520819999758, "Peak_RSS_GiB": 3.195545196533203, "transcript": "Tell me a long, scary story about an empty station at midnight.", "reply": "Once, in the deep reaches of a forgotten space station orbiting a dead star, there was an", "status": "interrupted"}
+TRANSCRIPT 4 Stop the story and tell me a quick joke instead.
+REPLY 4 Sure! Here's a quick one:
+
+Why do programmers prefer dark mode? Because light attracts bugs. 
+
+Want me to go on with that or something else?
+METRICS {"turn_id": 4, "User_Audio_s": 3.168, "STT_ms": 2075.0751750001655, "LLM_TTFT_ms": 11447.445017999598, "TTS_First_Chunk_ms": 456.1148069997216, "Voice_to_Voice_TTFA_ms": 18274.95326999906, "Total_Turn_ms": 24874.312580998776, "Barge_In_Abort_ms": null, "Peak_RSS_GiB": 3.2344589233398438, "transcript": "Stop the story and tell me a quick joke instead.", "reply": "Sure! Here's a quick one:\n\nWhy do programmers prefer dark mode? Because light attracts bugs. \n\nWant me to go on with that or something else?", "status": "ok"}
+TRANSCRIPT 5 What was the exact measurement I mentioned earlier?
+REPLY 5 You mentioned 0.003 millimeters earlier, which is equal to 3 micrometers (µm). That's a very precise measurement—thousandths of a millimeter.
+
+Is there anything else you'd like to know?
+METRICS {"turn_id": 5, "User_Audio_s": 3.04, "STT_ms": 2035.2022589995613, "LLM_TTFT_ms": 1175.9691899997051, "TTS_First_Chunk_ms": 358.94251499939855, "Voice_to_Voice_TTFA_ms": 11279.952046999824, "Total_Turn_ms": 21283.76669499903, "Barge_In_Abort_ms": null, "Peak_RSS_GiB": 3.244190216064453, "transcript": "What was the exact measurement I mentioned earlier?", "reply": "You mentioned 0.003 millimeters earlier, which is equal to 3 micrometers (\u00b5m). That's a very precise measurement\u2014thousandths of a millimeter.\n\nIs there anything else you'd like to know?", "status": "ok"}
+COMPLETE balanced
+[
+  {
+    "turn_id": 1,
+    "User_Audio_s": 2.08,
+    "STT_ms": 2081.117230000018,
+    "LLM_TTFT_ms": 2967.1986869998364,
+    "TTS_First_Chunk_ms": 1214.639258000716,
+    "Voice_to_Voice_TTFA_ms": 10180.33589999959,
+    "Total_Turn_ms": 28850.185614999646,
+    "Barge_In_Abort_ms": null,
+    "Peak_RSS_GiB": 3.1542510986328125,
+    "transcript": "Hey, can you tell me what you do?",
+    "reply": "I'm a Liquid Foundation Model, or LFM for short. I was built by Liquid AI and am designed to run efficiently on devices like phones, laptops, and other edge hardware. My goal is to provide helpful responses while keeping things fast and private. What would you like to know more about?",
+    "status": "ok",
+    "case": 1,
+    "reference": "Hey can you tell me what you do?",
+    "raw_input_s": 2.08,
+    "profile": "balanced",
+    "llm_affinity": "{0, 1, 2}",
+    "tts_affinity": "{8, 7}",
+    "assistant_audio_s": 16.64
+  },
+  {
+    "turn_id": 2,
+    "User_Audio_s": 4.928,
+    "STT_ms": 2557.463901000119,
+    "LLM_TTFT_ms": 2332.963094999286,
+    "TTS_First_Chunk_ms": 440.6196070003716,
+    "Voice_to_Voice_TTFA_ms": 13138.140672999725,
+    "Total_Turn_ms": 31382.85341899973,
+    "Barge_In_Abort_ms": null,
+    "Peak_RSS_GiB": 3.195545196533203,
+    "transcript": "What does 0.003 millimeters mean, and what is the 99th item?",
+    "reply": "0.003 millimeters is 3 micrometers, which is a very small unit of length used in precision measurements like engineering or microscopy.\n\nAs for the \"99th item,\" I don't have access to any specific list or sequence you're referring to. Could you clarify what list or context you mean? For example, are you asking about an item number from a product catalog, a database entry, or something else entirely?",
+    "status": "ok",
+    "case": 2,
+    "reference": "What does zero point zero zero three millimeters mean and what is the ninety-ninth item?",
+    "raw_input_s": 4.96,
+    "profile": "balanced",
+    "llm_affinity": "{0, 1, 2}",
+    "tts_affinity": "{8, 7}",
+    "assistant_audio_s": 23.44
+  },
+  {
+    "turn_id": 3,
+    "User_Audio_s": 4.224,
+    "STT_ms": 3677.5934439992852,
+    "LLM_TTFT_ms": 2067.1903649999877,
+    "TTS_First_Chunk_ms": 547.2524670003622,
+    "Voice_to_Voice_TTFA_ms": 12513.63319199936,
+    "Total_Turn_ms": 14685.398251999686,
+    "Barge_In_Abort_ms": 383.8520819999758,
+    "Peak_RSS_GiB": 3.195545196533203,
+    "transcript": "Tell me a long, scary story about an empty station at midnight.",
+    "reply": "Once, in the deep reaches of a forgotten space station orbiting a dead star, there was an",
+    "status": "interrupted",
+    "case": 3,
+    "reference": "Tell me a long, scary story about an empty station at midnight.",
+    "raw_input_s": 4.32,
+    "profile": "balanced",
+    "llm_affinity": "{0, 1, 2}",
+    "tts_affinity": "{8, 7}",
+    "Interrupt_injection_to_clear_ms": 547.609614999601,
+    "Old_packets_after_clear": 0,
+    "Discarded_buffered_samples": 10169,
+    "assistant_audio_s": 0.7762916666666667
+  },
+  {
+    "turn_id": 4,
+    "User_Audio_s": 3.168,
+    "STT_ms": 2075.0751750001655,
+    "LLM_TTFT_ms": 11447.445017999598,
+    "TTS_First_Chunk_ms": 456.1148069997216,
+    "Voice_to_Voice_TTFA_ms": 18274.95326999906,
+    "Total_Turn_ms": 24874.312580998776,
+    "Barge_In_Abort_ms": null,
+    "Peak_RSS_GiB": 3.2344589233398438,
+    "transcript": "Stop the story and tell me a quick joke instead.",
+    "reply": "Sure! Here's a quick one:\n\nWhy do programmers prefer dark mode? Because light attracts bugs. \n\nWant me to go on with that or something else?",
+    "status": "ok",
+    "case": 5,
+    "reference": "Stop the story and tell me a quick joke instead.",
+    "raw_input_s": 3.12,
+    "profile": "balanced",
+    "llm_affinity": "{0, 1, 2}",
+    "tts_affinity": "{8, 7}",
+    "assistant_audio_s": 8.88
+  },
+  {
+    "turn_id": 5,
+    "User_Audio_s": 3.04,
+    "STT_ms": 2035.2022589995613,
+    "LLM_TTFT_ms": 1175.9691899997051,
+    "TTS_First_Chunk_ms": 358.94251499939855,
+    "Voice_to_Voice_TTFA_ms": 11279.952046999824,
+    "Total_Turn_ms": 21283.76669499903,
+    "Barge_In_Abort_ms": null,
+    "Peak_RSS_GiB": 3.244190216064453,
+    "transcript": "What was the exact measurement I mentioned earlier?",
+    "reply": "You mentioned 0.003 millimeters earlier, which is equal to 3 micrometers (\u00b5m). That's a very precise measurement\u2014thousandths of a millimeter.\n\nIs there anything else you'd like to know?",
+    "status": "ok",
+    "case": 4,
+    "reference": "What was the exact measurement I mentioned earlier?",
+    "raw_input_s": 3.04,
+    "profile": "balanced",
+    "llm_affinity": "{0, 1, 2}",
+    "tts_affinity": "{8, 7}",
+    "assistant_audio_s": 11.6
+  }
+]

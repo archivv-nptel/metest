@@ -1,0 +1,102 @@
+{
+  "_id": "698a043aab53f6db127bae48",
+  "id": "kyutai/hibiki-zero-3b-pytorch-bf16",
+  "private": false,
+  "pipeline_tag": "audio-to-audio",
+  "tags": [
+    "hibiki",
+    "audio-to-audio",
+    "fr",
+    "es",
+    "pt",
+    "de",
+    "en",
+    "arxiv:2410.00037",
+    "arxiv:2502.03382",
+    "arxiv:2602.11072",
+    "base_model:kyutai/hibiki-zero-3b-pytorch-bf16",
+    "base_model:finetune:kyutai/hibiki-zero-3b-pytorch-bf16",
+    "region:us"
+  ],
+  "downloads": 4880,
+  "likes": 61,
+  "modelId": "kyutai/hibiki-zero-3b-pytorch-bf16",
+  "author": "kyutai",
+  "sha": "73175ce6243f8ad66b2138b0264a80044b35c1bd",
+  "lastModified": "2026-02-12T15:35:39.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {
+    "model_type": "hibiki"
+  },
+  "cardData": {
+    "language": [
+      "fr",
+      "es",
+      "pt",
+      "de",
+      "en"
+    ],
+    "metrics": [
+      "bleu",
+      "comet"
+    ],
+    "base_model": [
+      "kyutai/hibiki-zero-3b-pytorch-bf16"
+    ],
+    "pipeline_tag": "audio-to-audio"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "cb87b8993e605b700588c296c11e268bc270827c",
+      "size": 6162
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "7388d8998eed7a648e196f664db815a40488d1e9",
+      "size": 1675
+    },
+    {
+      "rfilename": "hibiki-pytorch-77f82164@110.safetensors",
+      "blobId": "ae175ca6997350302afbe79adbba1c831de97994",
+      "size": 6263420344,
+      "lfs": {
+        "sha256": "cd78e453b3b80299255bea02be439bcc2552b57c03cd82dbf0e9792e20100db8",
+        "size": 6263420344,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "mimi-pytorch-e351c8d8@125.safetensors",
+      "blobId": "c8d5e4cd18a5c1ce05bb89d81144a46cf1b9076c",
+      "size": 384644900,
+      "lfs": {
+        "sha256": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+        "size": 384644900,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "tokenizer_spm_48k_multi6_2.model",
+      "blobId": "e3d3dac8d55cf70915d8a4b1915becbdb89b828a",
+      "size": 857314,
+      "lfs": {
+        "sha256": "c22110fb855aa049e17346ea2e88355bdd664f06cbfd09948380ab5e85b39697",
+        "size": 857314,
+        "pointerSize": 131
+      }
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2026-02-09T15:58:50.000Z",
+  "usedStorage": 6648922558,
+  "hashAlgorithm": "sha1",
+  "storageVersion": 1
+}

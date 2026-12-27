@@ -1,0 +1,19 @@
+{
+  "Cohere 2B": 4294823566,
+  "Cohere Nano": 912147414,
+  "OmniASR 300M": 1303983984,
+  "Whisper Small INT8": 483546902,
+  "Mythos 0.8B Q4_K_M": 529303360,
+  "Qwen 0.8B Q4_K_M": 532517120,
+  "LFM3 1.7B Q4_K_M": 1099627808,
+  "Phonon31 en Q8": 64512352,
+  "Phonon40 en Q8": 74553568,
+  "Phonon40 hi Q8": 74553568,
+  "MMS ben": 145255160,
+  "MMS hin": 145253624,
+  "MMS spa": 145232888,
+  "MMS fra": 145232120,
+  "Seamless v2 Large BF16": 4618779474,
+  "Breeze TTS 2 Q4_K": 2538909376,
+  "Flite": "FFmpeg libflite system voice slt"
+}

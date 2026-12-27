@@ -1,0 +1,90 @@
+{
+  "id": "02-bengali-english-library",
+  "natural_seconds": 123.68,
+  "tempo_factor": 1.0306666666666666,
+  "exact_seconds": 120.0,
+  "size": 3840078,
+  "sha256": "638b7211383d62fc579b6cd0f4835dc130ade70c725918e3957c1a5d7922c388",
+  "timeline": [
+    {
+      "id": "02-bengali-english-library-1-source",
+      "start": 0.0,
+      "end": 12.248382923673999
+    },
+    {
+      "id": "02-bengali-english-library-1-direct",
+      "start": 12.636481241914618,
+      "end": 19.835705045278136
+    },
+    {
+      "id": "02-bengali-english-library-1-reply-en",
+      "start": 20.22380336351876,
+      "end": 26.58861578266494
+    },
+    {
+      "id": "02-bengali-english-library-1-reply-bn",
+      "start": 26.976714100905564,
+      "end": 33.39974126778784
+    },
+    {
+      "id": "02-bengali-english-library-2-source",
+      "start": 33.78783958602846,
+      "end": 44.54592496765847
+    },
+    {
+      "id": "02-bengali-english-library-2-direct",
+      "start": 44.934023285899094,
+      "end": 50.69728331177232
+    },
+    {
+      "id": "02-bengali-english-library-2-reply-en",
+      "start": 51.08538163001294,
+      "end": 56.596377749029756
+    },
+    {
+      "id": "02-bengali-english-library-2-reply-bn",
+      "start": 56.98447606727038,
+      "end": 60.98188874514877
+    },
+    {
+      "id": "02-bengali-english-library-3-source",
+      "start": 61.369987063389395,
+      "end": 72.45407503234154
+    },
+    {
+      "id": "02-bengali-english-library-3-direct",
+      "start": 72.84217335058214,
+      "end": 79.01293661060804
+    },
+    {
+      "id": "02-bengali-english-library-3-reply-en",
+      "start": 79.40103492884865,
+      "end": 84.98965071151359
+    },
+    {
+      "id": "02-bengali-english-library-3-reply-bn",
+      "start": 85.3777490297542,
+      "end": 91.04398447606728
+    },
+    {
+      "id": "02-bengali-english-library-4-source",
+      "start": 91.4320827943079,
+      "end": 103.13712807244502
+    },
+    {
+      "id": "02-bengali-english-library-4-direct",
+      "start": 103.52522639068565,
+      "end": 109.77360931435965
+    },
+    {
+      "id": "02-bengali-english-library-4-reply-en",
+      "start": 110.16170763260027,
+      "end": 114.89650711513585
+    },
+    {
+      "id": "02-bengali-english-library-4-reply-bn",
+      "start": 115.28460543337646,
+      "end": 120.00000000000001
+    }
+  ]
+}

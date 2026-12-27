@@ -1,0 +1,57 @@
+[
+  {
+    "model": "omni",
+    "complete": 31,
+    "planned": 31,
+    "scored": 31,
+    "audio_s": 537.43,
+    "tts_s": 3797.673,
+    "speed_x": 0.142,
+    "english_full_WER_pct": 3.877,
+    "english_full_scored": 13
+  },
+  {
+    "model": "ming",
+    "complete": 22,
+    "planned": 22,
+    "scored": 22,
+    "audio_s": 418.8,
+    "tts_s": 618.136,
+    "speed_x": 0.678,
+    "english_full_WER_pct": 7.157,
+    "english_full_scored": 13
+  },
+  {
+    "model": "qwen06",
+    "complete": 0,
+    "planned": 25,
+    "scored": 0,
+    "audio_s": 0,
+    "tts_s": 0,
+    "speed_x": null,
+    "english_full_WER_pct": null,
+    "english_full_scored": 0
+  },
+  {
+    "model": "qwen17",
+    "complete": 0,
+    "planned": 25,
+    "scored": 0,
+    "audio_s": 0,
+    "tts_s": 0,
+    "speed_x": null,
+    "english_full_WER_pct": null,
+    "english_full_scored": 0
+  },
+  {
+    "model": "breeze",
+    "complete": 0,
+    "planned": 17,
+    "scored": 0,
+    "audio_s": 0,
+    "tts_s": 0,
+    "speed_x": null,
+    "english_full_WER_pct": null,
+    "english_full_scored": 0
+  }
+]

@@ -1,0 +1,16 @@
+PROCESSOR_READY 1.8133191590000024
+[transformers] Instantiating a decoder SeamlessM4Tv2Attention without passing `layer_idx` is not recommended and will lead to errors during the forward call, if caching is used. Please make sure to provide a `layer_idx` when creating this class.
+Loading weights:   0%|          | 0/2232 [00:00<?, ?it/s]Loading weights:  15%|█▍        | 329/2232 [00:00<00:00, 3284.29it/s]Loading weights:  29%|██▉       | 658/2232 [00:00<00:00, 3280.53it/s]Loading weights:  45%|████▍     | 1004/2232 [00:00<00:00, 3360.20it/s]Loading weights:  60%|██████    | 1341/2232 [00:00<00:00, 3316.86it/s]Loading weights: 100%|██████████| 2232/2232 [00:00<00:00, 4750.08it/s]
+{"type": "load", "seconds": 4.405552296000224, "threads": 6, "sample_rate": 16000, "dtype": "torch.bfloat16", "process_peak_mib": 824.26171875, "text_target_codes": ["afr", "amh", "arb", "ary", "arz", "asm", "azj", "bel", "ben", "bos", "bul", "cat", "ceb", "ces", "ckb", "cmn", "cmn_Hant", "cym", "dan", "deu", "ell", "eng", "est", "eus", "fin", "fra", "fuv", "gaz", "gle", "glg", "guj", "heb", "hin", "hrv", "hun", "hye", "ibo", "ind", "isl", "ita", "jav", "jpn", "kan", "kat", "kaz", "khk", "khm", "kir", "kor", "lao", "lit", "lug", "luo", "lvs", "mai", "mal", "mar", "mkd", "mlt", "mni", "mya", "nld", "nno", "nob", "npi", "nya", "ory", "pan", "pbt", "pes", "pol", "por", "ron", "rus", "sat", "slk", "slv", "sna", "snd", "som", "spa", "srp", "swe", "swh", "tam", "tel", "tgk", "tgl", "tha", "tur", "ukr", "urd", "uzn", "vie", "yor", "yue", "zlm", "zul"], "speech_target_codes": ["arb", "ben", "cat", "ces", "cmn", "cym", "dan", "deu", "eng", "est", "fin", "fra", "hin", "ind", "ita", "jpn", "kor", "mlt", "nld", "pes", "pol", "por", "ron", "rus", "slk", "spa", "swe", "swh", "tel", "tgl", "tha", "tur", "ukr", "urd", "uzn", "vie"]}
+START s2st hin 1
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer SeamlessM4TTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+{"kind": "s2st", "lang": "hin", "chunk": 1, "status": "error", "error": "IndexError('invalid index of a 0-dim tensor. Use `tensor.item()` in Python or `tensor.item<T>()` in C++ to convert a 0-dim tensor to a number')", "elapsed": 11.27907808200007, "peak_rss_mib": 4369.13671875}
+Traceback (most recent call last):
+  File "<WORKSPACE>/seamless-benchmark/translate.py", line 63, in <module>
+    do_s2st(lang)
+  File "<WORKSPACE>/seamless-benchmark/translate.py", line 53, in do_s2st
+    infer('s2st',lang,r['chunk'],pack_audio(audio,sr),r['reference'],r['audio'])
+  File "<WORKSPACE>/seamless-benchmark/translate.py", line 32, in infer
+    if y.waveform_lengths is not None:wav=wav[:int(y.waveform_lengths[0].item())]
+                                                   ~~~~~~~~~~~~~~~~~~^^^
+IndexError: invalid index of a 0-dim tensor. Use `tensor.item()` in Python or `tensor.item<T>()` in C++ to convert a 0-dim tensor to a number
