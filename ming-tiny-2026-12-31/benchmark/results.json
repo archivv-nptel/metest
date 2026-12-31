@@ -1,0 +1,173 @@
+[
+  {
+    "id": "quick-en",
+    "lang": "en",
+    "text": "The tolerance is 0.003 millimeters.",
+    "status": "ok",
+    "backend": "official FLA FP32 mathematical reference with finite-value diagnostic guards; native BF16 fused chunk failed on T4",
+    "reference": "lingguang",
+    "reference_text": "诶，你今天有空吗？我们能不能聊聊这件事啊？",
+    "reference_sha256": "c1e7e796f9e7798db98de29625cf1ae8acb5eaa271171f52223e47ea777b2802",
+    "file": "quick-en.wav",
+    "sha256": "707c01126cef19c4f0734a556f6d02159d9e7632c97c5ca1839cd373d260c9c0",
+    "duration_s": 3.12,
+    "sample_rate": 44100,
+    "generation_s": 33.22753851200014,
+    "parameters_per_gpu": {
+      "cuda:0": 4498726284,
+      "cuda:1": 4482271648
+    },
+    "parameter_bytes_per_gpu": {
+      "cuda:0": 8997485592,
+      "cuda:1": 8964584576
+    },
+    "peak_allocated_bytes": [
+      9450865664,
+      9231468032
+    ],
+    "layer_calls": {
+      "('layer_0', 'cuda:0')": 39,
+      "('layer_1', 'cuda:0')": 39,
+      "('layer_2', 'cuda:0')": 39,
+      "('layer_3', 'cuda:0')": 39,
+      "('layer_4', 'cuda:0')": 39,
+      "('layer_5', 'cuda:0')": 39,
+      "('layer_6', 'cuda:0')": 39,
+      "('layer_7', 'cuda:0')": 39,
+      "('layer_8', 'cuda:0')": 39,
+      "('layer_9', 'cuda:0')": 39,
+      "('layer_10', 'cuda:1')": 39,
+      "('layer_11', 'cuda:1')": 39,
+      "('layer_12', 'cuda:1')": 39,
+      "('layer_13', 'cuda:1')": 39,
+      "('layer_14', 'cuda:1')": 39,
+      "('layer_15', 'cuda:1')": 39,
+      "('layer_16', 'cuda:1')": 39,
+      "('layer_17', 'cuda:1')": 39,
+      "('layer_18', 'cuda:1')": 39,
+      "('layer_19', 'cuda:1')": 39,
+      "('layer_20', 'cuda:1')": 39,
+      "('layer_21', 'cuda:1')": 39,
+      "('layer_22', 'cuda:1')": 39,
+      "('layer_23', 'cuda:1')": 39,
+      "('norm', 'cuda:0')": 39
+    }
+  },
+  {
+    "id": "zh-intro",
+    "lang": "zh",
+    "text": "你好，我叫小明。我喜欢学习科学。今天我们来讨论植物如何通过光合作用制造自己的食物。",
+    "status": "ok",
+    "backend": "official FLA FP32 mathematical reference with finite-value diagnostic guards; native BF16 fused chunk failed on T4",
+    "reference": "lingguang",
+    "reference_text": "诶，你今天有空吗？我们能不能聊聊这件事啊？",
+    "reference_sha256": "c1e7e796f9e7798db98de29625cf1ae8acb5eaa271171f52223e47ea777b2802",
+    "file": "zh-intro.wav",
+    "sha256": "f042ac7f544b784905974a9cc6e1ecab19bfbf2b79367a0cf092c28a77c77635",
+    "duration_s": 7.2,
+    "sample_rate": 44100,
+    "generation_s": 58.721815849999984,
+    "parameters_per_gpu": {
+      "cuda:0": 4498726284,
+      "cuda:1": 4482271648
+    },
+    "parameter_bytes_per_gpu": {
+      "cuda:0": 8997485592,
+      "cuda:1": 8964584576
+    },
+    "peak_allocated_bytes": [
+      9319113728,
+      9231468032
+    ],
+    "layer_calls": {
+      "('layer_0', 'cuda:0')": 90,
+      "('layer_1', 'cuda:0')": 90,
+      "('layer_2', 'cuda:0')": 90,
+      "('layer_3', 'cuda:0')": 90,
+      "('layer_4', 'cuda:0')": 90,
+      "('layer_5', 'cuda:0')": 90,
+      "('layer_6', 'cuda:0')": 90,
+      "('layer_7', 'cuda:0')": 90,
+      "('layer_8', 'cuda:0')": 90,
+      "('layer_9', 'cuda:0')": 90,
+      "('layer_10', 'cuda:1')": 90,
+      "('layer_11', 'cuda:1')": 90,
+      "('layer_12', 'cuda:1')": 90,
+      "('layer_13', 'cuda:1')": 90,
+      "('layer_14', 'cuda:1')": 90,
+      "('layer_15', 'cuda:1')": 90,
+      "('layer_16', 'cuda:1')": 90,
+      "('layer_17', 'cuda:1')": 90,
+      "('layer_18', 'cuda:1')": 90,
+      "('layer_19', 'cuda:1')": 90,
+      "('layer_20', 'cuda:1')": 90,
+      "('layer_21', 'cuda:1')": 90,
+      "('layer_22', 'cuda:1')": 90,
+      "('layer_23', 'cuda:1')": 90,
+      "('norm', 'cuda:0')": 90
+    }
+  },
+  {
+    "id": "spelled-en",
+    "lang": "en",
+    "text": "The tolerance is zero point zero zero three millimeters, not zero point zero three millimeters.",
+    "status": "ok",
+    "backend": "official FLA FP32 mathematical reference with finite-value diagnostic guards; native BF16 fused chunk failed on T4",
+    "reference": "lingguang",
+    "reference_text": "诶，你今天有空吗？我们能不能聊聊这件事啊？",
+    "reference_sha256": "c1e7e796f9e7798db98de29625cf1ae8acb5eaa271171f52223e47ea777b2802",
+    "file": "spelled-en.wav",
+    "sha256": "401a7a2f0566ab39af8c1886092e4244619ed93788b70d813856baa3580ac31c",
+    "duration_s": 5.04,
+    "sample_rate": 44100,
+    "generation_s": 40.27937827599999,
+    "parameters_per_gpu": {
+      "cuda:0": 4498726284,
+      "cuda:1": 4482271648
+    },
+    "parameter_bytes_per_gpu": {
+      "cuda:0": 8997485592,
+      "cuda:1": 8964584576
+    },
+    "peak_allocated_bytes": [
+      9326771200,
+      9233279488
+    ],
+    "layer_calls": {
+      "('layer_0', 'cuda:0')": 63,
+      "('layer_1', 'cuda:0')": 63,
+      "('layer_2', 'cuda:0')": 63,
+      "('layer_3', 'cuda:0')": 63,
+      "('layer_4', 'cuda:0')": 63,
+      "('layer_5', 'cuda:0')": 63,
+      "('layer_6', 'cuda:0')": 63,
+      "('layer_7', 'cuda:0')": 63,
+      "('layer_8', 'cuda:0')": 63,
+      "('layer_9', 'cuda:0')": 63,
+      "('layer_10', 'cuda:1')": 63,
+      "('layer_11', 'cuda:1')": 63,
+      "('layer_12', 'cuda:1')": 63,
+      "('layer_13', 'cuda:1')": 63,
+      "('layer_14', 'cuda:1')": 63,
+      "('layer_15', 'cuda:1')": 63,
+      "('layer_16', 'cuda:1')": 63,
+      "('layer_17', 'cuda:1')": 63,
+      "('layer_18', 'cuda:1')": 63,
+      "('layer_19', 'cuda:1')": 63,
+      "('layer_20', 'cuda:1')": 63,
+      "('layer_21', 'cuda:1')": 63,
+      "('layer_22', 'cuda:1')": 63,
+      "('layer_23', 'cuda:1')": 63,
+      "('norm', 'cuda:0')": 63
+    }
+  },
+  {
+    "id": "01-horror-story",
+    "lang": "en",
+    "text": "The last train had left Blackthorn Station, but Nora could still hear footsteps beneath the platform. She checked the clock. Eleven fifty-nine. The second hand refused to move. A dusty telephone rang inside the locked ticket office. When she lifted the receiver, a familiar voice whispered, Nora, please don't turn around. She recognized the voice immediately. It was her own. Outside, the fog thickened until the tracks disappeared. Then every light went out except the one above the stairs. Something dragged its fingernails slowly across the glass. Nora took a deep breath and called for help. The telephone answered before she had finished speaking. There is nobody here but you.",
+    "status": "error",
+    "error": "FloatingPointError",
+    "message": "FIRST_NONFINITE KDA output",
+    "generation_s": 1.8473774550002418
+  }
+]
