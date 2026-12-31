@@ -1,0 +1,914 @@
+[
+  {
+    "device": "cuda:0",
+    "T": 1,
+    "torch_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.255859375
+    },
+    "torch_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.357421875
+    },
+    "torch_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.0206298828125
+    },
+    "torch_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.7929174304008484
+    },
+    "native_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.255859375
+    },
+    "native_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.357421875
+    },
+    "native_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.0206298828125
+    },
+    "native_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.7929174304008484
+    },
+    "max_q_abs_error": 0.0,
+    "max_k_abs_error": 0.0,
+    "max_output_abs_error": 0.0,
+    "max_state_abs_error": 0.0,
+    "parity": true
+  },
+  {
+    "device": "cuda:0",
+    "T": 32,
+    "torch_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.40625
+    },
+    "torch_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.365234375
+    },
+    "torch_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.06884765625
+    },
+    "torch_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.874995231628418
+    },
+    "native_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.40625
+    },
+    "native_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.365234375
+    },
+    "native_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.06884765625
+    },
+    "native_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.874995231628418
+    },
+    "max_q_abs_error": 6.103515625e-05,
+    "max_k_abs_error": 0.0,
+    "max_output_abs_error": 3.814697265625e-06,
+    "max_state_abs_error": 0.0,
+    "parity": true
+  },
+  {
+    "device": "cuda:0",
+    "T": 64,
+    "torch_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.400390625
+    },
+    "torch_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.369140625
+    },
+    "torch_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.058837890625
+    },
+    "torch_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.6757074594497681
+    },
+    "native_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.400390625
+    },
+    "native_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.369140625
+    },
+    "native_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.058837890625
+    },
+    "native_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.6757074594497681
+    },
+    "max_q_abs_error": 0.0,
+    "max_k_abs_error": 0.00048828125,
+    "max_output_abs_error": 3.0517578125e-05,
+    "max_state_abs_error": 5.700439214706421e-05,
+    "parity": false
+  },
+  {
+    "device": "cuda:0",
+    "T": 118,
+    "torch_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.40234375
+    },
+    "torch_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.400390625
+    },
+    "torch_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.07373046875
+    },
+    "torch_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.7405715584754944
+    },
+    "native_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.40234375
+    },
+    "native_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.400390625
+    },
+    "native_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.07373046875
+    },
+    "native_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.7405715584754944
+    },
+    "max_q_abs_error": 0.001953125,
+    "max_k_abs_error": 0.0009765625,
+    "max_output_abs_error": 6.103515625e-05,
+    "max_state_abs_error": 0.0,
+    "parity": true
+  },
+  {
+    "device": "cuda:0",
+    "T": 119,
+    "torch_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.41015625
+    },
+    "torch_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.408203125
+    },
+    "torch_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.07373046875
+    },
+    "torch_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.7256139516830444
+    },
+    "native_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.41015625
+    },
+    "native_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.408203125
+    },
+    "native_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.07373046875
+    },
+    "native_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.7256139516830444
+    },
+    "max_q_abs_error": 0.00048828125,
+    "max_k_abs_error": 0.0,
+    "max_output_abs_error": 6.103515625e-05,
+    "max_state_abs_error": 0.0,
+    "parity": true
+  },
+  {
+    "device": "cuda:0",
+    "T": 120,
+    "torch_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.384765625
+    },
+    "torch_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.43359375
+    },
+    "torch_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.0712890625
+    },
+    "torch_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.6484330892562866
+    },
+    "native_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.384765625
+    },
+    "native_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.43359375
+    },
+    "native_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.0712890625
+    },
+    "native_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.6484330892562866
+    },
+    "max_q_abs_error": 0.0,
+    "max_k_abs_error": 0.0,
+    "max_output_abs_error": 0.0,
+    "max_state_abs_error": 0.0,
+    "parity": true
+  },
+  {
+    "device": "cuda:0",
+    "T": 142,
+    "torch_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.41796875
+    },
+    "torch_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.3984375
+    },
+    "torch_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.0791015625
+    },
+    "torch_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.7307008504867554
+    },
+    "native_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.41796875
+    },
+    "native_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.3984375
+    },
+    "native_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.0791015625
+    },
+    "native_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.7307008504867554
+    },
+    "max_q_abs_error": 0.0,
+    "max_k_abs_error": 0.00048828125,
+    "max_output_abs_error": 0.0001220703125,
+    "max_state_abs_error": 0.0,
+    "parity": true
+  },
+  {
+    "device": "cuda:0",
+    "T": 150,
+    "torch_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.37890625
+    },
+    "torch_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.400390625
+    },
+    "torch_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.0654296875
+    },
+    "torch_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.6782533526420593
+    },
+    "native_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.37890625
+    },
+    "native_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.400390625
+    },
+    "native_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.0654296875
+    },
+    "native_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.6782533526420593
+    },
+    "max_q_abs_error": 0.0,
+    "max_k_abs_error": 0.00048828125,
+    "max_output_abs_error": 1.52587890625e-05,
+    "max_state_abs_error": 0.0,
+    "parity": true
+  },
+  {
+    "device": "cuda:1",
+    "T": 1,
+    "torch_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.255859375
+    },
+    "torch_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.357421875
+    },
+    "torch_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.0206298828125
+    },
+    "torch_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.7929174304008484
+    },
+    "native_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.255859375
+    },
+    "native_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.357421875
+    },
+    "native_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.0206298828125
+    },
+    "native_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.7929174304008484
+    },
+    "max_q_abs_error": 0.0,
+    "max_k_abs_error": 0.0,
+    "max_output_abs_error": 0.0,
+    "max_state_abs_error": 0.0,
+    "parity": true
+  },
+  {
+    "device": "cuda:1",
+    "T": 32,
+    "torch_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.40625
+    },
+    "torch_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.365234375
+    },
+    "torch_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.06884765625
+    },
+    "torch_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.874995231628418
+    },
+    "native_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.40625
+    },
+    "native_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.365234375
+    },
+    "native_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.06884765625
+    },
+    "native_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.874995231628418
+    },
+    "max_q_abs_error": 6.103515625e-05,
+    "max_k_abs_error": 0.0,
+    "max_output_abs_error": 3.814697265625e-06,
+    "max_state_abs_error": 0.0,
+    "parity": true
+  },
+  {
+    "device": "cuda:1",
+    "T": 64,
+    "torch_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.400390625
+    },
+    "torch_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.369140625
+    },
+    "torch_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.058837890625
+    },
+    "torch_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.6757074594497681
+    },
+    "native_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.400390625
+    },
+    "native_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.369140625
+    },
+    "native_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.058837890625
+    },
+    "native_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.6757074594497681
+    },
+    "max_q_abs_error": 0.0,
+    "max_k_abs_error": 0.00048828125,
+    "max_output_abs_error": 3.0517578125e-05,
+    "max_state_abs_error": 5.700439214706421e-05,
+    "parity": false
+  },
+  {
+    "device": "cuda:1",
+    "T": 118,
+    "torch_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.40234375
+    },
+    "torch_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.400390625
+    },
+    "torch_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.07373046875
+    },
+    "torch_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.7405715584754944
+    },
+    "native_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.40234375
+    },
+    "native_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.400390625
+    },
+    "native_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.07373046875
+    },
+    "native_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.7405715584754944
+    },
+    "max_q_abs_error": 0.001953125,
+    "max_k_abs_error": 0.0009765625,
+    "max_output_abs_error": 6.103515625e-05,
+    "max_state_abs_error": 0.0,
+    "parity": true
+  },
+  {
+    "device": "cuda:1",
+    "T": 119,
+    "torch_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.41015625
+    },
+    "torch_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.408203125
+    },
+    "torch_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.07373046875
+    },
+    "torch_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.7256139516830444
+    },
+    "native_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.41015625
+    },
+    "native_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.408203125
+    },
+    "native_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.07373046875
+    },
+    "native_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.7256139516830444
+    },
+    "max_q_abs_error": 0.00048828125,
+    "max_k_abs_error": 0.0,
+    "max_output_abs_error": 6.103515625e-05,
+    "max_state_abs_error": 0.0,
+    "parity": true
+  },
+  {
+    "device": "cuda:1",
+    "T": 120,
+    "torch_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.384765625
+    },
+    "torch_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.43359375
+    },
+    "torch_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.0712890625
+    },
+    "torch_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.6484330892562866
+    },
+    "native_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.384765625
+    },
+    "native_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.43359375
+    },
+    "native_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.0712890625
+    },
+    "native_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.6484330892562866
+    },
+    "max_q_abs_error": 0.0,
+    "max_k_abs_error": 0.0,
+    "max_output_abs_error": 0.0,
+    "max_state_abs_error": 0.0,
+    "parity": true
+  },
+  {
+    "device": "cuda:1",
+    "T": 142,
+    "torch_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.41796875
+    },
+    "torch_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.3984375
+    },
+    "torch_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.0791015625
+    },
+    "torch_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.7307008504867554
+    },
+    "native_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.41796875
+    },
+    "native_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.3984375
+    },
+    "native_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.0791015625
+    },
+    "native_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.7307008504867554
+    },
+    "max_q_abs_error": 0.0,
+    "max_k_abs_error": 0.00048828125,
+    "max_output_abs_error": 0.0001220703125,
+    "max_state_abs_error": 0.0,
+    "parity": true
+  },
+  {
+    "device": "cuda:1",
+    "T": 150,
+    "torch_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.37890625
+    },
+    "torch_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.400390625
+    },
+    "torch_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.0654296875
+    },
+    "torch_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.6782533526420593
+    },
+    "native_q": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.37890625
+    },
+    "native_k": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.400390625
+    },
+    "native_y": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.0654296875
+    },
+    "native_state": {
+      "finite": true,
+      "nan": 0,
+      "inf": 0,
+      "maxabs": 0.6782533526420593
+    },
+    "max_q_abs_error": 0.0,
+    "max_k_abs_error": 0.00048828125,
+    "max_output_abs_error": 1.52587890625e-05,
+    "max_state_abs_error": 0.0,
+    "parity": true
+  }
+]
