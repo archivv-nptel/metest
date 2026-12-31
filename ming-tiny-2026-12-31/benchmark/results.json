@@ -162,60 +162,6 @@
     }
   },
   {
-    "id": "01-horror-story",
-    "lang": "en",
-    "text": "The last train had left Blackthorn Station, but Nora could still hear footsteps beneath the platform. She checked the clock. Eleven fifty-nine. The second hand refused to move. A dusty telephone rang inside the locked ticket office. When she lifted the receiver, a familiar voice whispered, Nora, please don't turn around. She recognized the voice immediately. It was her own. Outside, the fog thickened until the tracks disappeared. Then every light went out except the one above the stairs. Something dragged its fingernails slowly across the glass. Nora took a deep breath and called for help. The telephone answered before she had finished speaking. There is nobody here but you.",
-    "status": "error",
-    "error": "FloatingPointError",
-    "message": "FIRST_NONFINITE KDA output",
-    "generation_s": 1.8473774550002418
-  },
-  {
-    "id": "02-horror-character",
-    "lang": "en",
-    "text": "Listen carefully, little traveler. You heard three knocks, but there were only two doors. The third knock came from somewhere that has no door at all. Don't mistake the echo for an invitation. If the lantern flickers twice, leave the silver key beside the broken clock. And whatever you do, don't answer when the empty room asks you a question.",
-    "status": "error",
-    "error": "FloatingPointError",
-    "message": "FIRST_NONFINITE KDA output",
-    "generation_s": 94.78066116799982
-  },
-  {
-    "id": "03-technical-explanation",
-    "lang": "en",
-    "text": "A transformer does not process every token independently. Self-attention computes interactions between query and key vectors, then combines the corresponding value vectors. A causal mask prevents the model from consulting future tokens. During autoregressive generation, the key value cache stores earlier projections so they do not need to be recomputed. Quantization reduces memory bandwidth by representing weights with fewer bits, but it may introduce numerical error. On a CPU, throughput depends on vector instruction support, memory locality, thread scheduling, and the shape of the matrix multiplication. A benchmark should distinguish time to first token, steady state throughput, and end to end latency. An impressive average can conceal a disastrous ninety-ninth percentile. Always measure warm and cold runs separately.",
-    "status": "error",
-    "error": "FloatingPointError",
-    "message": "FIRST_NONFINITE KDA output",
-    "generation_s": 1.2484076619998632
-  },
-  {
-    "id": "04-science-explanation",
-    "lang": "en",
-    "text": "Mitochondria convert chemical energy through a sequence of reactions called oxidative phosphorylation. Electrons move through protein complexes in the inner mitochondrial membrane, establishing a proton gradient. ATP synthase harnesses that electrochemical gradient to produce adenosine triphosphate. In a completely different field, astronomers use spectroscopy to identify the chemical composition of distant stars. A redshift can arise from relative motion or the expansion of space. Absorption lines reveal the presence of elements such as sodium, calcium, and hydrogen. These observations are interpreted using statistical models, calibrated instruments, and carefully estimated uncertainty. A correlation between two measurements is not, by itself, proof of causation.",
-    "status": "error",
-    "error": "FloatingPointError",
-    "message": "FIRST_NONFINITE KDA output",
-    "generation_s": 73.40489926999999
-  },
-  {
-    "id": "05-numbers-structured",
-    "lang": "en",
-    "text": "The fictional invoice number is QX-4072-B. On December 24, 2026, at 7:35 p.m., the balance was $1,286.47, not $1,268.74. The tolerance is 0.003 millimeters, the temperature is minus 12.5 degrees Celsius, and the frequency is 2.4 gigahertz. The increase from 3.2% to 3.8% is 0.6 percentage points. Send the sample report to qa-team@example.com. The CPU has 8 cores, the RAM is 32 GB, and the file is 64.5 MB.",
-    "status": "error",
-    "error": "FloatingPointError",
-    "message": "FIRST_NONFINITE KDA output",
-    "generation_s": 0.9992423630001213
-  },
-  {
-    "id": "06-names-and-homophones",
-    "lang": "en",
-    "text": "Saoirse O'Connor and Nguyen Thi Minh exchanged notes with Xochitl Ramirez in Reykjavik. Their colleague, Wojciech Kowalski, traveled from Wroclaw to Ljubljana via Zurich. The courier said that the principal had followed the principle, and that the stationary cabinet held the stationery. She could hear the choir from here. The weather forecast was whether or not the rain would arrive by night. Six slick swans swam swiftly past seven slippery stones. An entrepreneurial archaeologist documented a particularly peculiar paleontological discovery. The handwritten label said either aisle four or I'll wait for you.",
-    "status": "error",
-    "error": "FloatingPointError",
-    "message": "FIRST_NONFINITE KDA output",
-    "generation_s": 1.2499191940000856
-  },
-  {
     "id": "07-dialogue-turn0",
     "lang": "en",
     "text": "Wait, did you say the backup completed, or the backup was merely scheduled?",
@@ -594,15 +540,6 @@
     }
   },
   {
-    "id": "de-science",
-    "lang": "de",
-    "text": "Guten Morgen. Mein Name ist Anna. Pflanzen nutzen Sonnenlicht, Wasser und Kohlendioxid, um Zucker herzustellen. Das nennt man Photosynthese.",
-    "status": "error",
-    "error": "FloatingPointError",
-    "message": "FIRST_NONFINITE KDA output",
-    "generation_s": 1.6557829160001347
-  },
-  {
     "id": "es-science",
     "lang": "es",
     "text": "Buenos días. Me llamo Ana. Las plantas usan la luz del sol, el agua y el dióxido de carbono para producir azúcar mediante la fotosíntesis.",
@@ -655,15 +592,6 @@
       "('layer_23', 'cuda:1')": 110,
       "('norm', 'cuda:0')": 110
     }
-  },
-  {
-    "id": "fr-science",
-    "lang": "fr",
-    "text": "Bonjour. Je m’appelle Camille. Les plantes utilisent la lumière du soleil, l’eau et le dioxyde de carbone pour fabriquer du sucre par photosynthèse.",
-    "status": "error",
-    "error": "FloatingPointError",
-    "message": "FIRST_NONFINITE KDA output",
-    "generation_s": 1.3219049330000416
   },
   {
     "id": "ja-science",
@@ -781,5 +709,437 @@
     "error": "FloatingPointError",
     "message": "FIRST_NONFINITE KDA output",
     "generation_s": 298.303499911
+  },
+  {
+    "id": "01-horror-story",
+    "lang": "en",
+    "text": "The last train had left Blackthorn Station, but Nora could still hear footsteps beneath the platform. She checked the clock. Eleven fifty-nine. The second hand refused to move. A dusty telephone rang inside the locked ticket office. When she lifted the receiver, a familiar voice whispered, Nora, please don't turn around. She recognized the voice immediately. It was her own. Outside, the fog thickened until the tracks disappeared. Then every light went out except the one above the stairs. Something dragged its fingernails slowly across the glass. Nora took a deep breath and called for help. The telephone answered before she had finished speaking. There is nobody here but you.",
+    "status": "ok",
+    "backend": "official FLA FP32 recurrence and original FLA L2-normalization with explicit CUDA device context and finite-value guards; native BF16 fused chunk failed on T4",
+    "reference": "lingguang",
+    "reference_text": "诶，你今天有空吗？我们能不能聊聊这件事啊？",
+    "reference_sha256": "c1e7e796f9e7798db98de29625cf1ae8acb5eaa271171f52223e47ea777b2802",
+    "file": "01-horror-story.wav",
+    "sha256": "76b4e42e06753301a67fe7573f4ce4187cd71c9b1183c326e6418768d7d18d4b",
+    "duration_s": 35.76,
+    "sample_rate": 44100,
+    "generation_s": 293.895169935,
+    "parameters_per_gpu": {
+      "cuda:0": 4498726284,
+      "cuda:1": 4482271648
+    },
+    "parameter_bytes_per_gpu": {
+      "cuda:0": 8997485592,
+      "cuda:1": 8964584576
+    },
+    "peak_allocated_bytes": [
+      9451363328,
+      9235607552
+    ],
+    "layer_calls": {
+      "('layer_0', 'cuda:0')": 447,
+      "('layer_1', 'cuda:0')": 447,
+      "('layer_2', 'cuda:0')": 447,
+      "('layer_3', 'cuda:0')": 447,
+      "('layer_4', 'cuda:0')": 447,
+      "('layer_5', 'cuda:0')": 447,
+      "('layer_6', 'cuda:0')": 447,
+      "('layer_7', 'cuda:0')": 447,
+      "('layer_8', 'cuda:0')": 447,
+      "('layer_9', 'cuda:0')": 447,
+      "('layer_10', 'cuda:1')": 447,
+      "('layer_11', 'cuda:1')": 447,
+      "('layer_12', 'cuda:1')": 447,
+      "('layer_13', 'cuda:1')": 447,
+      "('layer_14', 'cuda:1')": 447,
+      "('layer_15', 'cuda:1')": 447,
+      "('layer_16', 'cuda:1')": 447,
+      "('layer_17', 'cuda:1')": 447,
+      "('layer_18', 'cuda:1')": 447,
+      "('layer_19', 'cuda:1')": 447,
+      "('layer_20', 'cuda:1')": 447,
+      "('layer_21', 'cuda:1')": 447,
+      "('layer_22', 'cuda:1')": 447,
+      "('layer_23', 'cuda:1')": 447,
+      "('norm', 'cuda:0')": 447
+    }
+  },
+  {
+    "id": "02-horror-character",
+    "lang": "en",
+    "text": "Listen carefully, little traveler. You heard three knocks, but there were only two doors. The third knock came from somewhere that has no door at all. Don't mistake the echo for an invitation. If the lantern flickers twice, leave the silver key beside the broken clock. And whatever you do, don't answer when the empty room asks you a question.",
+    "status": "ok",
+    "backend": "official FLA FP32 recurrence and original FLA L2-normalization with explicit CUDA device context and finite-value guards; native BF16 fused chunk failed on T4",
+    "reference": "lingguang",
+    "reference_text": "诶，你今天有空吗？我们能不能聊聊这件事啊？",
+    "reference_sha256": "c1e7e796f9e7798db98de29625cf1ae8acb5eaa271171f52223e47ea777b2802",
+    "file": "02-horror-character.wav",
+    "sha256": "c0ceb133e3ee100c9b768bff1c312316ce5e6fd9c234093504940e73cbb7559f",
+    "duration_s": 18.08,
+    "sample_rate": 44100,
+    "generation_s": 143.62496826499955,
+    "parameters_per_gpu": {
+      "cuda:0": 4498726284,
+      "cuda:1": 4482271648
+    },
+    "parameter_bytes_per_gpu": {
+      "cuda:0": 8997485592,
+      "cuda:1": 8964584576
+    },
+    "peak_allocated_bytes": [
+      9339277824,
+      9235868160
+    ],
+    "layer_calls": {
+      "('layer_0', 'cuda:0')": 226,
+      "('layer_1', 'cuda:0')": 226,
+      "('layer_2', 'cuda:0')": 226,
+      "('layer_3', 'cuda:0')": 226,
+      "('layer_4', 'cuda:0')": 226,
+      "('layer_5', 'cuda:0')": 226,
+      "('layer_6', 'cuda:0')": 226,
+      "('layer_7', 'cuda:0')": 226,
+      "('layer_8', 'cuda:0')": 226,
+      "('layer_9', 'cuda:0')": 226,
+      "('layer_10', 'cuda:1')": 226,
+      "('layer_11', 'cuda:1')": 226,
+      "('layer_12', 'cuda:1')": 226,
+      "('layer_13', 'cuda:1')": 226,
+      "('layer_14', 'cuda:1')": 226,
+      "('layer_15', 'cuda:1')": 226,
+      "('layer_16', 'cuda:1')": 226,
+      "('layer_17', 'cuda:1')": 226,
+      "('layer_18', 'cuda:1')": 226,
+      "('layer_19', 'cuda:1')": 226,
+      "('layer_20', 'cuda:1')": 226,
+      "('layer_21', 'cuda:1')": 226,
+      "('layer_22', 'cuda:1')": 226,
+      "('layer_23', 'cuda:1')": 226,
+      "('norm', 'cuda:0')": 226
+    }
+  },
+  {
+    "id": "03-technical-explanation",
+    "lang": "en",
+    "text": "A transformer does not process every token independently. Self-attention computes interactions between query and key vectors, then combines the corresponding value vectors. A causal mask prevents the model from consulting future tokens. During autoregressive generation, the key value cache stores earlier projections so they do not need to be recomputed. Quantization reduces memory bandwidth by representing weights with fewer bits, but it may introduce numerical error. On a CPU, throughput depends on vector instruction support, memory locality, thread scheduling, and the shape of the matrix multiplication. A benchmark should distinguish time to first token, steady state throughput, and end to end latency. An impressive average can conceal a disastrous ninety-ninth percentile. Always measure warm and cold runs separately.",
+    "status": "ok",
+    "backend": "official FLA FP32 recurrence and original FLA L2-normalization with explicit CUDA device context and finite-value guards; native BF16 fused chunk failed on T4",
+    "reference": "lingguang",
+    "reference_text": "诶，你今天有空吗？我们能不能聊聊这件事啊？",
+    "reference_sha256": "c1e7e796f9e7798db98de29625cf1ae8acb5eaa271171f52223e47ea777b2802",
+    "file": "03-technical-explanation.wav",
+    "sha256": "601fd486aae42045f156c10dbf7c3b1a89bcc114dfde53d660ab7506eea9b9dd",
+    "duration_s": 44.56,
+    "sample_rate": 44100,
+    "generation_s": 353.62924603399915,
+    "parameters_per_gpu": {
+      "cuda:0": 4498726284,
+      "cuda:1": 4482271648
+    },
+    "parameter_bytes_per_gpu": {
+      "cuda:0": 8997485592,
+      "cuda:1": 8964584576
+    },
+    "peak_allocated_bytes": [
+      9340013056,
+      9235349504
+    ],
+    "layer_calls": {
+      "('layer_0', 'cuda:0')": 557,
+      "('layer_1', 'cuda:0')": 557,
+      "('layer_2', 'cuda:0')": 557,
+      "('layer_3', 'cuda:0')": 557,
+      "('layer_4', 'cuda:0')": 557,
+      "('layer_5', 'cuda:0')": 557,
+      "('layer_6', 'cuda:0')": 557,
+      "('layer_7', 'cuda:0')": 557,
+      "('layer_8', 'cuda:0')": 557,
+      "('layer_9', 'cuda:0')": 557,
+      "('layer_10', 'cuda:1')": 557,
+      "('layer_11', 'cuda:1')": 557,
+      "('layer_12', 'cuda:1')": 557,
+      "('layer_13', 'cuda:1')": 557,
+      "('layer_14', 'cuda:1')": 557,
+      "('layer_15', 'cuda:1')": 557,
+      "('layer_16', 'cuda:1')": 557,
+      "('layer_17', 'cuda:1')": 557,
+      "('layer_18', 'cuda:1')": 557,
+      "('layer_19', 'cuda:1')": 557,
+      "('layer_20', 'cuda:1')": 557,
+      "('layer_21', 'cuda:1')": 557,
+      "('layer_22', 'cuda:1')": 557,
+      "('layer_23', 'cuda:1')": 557,
+      "('norm', 'cuda:0')": 557
+    }
+  },
+  {
+    "id": "04-science-explanation",
+    "lang": "en",
+    "text": "Mitochondria convert chemical energy through a sequence of reactions called oxidative phosphorylation. Electrons move through protein complexes in the inner mitochondrial membrane, establishing a proton gradient. ATP synthase harnesses that electrochemical gradient to produce adenosine triphosphate. In a completely different field, astronomers use spectroscopy to identify the chemical composition of distant stars. A redshift can arise from relative motion or the expansion of space. Absorption lines reveal the presence of elements such as sodium, calcium, and hydrogen. These observations are interpreted using statistical models, calibrated instruments, and carefully estimated uncertainty. A correlation between two measurements is not, by itself, proof of causation.",
+    "status": "ok",
+    "backend": "official FLA FP32 recurrence and original FLA L2-normalization with explicit CUDA device context and finite-value guards; native BF16 fused chunk failed on T4",
+    "reference": "lingguang",
+    "reference_text": "诶，你今天有空吗？我们能不能聊聊这件事啊？",
+    "reference_sha256": "c1e7e796f9e7798db98de29625cf1ae8acb5eaa271171f52223e47ea777b2802",
+    "file": "04-science-explanation.wav",
+    "sha256": "2d5423bc20b186ef74e17f06eb4815640b13cb2fb6842edb8744b6e1cc70caf2",
+    "duration_s": 41.52,
+    "sample_rate": 44100,
+    "generation_s": 326.52169070200034,
+    "parameters_per_gpu": {
+      "cuda:0": 4498726284,
+      "cuda:1": 4482271648
+    },
+    "parameter_bytes_per_gpu": {
+      "cuda:0": 8997485592,
+      "cuda:1": 8964584576
+    },
+    "peak_allocated_bytes": [
+      9339230720,
+      9235349504
+    ],
+    "layer_calls": {
+      "('layer_0', 'cuda:0')": 519,
+      "('layer_1', 'cuda:0')": 519,
+      "('layer_2', 'cuda:0')": 519,
+      "('layer_3', 'cuda:0')": 519,
+      "('layer_4', 'cuda:0')": 519,
+      "('layer_5', 'cuda:0')": 519,
+      "('layer_6', 'cuda:0')": 519,
+      "('layer_7', 'cuda:0')": 519,
+      "('layer_8', 'cuda:0')": 519,
+      "('layer_9', 'cuda:0')": 519,
+      "('layer_10', 'cuda:1')": 519,
+      "('layer_11', 'cuda:1')": 519,
+      "('layer_12', 'cuda:1')": 519,
+      "('layer_13', 'cuda:1')": 519,
+      "('layer_14', 'cuda:1')": 519,
+      "('layer_15', 'cuda:1')": 519,
+      "('layer_16', 'cuda:1')": 519,
+      "('layer_17', 'cuda:1')": 519,
+      "('layer_18', 'cuda:1')": 519,
+      "('layer_19', 'cuda:1')": 519,
+      "('layer_20', 'cuda:1')": 519,
+      "('layer_21', 'cuda:1')": 519,
+      "('layer_22', 'cuda:1')": 519,
+      "('layer_23', 'cuda:1')": 519,
+      "('norm', 'cuda:0')": 519
+    }
+  },
+  {
+    "id": "05-numbers-structured",
+    "lang": "en",
+    "text": "The fictional invoice number is QX-4072-B. On December 24, 2026, at 7:35 p.m., the balance was $1,286.47, not $1,268.74. The tolerance is 0.003 millimeters, the temperature is minus 12.5 degrees Celsius, and the frequency is 2.4 gigahertz. The increase from 3.2% to 3.8% is 0.6 percentage points. Send the sample report to qa-team@example.com. The CPU has 8 cores, the RAM is 32 GB, and the file is 64.5 MB.",
+    "status": "ok",
+    "backend": "official FLA FP32 recurrence and original FLA L2-normalization with explicit CUDA device context and finite-value guards; native BF16 fused chunk failed on T4",
+    "reference": "lingguang",
+    "reference_text": "诶，你今天有空吗？我们能不能聊聊这件事啊？",
+    "reference_sha256": "c1e7e796f9e7798db98de29625cf1ae8acb5eaa271171f52223e47ea777b2802",
+    "file": "05-numbers-structured.wav",
+    "sha256": "27ccfac05dc03997ce4a8c8490d5bd2e30fcc34e959c1075735275f2817e9cbe",
+    "duration_s": 34.4,
+    "sample_rate": 44100,
+    "generation_s": 268.9356181250005,
+    "parameters_per_gpu": {
+      "cuda:0": 4498726284,
+      "cuda:1": 4482271648
+    },
+    "parameter_bytes_per_gpu": {
+      "cuda:0": 8997485592,
+      "cuda:1": 8964584576
+    },
+    "peak_allocated_bytes": [
+      9375237632,
+      9243534848
+    ],
+    "layer_calls": {
+      "('layer_0', 'cuda:0')": 430,
+      "('layer_1', 'cuda:0')": 430,
+      "('layer_2', 'cuda:0')": 430,
+      "('layer_3', 'cuda:0')": 430,
+      "('layer_4', 'cuda:0')": 430,
+      "('layer_5', 'cuda:0')": 430,
+      "('layer_6', 'cuda:0')": 430,
+      "('layer_7', 'cuda:0')": 430,
+      "('layer_8', 'cuda:0')": 430,
+      "('layer_9', 'cuda:0')": 430,
+      "('layer_10', 'cuda:1')": 430,
+      "('layer_11', 'cuda:1')": 430,
+      "('layer_12', 'cuda:1')": 430,
+      "('layer_13', 'cuda:1')": 430,
+      "('layer_14', 'cuda:1')": 430,
+      "('layer_15', 'cuda:1')": 430,
+      "('layer_16', 'cuda:1')": 430,
+      "('layer_17', 'cuda:1')": 430,
+      "('layer_18', 'cuda:1')": 430,
+      "('layer_19', 'cuda:1')": 430,
+      "('layer_20', 'cuda:1')": 430,
+      "('layer_21', 'cuda:1')": 430,
+      "('layer_22', 'cuda:1')": 430,
+      "('layer_23', 'cuda:1')": 430,
+      "('norm', 'cuda:0')": 430
+    }
+  },
+  {
+    "id": "06-names-and-homophones",
+    "lang": "en",
+    "text": "Saoirse O'Connor and Nguyen Thi Minh exchanged notes with Xochitl Ramirez in Reykjavik. Their colleague, Wojciech Kowalski, traveled from Wroclaw to Ljubljana via Zurich. The courier said that the principal had followed the principle, and that the stationary cabinet held the stationery. She could hear the choir from here. The weather forecast was whether or not the rain would arrive by night. Six slick swans swam swiftly past seven slippery stones. An entrepreneurial archaeologist documented a particularly peculiar paleontological discovery. The handwritten label said either aisle four or I'll wait for you.",
+    "status": "ok",
+    "backend": "official FLA FP32 recurrence and original FLA L2-normalization with explicit CUDA device context and finite-value guards; native BF16 fused chunk failed on T4",
+    "reference": "lingguang",
+    "reference_text": "诶，你今天有空吗？我们能不能聊聊这件事啊？",
+    "reference_sha256": "c1e7e796f9e7798db98de29625cf1ae8acb5eaa271171f52223e47ea777b2802",
+    "file": "06-names-and-homophones.wav",
+    "sha256": "34069319dd73dd4346f0882cc1310bf3646f287427bde67ce4fd2b571967db07",
+    "duration_s": 31.28,
+    "sample_rate": 44100,
+    "generation_s": 252.4160306900003,
+    "parameters_per_gpu": {
+      "cuda:0": 4498726284,
+      "cuda:1": 4482271648
+    },
+    "parameter_bytes_per_gpu": {
+      "cuda:0": 8997485592,
+      "cuda:1": 8964584576
+    },
+    "peak_allocated_bytes": [
+      9363469824,
+      9242120192
+    ],
+    "layer_calls": {
+      "('layer_0', 'cuda:0')": 391,
+      "('layer_1', 'cuda:0')": 391,
+      "('layer_2', 'cuda:0')": 391,
+      "('layer_3', 'cuda:0')": 391,
+      "('layer_4', 'cuda:0')": 391,
+      "('layer_5', 'cuda:0')": 391,
+      "('layer_6', 'cuda:0')": 391,
+      "('layer_7', 'cuda:0')": 391,
+      "('layer_8', 'cuda:0')": 391,
+      "('layer_9', 'cuda:0')": 391,
+      "('layer_10', 'cuda:1')": 391,
+      "('layer_11', 'cuda:1')": 391,
+      "('layer_12', 'cuda:1')": 391,
+      "('layer_13', 'cuda:1')": 391,
+      "('layer_14', 'cuda:1')": 391,
+      "('layer_15', 'cuda:1')": 391,
+      "('layer_16', 'cuda:1')": 391,
+      "('layer_17', 'cuda:1')": 391,
+      "('layer_18', 'cuda:1')": 391,
+      "('layer_19', 'cuda:1')": 391,
+      "('layer_20', 'cuda:1')": 391,
+      "('layer_21', 'cuda:1')": 391,
+      "('layer_22', 'cuda:1')": 391,
+      "('layer_23', 'cuda:1')": 391,
+      "('norm', 'cuda:0')": 391
+    }
+  },
+  {
+    "id": "de-science",
+    "lang": "de",
+    "text": "Guten Morgen. Mein Name ist Anna. Pflanzen nutzen Sonnenlicht, Wasser und Kohlendioxid, um Zucker herzustellen. Das nennt man Photosynthese.",
+    "status": "ok",
+    "backend": "official FLA FP32 recurrence and original FLA L2-normalization with explicit CUDA device context and finite-value guards; native BF16 fused chunk failed on T4",
+    "reference": "lingguang",
+    "reference_text": "诶，你今天有空吗？我们能不能聊聊这件事啊？",
+    "reference_sha256": "c1e7e796f9e7798db98de29625cf1ae8acb5eaa271171f52223e47ea777b2802",
+    "file": "de-science.wav",
+    "sha256": "fdd579bf654e0e5903e2f257c35e4666f8a1d93ef9c3a2e88f9c3f3e3574bc94",
+    "duration_s": 8.24,
+    "sample_rate": 44100,
+    "generation_s": 66.42126485300014,
+    "parameters_per_gpu": {
+      "cuda:0": 4498726284,
+      "cuda:1": 4482271648
+    },
+    "parameter_bytes_per_gpu": {
+      "cuda:0": 8997485592,
+      "cuda:1": 8964584576
+    },
+    "peak_allocated_bytes": [
+      9350825984,
+      9238455808
+    ],
+    "layer_calls": {
+      "('layer_0', 'cuda:0')": 103,
+      "('layer_1', 'cuda:0')": 103,
+      "('layer_2', 'cuda:0')": 103,
+      "('layer_3', 'cuda:0')": 103,
+      "('layer_4', 'cuda:0')": 103,
+      "('layer_5', 'cuda:0')": 103,
+      "('layer_6', 'cuda:0')": 103,
+      "('layer_7', 'cuda:0')": 103,
+      "('layer_8', 'cuda:0')": 103,
+      "('layer_9', 'cuda:0')": 103,
+      "('layer_10', 'cuda:1')": 103,
+      "('layer_11', 'cuda:1')": 103,
+      "('layer_12', 'cuda:1')": 103,
+      "('layer_13', 'cuda:1')": 103,
+      "('layer_14', 'cuda:1')": 103,
+      "('layer_15', 'cuda:1')": 103,
+      "('layer_16', 'cuda:1')": 103,
+      "('layer_17', 'cuda:1')": 103,
+      "('layer_18', 'cuda:1')": 103,
+      "('layer_19', 'cuda:1')": 103,
+      "('layer_20', 'cuda:1')": 103,
+      "('layer_21', 'cuda:1')": 103,
+      "('layer_22', 'cuda:1')": 103,
+      "('layer_23', 'cuda:1')": 103,
+      "('norm', 'cuda:0')": 103
+    }
+  },
+  {
+    "id": "fr-science",
+    "lang": "fr",
+    "text": "Bonjour. Je m’appelle Camille. Les plantes utilisent la lumière du soleil, l’eau et le dioxyde de carbone pour fabriquer du sucre par photosynthèse.",
+    "status": "ok",
+    "backend": "official FLA FP32 recurrence and original FLA L2-normalization with explicit CUDA device context and finite-value guards; native BF16 fused chunk failed on T4",
+    "reference": "lingguang",
+    "reference_text": "诶，你今天有空吗？我们能不能聊聊这件事啊？",
+    "reference_sha256": "c1e7e796f9e7798db98de29625cf1ae8acb5eaa271171f52223e47ea777b2802",
+    "file": "fr-science.wav",
+    "sha256": "047eb9fc852c77c7777e585a8f7e7afe2dbf2892d848ff9e83eaadabdb0932ed",
+    "duration_s": 7.84,
+    "sample_rate": 44100,
+    "generation_s": 63.280366305000825,
+    "parameters_per_gpu": {
+      "cuda:0": 4498726284,
+      "cuda:1": 4482271648
+    },
+    "parameter_bytes_per_gpu": {
+      "cuda:0": 8997485592,
+      "cuda:1": 8964584576
+    },
+    "peak_allocated_bytes": [
+      9356573184,
+      9239748096
+    ],
+    "layer_calls": {
+      "('layer_0', 'cuda:0')": 98,
+      "('layer_1', 'cuda:0')": 98,
+      "('layer_2', 'cuda:0')": 98,
+      "('layer_3', 'cuda:0')": 98,
+      "('layer_4', 'cuda:0')": 98,
+      "('layer_5', 'cuda:0')": 98,
+      "('layer_6', 'cuda:0')": 98,
+      "('layer_7', 'cuda:0')": 98,
+      "('layer_8', 'cuda:0')": 98,
+      "('layer_9', 'cuda:0')": 98,
+      "('layer_10', 'cuda:1')": 98,
+      "('layer_11', 'cuda:1')": 98,
+      "('layer_12', 'cuda:1')": 98,
+      "('layer_13', 'cuda:1')": 98,
+      "('layer_14', 'cuda:1')": 98,
+      "('layer_15', 'cuda:1')": 98,
+      "('layer_16', 'cuda:1')": 98,
+      "('layer_17', 'cuda:1')": 98,
+      "('layer_18', 'cuda:1')": 98,
+      "('layer_19', 'cuda:1')": 98,
+      "('layer_20', 'cuda:1')": 98,
+      "('layer_21', 'cuda:1')": 98,
+      "('layer_22', 'cuda:1')": 98,
+      "('layer_23', 'cuda:1')": 98,
+      "('norm', 'cuda:0')": 98
+    }
   }
 ]
