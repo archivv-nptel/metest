@@ -1,0 +1,56 @@
+[
+  {
+    "id": "quick-en",
+    "lang": "en",
+    "text": "The tolerance is 0.003 millimeters.",
+    "status": "ok",
+    "backend": "official FLA FP32 mathematical reference; native BF16 fused chunk failed on T4",
+    "reference": "lingguang",
+    "reference_text": "诶，你今天有空吗？我们能不能聊聊这件事啊？",
+    "reference_sha256": "c1e7e796f9e7798db98de29625cf1ae8acb5eaa271171f52223e47ea777b2802",
+    "file": "quick-en.wav",
+    "sha256": "707c01126cef19c4f0734a556f6d02159d9e7632c97c5ca1839cd373d260c9c0",
+    "duration_s": 3.12,
+    "sample_rate": 44100,
+    "generation_s": 33.22767569999996,
+    "parameters_per_gpu": {
+      "cuda:0": 4498726284,
+      "cuda:1": 4482271648
+    },
+    "parameter_bytes_per_gpu": {
+      "cuda:0": 8997485592,
+      "cuda:1": 8964584576
+    },
+    "peak_allocated_bytes": [
+      9450865664,
+      9231468032
+    ],
+    "layer_calls": {
+      "('layer_0', 'cuda:0')": 39,
+      "('layer_1', 'cuda:0')": 39,
+      "('layer_2', 'cuda:0')": 39,
+      "('layer_3', 'cuda:0')": 39,
+      "('layer_4', 'cuda:0')": 39,
+      "('layer_5', 'cuda:0')": 39,
+      "('layer_6', 'cuda:0')": 39,
+      "('layer_7', 'cuda:0')": 39,
+      "('layer_8', 'cuda:0')": 39,
+      "('layer_9', 'cuda:0')": 39,
+      "('layer_10', 'cuda:1')": 39,
+      "('layer_11', 'cuda:1')": 39,
+      "('layer_12', 'cuda:1')": 39,
+      "('layer_13', 'cuda:1')": 39,
+      "('layer_14', 'cuda:1')": 39,
+      "('layer_15', 'cuda:1')": 39,
+      "('layer_16', 'cuda:1')": 39,
+      "('layer_17', 'cuda:1')": 39,
+      "('layer_18', 'cuda:1')": 39,
+      "('layer_19', 'cuda:1')": 39,
+      "('layer_20', 'cuda:1')": 39,
+      "('layer_21', 'cuda:1')": 39,
+      "('layer_22', 'cuda:1')": 39,
+      "('layer_23', 'cuda:1')": 39,
+      "('norm', 'cuda:0')": 39
+    }
+  }
+]
