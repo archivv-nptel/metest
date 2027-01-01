@@ -702,15 +702,6 @@
     }
   },
   {
-    "id": "10-long-horror-explainer",
-    "lang": "en",
-    "text": "At twenty minutes past midnight, the research station received a signal that wasn't supposed to exist. The observatory had been abandoned for nearly forty years. Its receiver was disconnected, its generator was empty, and the nearest road had collapsed in the winter flood. Yet the signal returned every seventeen seconds, precisely on schedule. Doctor Elena Voss asked her assistant to compare the waveform against the previous night's recordings. At first, the pattern resembled ordinary radio interference. Then they noticed a narrow spectral peak near eleven kilohertz. It was too stable to be accidental. Elena explained that a Fourier transform separates a time domain signal into frequency components, much as a prism separates white light into a spectrum. A repeating impulse creates a distinctive sequence of harmonics. If the phase changes, the peaks can shift even when the underlying source remains constant. But this signal had another feature: its amplitude increased whenever someone spoke inside the control room. They switched off the microphones and repeated the experiment. Nothing changed. They isolated the battery, removed the antenna cable, and watched the spectrum analyzer. The peak was still there. A careful scientist would investigate measurement artifacts, faulty shielding, and electromagnetic coupling before proposing an extraordinary explanation. Elena checked the calibration reference. Her assistant checked the equipment inventory. Neither found anything unusual. Suddenly the monitor displayed a timestamp dated forty years earlier. A message appeared beneath it, written in plain English. Please do not repeat the experiment. Elena stared at her assistant. Had he typed that message? He shook his head. The clock reached twelve forty-three, then jumped backward by one minute. All the instruments remained operational, except the thermometer, which reported a temperature below absolute zero. That reading was physically impossible under the stated conditions. The obvious conclusion was that the instrument had failed. But when Elena opened the laboratory door, the corridor on the other side was not the corridor she remembered. It was the station as it had looked forty years ago, on the night it was abandoned.",
-    "status": "error",
-    "error": "FloatingPointError",
-    "message": "FIRST_NONFINITE KDA output",
-    "generation_s": 298.303499911
-  },
-  {
     "id": "01-horror-story",
     "lang": "en",
     "text": "The last train had left Blackthorn Station, but Nora could still hear footsteps beneath the platform. She checked the clock. Eleven fifty-nine. The second hand refused to move. A dusty telephone rang inside the locked ticket office. When she lifted the receiver, a familiar voice whispered, Nora, please don't turn around. She recognized the voice immediately. It was her own. Outside, the fog thickened until the tracks disappeared. Then every light went out except the one above the stairs. Something dragged its fingernails slowly across the glass. Nora took a deep breath and called for help. The telephone answered before she had finished speaking. There is nobody here but you.",
@@ -1140,6 +1131,60 @@
       "('layer_22', 'cuda:1')": 98,
       "('layer_23', 'cuda:1')": 98,
       "('norm', 'cuda:0')": 98
+    }
+  },
+  {
+    "id": "10-long-horror-explainer",
+    "lang": "en",
+    "text": "At twenty minutes past midnight, the research station received a signal that wasn't supposed to exist. The observatory had been abandoned for nearly forty years. Its receiver was disconnected, its generator was empty, and the nearest road had collapsed in the winter flood. Yet the signal returned every seventeen seconds, precisely on schedule. Doctor Elena Voss asked her assistant to compare the waveform against the previous night's recordings. At first, the pattern resembled ordinary radio interference. Then they noticed a narrow spectral peak near eleven kilohertz. It was too stable to be accidental. Elena explained that a Fourier transform separates a time domain signal into frequency components, much as a prism separates white light into a spectrum. A repeating impulse creates a distinctive sequence of harmonics. If the phase changes, the peaks can shift even when the underlying source remains constant. But this signal had another feature: its amplitude increased whenever someone spoke inside the control room. They switched off the microphones and repeated the experiment. Nothing changed. They isolated the battery, removed the antenna cable, and watched the spectrum analyzer. The peak was still there. A careful scientist would investigate measurement artifacts, faulty shielding, and electromagnetic coupling before proposing an extraordinary explanation. Elena checked the calibration reference. Her assistant checked the equipment inventory. Neither found anything unusual. Suddenly the monitor displayed a timestamp dated forty years earlier. A message appeared beneath it, written in plain English. Please do not repeat the experiment. Elena stared at her assistant. Had he typed that message? He shook his head. The clock reached twelve forty-three, then jumped backward by one minute. All the instruments remained operational, except the thermometer, which reported a temperature below absolute zero. That reading was physically impossible under the stated conditions. The obvious conclusion was that the instrument had failed. But when Elena opened the laboratory door, the corridor on the other side was not the corridor she remembered. It was the station as it had looked forty years ago, on the night it was abandoned.",
+    "status": "ok",
+    "backend": "FP32 KDA inputs, normalization, gate and recurrent state; autocast disabled; BF16 model weights and output boundary; flash SDP disabled",
+    "reference": "lingguang",
+    "reference_text": "诶，你今天有空吗？我们能不能聊聊这件事啊？",
+    "reference_sha256": "c1e7e796f9e7798db98de29625cf1ae8acb5eaa271171f52223e47ea777b2802",
+    "file": "10-long-horror-explainer.wav",
+    "sha256": "8ed0f4ca3153cc66a352758397918c05903e7a971ce5174c05c4276a4a67a194",
+    "duration_s": 116.32,
+    "sample_rate": 44100,
+    "generation_s": 982.952974508,
+    "parameters_per_gpu": {
+      "cuda:0": 4498726284,
+      "cuda:1": 4482271648
+    },
+    "parameter_bytes_per_gpu": {
+      "cuda:0": 8997485592,
+      "cuda:1": 8964584576
+    },
+    "peak_allocated_bytes": [
+      9453672448,
+      9235868160
+    ],
+    "layer_calls": {
+      "('layer_0', 'cuda:0')": 1454,
+      "('layer_1', 'cuda:0')": 1454,
+      "('layer_2', 'cuda:0')": 1454,
+      "('layer_3', 'cuda:0')": 1454,
+      "('layer_4', 'cuda:0')": 1454,
+      "('layer_5', 'cuda:0')": 1454,
+      "('layer_6', 'cuda:0')": 1454,
+      "('layer_7', 'cuda:0')": 1454,
+      "('layer_8', 'cuda:0')": 1454,
+      "('layer_9', 'cuda:0')": 1454,
+      "('layer_10', 'cuda:1')": 1454,
+      "('layer_11', 'cuda:1')": 1454,
+      "('layer_12', 'cuda:1')": 1454,
+      "('layer_13', 'cuda:1')": 1454,
+      "('layer_14', 'cuda:1')": 1454,
+      "('layer_15', 'cuda:1')": 1454,
+      "('layer_16', 'cuda:1')": 1454,
+      "('layer_17', 'cuda:1')": 1454,
+      "('layer_18', 'cuda:1')": 1454,
+      "('layer_19', 'cuda:1')": 1454,
+      "('layer_20', 'cuda:1')": 1454,
+      "('layer_21', 'cuda:1')": 1454,
+      "('layer_22', 'cuda:1')": 1454,
+      "('layer_23', 'cuda:1')": 1454,
+      "('norm', 'cuda:0')": 1454
     }
   }
 ]

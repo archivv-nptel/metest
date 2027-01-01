@@ -1,0 +1,83 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+PUBLISHER_LAYER_FP32_KDA {"gpu": 0, "prefill": 118, "prefill_shape": [1, 118, 1536], "decode_shape": [1, 1, 1536], "finite": true, "seconds": 24.774997943000017}
+PUBLISHER_LAYER_FP32_KDA {"gpu": 0, "prefill": 150, "prefill_shape": [1, 150, 1536], "decode_shape": [1, 1, 1536], "finite": true, "seconds": 0.03766713599998184}
+PUBLISHER_LAYER_FP32_KDA {"gpu": 0, "prefill": 512, "prefill_shape": [1, 512, 1536], "decode_shape": [1, 1, 1536], "finite": true, "seconds": 0.482670745000064}
+PUBLISHER_LAYER_FP32_KDA {"gpu": 1, "prefill": 118, "prefill_shape": [1, 118, 1536], "decode_shape": [1, 1, 1536], "finite": true, "seconds": 0.09915994699997555}
+PUBLISHER_LAYER_FP32_KDA {"gpu": 1, "prefill": 150, "prefill_shape": [1, 150, 1536], "decode_shape": [1, 1, 1536], "finite": true, "seconds": 0.0385385890000407}
+PUBLISHER_LAYER_FP32_KDA {"gpu": 1, "prefill": 512, "prefill_shape": [1, 512, 1536], "decode_shape": [1, 1, 1536], "finite": true, "seconds": 0.11746709299995928}
+PUBLISHER_LAYER_FP32_KDA_PASS 6 of 6
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+USING DEVICE-GUARDED FLA NORMALIZATION + OFFICIAL TORCH RECURRENCE, BF16 MODEL + FP32 STATE
+index, name, memory.total [MiB], memory.used [MiB], driver_version
+0, Tesla T4, 15360 MiB, 3 MiB, 580.178.04
+1, Tesla T4, 15360 MiB, 3 MiB, 580.178.04
+
+RAM ['MemTotal:       32869168 kB', 'MemFree:          617396 kB', 'MemAvailable:   30510920 kB']
+[Ming-3.0-tts-tiny] load config from /tmp/ming_tiny_weights; tokenizer from /tmp/ming_tiny_weights
+[Ming-3.0-tts-tiny] load 9B weights as torch.bfloat16 on CPU
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+Loading checkpoint shards:   0%|          | 0/30 [00:00<?, ?it/s]Loading checkpoint shards:   3%|▎         | 1/30 [00:00<00:07,  3.85it/s]Loading checkpoint shards:   7%|▋         | 2/30 [00:00<00:07,  3.88it/s]Loading checkpoint shards:  10%|█         | 3/30 [00:01<00:13,  2.00it/s]Loading checkpoint shards:  13%|█▎        | 4/30 [00:02<00:15,  1.64it/s]Loading checkpoint shards:  17%|█▋        | 5/30 [00:02<00:17,  1.45it/s]Loading checkpoint shards:  20%|██        | 6/30 [00:03<00:17,  1.39it/s]Loading checkpoint shards:  23%|██▎       | 7/30 [00:04<00:17,  1.34it/s]Loading checkpoint shards:  27%|██▋       | 8/30 [00:05<00:16,  1.31it/s]Loading checkpoint shards:  30%|███       | 9/30 [00:06<00:16,  1.28it/s]Loading checkpoint shards:  33%|███▎      | 10/30 [00:06<00:15,  1.27it/s]Loading checkpoint shards:  37%|███▋      | 11/30 [00:07<00:14,  1.27it/s]Loading checkpoint shards:  40%|████      | 12/30 [00:08<00:14,  1.26it/s]Loading checkpoint shards:  43%|████▎     | 13/30 [00:09<00:13,  1.27it/s]Loading checkpoint shards:  47%|████▋     | 14/30 [00:09<00:10,  1.48it/s]Loading checkpoint shards:  50%|█████     | 15/30 [00:10<00:08,  1.77it/s]Loading checkpoint shards:  53%|█████▎    | 16/30 [00:10<00:06,  2.01it/s]Loading checkpoint shards:  57%|█████▋    | 17/30 [00:10<00:05,  2.28it/s]Loading checkpoint shards:  60%|██████    | 18/30 [00:10<00:04,  2.49it/s]Loading checkpoint shards:  63%|██████▎   | 19/30 [00:11<00:04,  2.63it/s]Loading checkpoint shards:  67%|██████▋   | 20/30 [00:11<00:03,  2.76it/s]Loading checkpoint shards:  70%|███████   | 21/30 [00:11<00:03,  2.84it/s]Loading checkpoint shards:  73%|███████▎  | 22/30 [00:12<00:02,  2.89it/s]Loading checkpoint shards:  77%|███████▋  | 23/30 [00:12<00:02,  2.93it/s]Loading checkpoint shards:  80%|████████  | 24/30 [00:12<00:02,  2.87it/s]Loading checkpoint shards:  83%|████████▎ | 25/30 [00:13<00:01,  2.89it/s]Loading checkpoint shards:  87%|████████▋ | 26/30 [00:13<00:01,  2.77it/s]Loading checkpoint shards:  90%|█████████ | 27/30 [00:14<00:01,  2.92it/s]Loading checkpoint shards:  93%|█████████▎| 28/30 [00:14<00:00,  3.10it/s]Loading checkpoint shards:  97%|█████████▋| 29/30 [00:14<00:00,  3.33it/s]Loading checkpoint shards: 100%|██████████| 30/30 [00:14<00:00,  3.53it/s]Loading checkpoint shards: 100%|██████████| 30/30 [00:14<00:00,  2.03it/s]
+REAL PARAMETER PLACEMENT {'cuda:0': 4498726284, 'cuda:1': 4482271648} {'cuda:0': 8997485592, 'cuda:1': 8964584576}
+[Ming-3.0-tts-tiny] model ready: device=cuda:0, parameters=8,980,997,932, protocol=thinking_v1, prompt_format=base_v1, tokenizer_contract=base_v1, sampling_contract=native_fp32, decode_alignment=old_shift, with_rml=True, moe_backend=loop, runtime_state_dtype=stable_fp32, prompt_geometry={'sample_rate': 44100, 'latent_dim': 64, 'audio_patch_size': 4, 'flow_patch_size': 1, 'samples_per_audio_latent': 3528, 'pad_align_samples': 3528}, dtype_state={'untied_lm_head': 1, 'native_bf16_state': 0, 'expert_bias_checked': 23, 'kda_checked': 36, 'rotary_checked': 2}
+LOAD_SECONDS 101.39029451200008
+FINITE CHECK HOOKS 306
+CASE START 10-long-horror-explainer en 2252
+[Ming-3.0-tts-tiny decode] step=1/250 stop_p=0.000011 latent_rms=0.757523
+[Ming-3.0-tts-tiny decode] step=50/250 stop_p=0.000082 latent_rms=0.912892
+[Ming-3.0-tts-tiny decode] stop after 67 latent steps, stop_p=0.998968
+[Ming-3.0-tts-tiny decode] step=1/250 stop_p=0.000008 latent_rms=0.756355
+[Ming-3.0-tts-tiny decode] step=50/250 stop_p=0.000125 latent_rms=0.929357
+[Ming-3.0-tts-tiny decode] stop after 86 latent steps, stop_p=0.577495
+[Ming-3.0-tts-tiny decode] step=1/250 stop_p=0.000013 latent_rms=0.758954
+[Ming-3.0-tts-tiny decode] step=50/250 stop_p=0.000069 latent_rms=0.878868
+[Ming-3.0-tts-tiny decode] stop after 83 latent steps, stop_p=0.997199
+[Ming-3.0-tts-tiny decode] step=1/250 stop_p=0.000008 latent_rms=0.757515
+[Ming-3.0-tts-tiny decode] step=50/250 stop_p=0.000133 latent_rms=0.897434
+[Ming-3.0-tts-tiny decode] step=100/250 stop_p=0.000026 latent_rms=0.823195
+[Ming-3.0-tts-tiny decode] stop after 103 latent steps, stop_p=0.999245
+[Ming-3.0-tts-tiny decode] step=1/250 stop_p=0.000010 latent_rms=0.756380
+[Ming-3.0-tts-tiny decode] step=50/250 stop_p=0.000093 latent_rms=0.929991
+[Ming-3.0-tts-tiny decode] stop after 71 latent steps, stop_p=0.998968
+[Ming-3.0-tts-tiny decode] step=1/250 stop_p=0.000008 latent_rms=0.758356
+[Ming-3.0-tts-tiny decode] step=50/250 stop_p=0.000077 latent_rms=0.865982
+[Ming-3.0-tts-tiny decode] step=100/250 stop_p=0.000083 latent_rms=0.886642
+[Ming-3.0-tts-tiny decode] stop after 103 latent steps, stop_p=0.986777
+[Ming-3.0-tts-tiny decode] step=1/250 stop_p=0.000011 latent_rms=0.757442
+[Ming-3.0-tts-tiny decode] step=50/250 stop_p=0.000087 latent_rms=0.896654
+[Ming-3.0-tts-tiny decode] stop after 99 latent steps, stop_p=0.777300
+[Ming-3.0-tts-tiny decode] step=1/250 stop_p=0.000006 latent_rms=0.756677
+[Ming-3.0-tts-tiny decode] step=50/250 stop_p=0.000180 latent_rms=0.865560
+[Ming-3.0-tts-tiny decode] stop after 63 latent steps, stop_p=0.998190
+[Ming-3.0-tts-tiny decode] step=1/250 stop_p=0.000009 latent_rms=0.756833
+[Ming-3.0-tts-tiny decode] step=50/250 stop_p=0.000131 latent_rms=0.860985
+[Ming-3.0-tts-tiny decode] step=100/250 stop_p=0.000125 latent_rms=0.852226
+[Ming-3.0-tts-tiny decode] stop after 107 latent steps, stop_p=0.999904
+[Ming-3.0-tts-tiny decode] step=1/250 stop_p=0.000008 latent_rms=0.756868
+[Ming-3.0-tts-tiny decode] step=50/250 stop_p=0.000041 latent_rms=0.788575
+[Ming-3.0-tts-tiny decode] step=100/250 stop_p=0.000191 latent_rms=0.909870
+[Ming-3.0-tts-tiny decode] stop after 111 latent steps, stop_p=0.952574
+[Ming-3.0-tts-tiny decode] step=1/250 stop_p=0.000008 latent_rms=0.756388
+[Ming-3.0-tts-tiny decode] step=50/250 stop_p=0.000033 latent_rms=0.811016
+[Ming-3.0-tts-tiny decode] stop after 74 latent steps, stop_p=0.754915
+[Ming-3.0-tts-tiny decode] step=1/250 stop_p=0.000007 latent_rms=0.756204
+[Ming-3.0-tts-tiny decode] step=50/250 stop_p=0.000101 latent_rms=0.911547
+[Ming-3.0-tts-tiny decode] stop after 83 latent steps, stop_p=0.999986
+[Ming-3.0-tts-tiny decode] step=1/250 stop_p=0.000008 latent_rms=0.758378
+[Ming-3.0-tts-tiny decode] step=50/250 stop_p=0.000050 latent_rms=0.811550
+[Ming-3.0-tts-tiny decode] stop after 83 latent steps, stop_p=0.997527
+[Ming-3.0-tts-tiny decode] step=1/250 stop_p=0.000010 latent_rms=0.756112
+[Ming-3.0-tts-tiny decode] step=50/250 stop_p=0.000086 latent_rms=0.903481
+[Ming-3.0-tts-tiny decode] stop after 71 latent steps, stop_p=0.999842
+[Ming-3.0-tts-tiny decode] step=1/250 stop_p=0.000009 latent_rms=0.757682
+[Ming-3.0-tts-tiny decode] step=50/250 stop_p=0.000075 latent_rms=0.812624
+[Ming-3.0-tts-tiny decode] stop after 83 latent steps, stop_p=0.515620
+[Ming-3.0-tts-tiny decode] step=1/250 stop_p=0.000006 latent_rms=0.758809
+[Ming-3.0-tts-tiny decode] step=50/250 stop_p=0.000038 latent_rms=0.858638
+[Ming-3.0-tts-tiny decode] stop after 66 latent steps, stop_p=0.978385
+[Ming-3.0-tts-tiny decode] step=1/250 stop_p=0.000006 latent_rms=0.755925
+[Ming-3.0-tts-tiny decode] step=50/250 stop_p=0.000046 latent_rms=0.896329
+[Ming-3.0-tts-tiny decode] stop after 78 latent steps, stop_p=0.851953
+[Ming-3.0-tts-tiny decode] step=1/250 stop_p=0.000017 latent_rms=0.758544
+[Ming-3.0-tts-tiny decode] stop after 23 latent steps, stop_p=0.999542
+REAL WAVEFORM VERIFIED 10-long-horror-explainer 116.32 982.952974508 [9453672448, 9235868160]
+BENCHMARK DONE 22 of 22

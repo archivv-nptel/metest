@@ -1,0 +1,98 @@
+[
+  {
+    "gpu": 0,
+    "prefill": 118,
+    "prefill_shape": [
+      1,
+      118,
+      1536
+    ],
+    "decode_shape": [
+      1,
+      1,
+      1536
+    ],
+    "finite": true,
+    "seconds": 24.774997943000017
+  },
+  {
+    "gpu": 0,
+    "prefill": 150,
+    "prefill_shape": [
+      1,
+      150,
+      1536
+    ],
+    "decode_shape": [
+      1,
+      1,
+      1536
+    ],
+    "finite": true,
+    "seconds": 0.03766713599998184
+  },
+  {
+    "gpu": 0,
+    "prefill": 512,
+    "prefill_shape": [
+      1,
+      512,
+      1536
+    ],
+    "decode_shape": [
+      1,
+      1,
+      1536
+    ],
+    "finite": true,
+    "seconds": 0.482670745000064
+  },
+  {
+    "gpu": 1,
+    "prefill": 118,
+    "prefill_shape": [
+      1,
+      118,
+      1536
+    ],
+    "decode_shape": [
+      1,
+      1,
+      1536
+    ],
+    "finite": true,
+    "seconds": 0.09915994699997555
+  },
+  {
+    "gpu": 1,
+    "prefill": 150,
+    "prefill_shape": [
+      1,
+      150,
+      1536
+    ],
+    "decode_shape": [
+      1,
+      1,
+      1536
+    ],
+    "finite": true,
+    "seconds": 0.0385385890000407
+  },
+  {
+    "gpu": 1,
+    "prefill": 512,
+    "prefill_shape": [
+      1,
+      512,
+      1536
+    ],
+    "decode_shape": [
+      1,
+      1,
+      1536
+    ],
+    "finite": true,
+    "seconds": 0.11746709299995928
+  }
+]
